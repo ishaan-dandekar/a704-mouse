@@ -1,0 +1,28 @@
+Microsoft PnP Utility
+
++-USB\VID_30FA&PID_1701\5&1bff3bc1&0&7 (USB Composite Device) [Started]
+  | Interfaces:
+  |   \\?\USB#VID_30FA&PID_1701#5&1bff3bc1&0&7#{a5dcbf10-6530-11d2-901f-00c04fb951ed} [Enabled]
+  +-USB\VID_30FA&PID_1701&MI_00\6&34c5688b&0&0000 (USB Input Device) [Started]
+  | +-HID\VID_30FA&PID_1701&MI_00\7&d7e6256&0&0000 (HID-compliant mouse) [Started]
+  |     Interfaces:
+  |       \\?\HID#VID_30FA&PID_1701&MI_00#7&d7e6256&0&0000#{378de44c-56ef-11d1-bc8c-00a0c91405dd} [Enabled]
+  |       \\?\HID#VID_30FA&PID_1701&MI_00#7&d7e6256&0&0000#{4d1e55b2-f16f-11cf-88cb-001111000030} [Enabled]
+  +-USB\VID_30FA&PID_1701&MI_01\6&34c5688b&0&0001 (USB Input Device) [Started]
+    +-HID\VID_30FA&PID_1701&MI_01&Col01\7&2541ee9b&0&0000 (HID Keyboard Device) [Started]
+    |   Interfaces:
+    |     \\?\HID#VID_30FA&PID_1701&MI_01&Col01#7&2541ee9b&0&0000#{4d1e55b2-f16f-11cf-88cb-001111000030}\KBD [Enabled]
+    |     \\?\HID#VID_30FA&PID_1701&MI_01&Col01#7&2541ee9b&0&0000#{884b96c3-56ef-11d1-bc8c-00a0c91405dd} [Enabled]
+    +-HID\VID_30FA&PID_1701&MI_01&Col02\7&2541ee9b&0&0001 (HID-compliant consumer control device) [Started]
+    |   Interfaces:
+    |     \\?\HID#VID_30FA&PID_1701&MI_01&Col02#7&2541ee9b&0&0001#{4d1e55b2-f16f-11cf-88cb-001111000030} [Enabled]
+    +-HID\VID_30FA&PID_1701&MI_01&Col03\7&2541ee9b&0&0002 (HID-compliant vendor-defined device) [Started]
+    |   Interfaces:
+    |     \\?\HID#VID_30FA&PID_1701&MI_01&Col03#7&2541ee9b&0&0002#{4d1e55b2-f16f-11cf-88cb-001111000030} [Enabled]
+    +-HID\VID_30FA&PID_1701&MI_01&Col04\7&2541ee9b&0&0003 (HID-compliant vendor-defined device) [Started]
+    |   Interfaces:
+    |     \\?\HID#VID_30FA&PID_1701&MI_01&Col04#7&2541ee9b&0&0003#{4d1e55b2-f16f-11cf-88cb-001111000030} [Enabled]
+    +-HID\VID_30FA&PID_1701&MI_01&Col05\7&2541ee9b&0&0004 (HID-compliant system controller) [Started]
+        Interfaces:
+          \\?\HID#VID_30FA&PID_1701&MI_01&Col05#7&2541ee9b&0&0004#{4d1e55b2-f16f-11cf-88cb-001111000030} [Enabled]
+          \\?\HID#VID_30FA&PID_1701&MI_01&Col05#7&2541ee9b&0&0004#{4afa3d53-74a7-11d0-be5e-00a0c9062857} [Enabled]

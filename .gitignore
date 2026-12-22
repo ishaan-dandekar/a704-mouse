@@ -1,0 +1,36 @@
+# Build and packaging outputs
+/build/
+/build-*/
+/output/
+/cmake-build-*/
+CMakeUserPresets.json
+*.user
+*.user.*
+
+# Local tooling and generated Python/Java files
+/.gravitas/
+/.agents/
+/.codex/
+/.aws/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+*.class
+
+# Vendor-supplied binaries, documents and extracted artifacts
+/SWAPITECH_FIGHTER_ST-MWG-01.exe
+/SWAPITECH_FIGHTER_SOFTWARE_MANUAL.pdf
+/windows/sources/
+/windows/installer-pe-components/
+/windows/installed-app-resources/
+/windows/manual-pages/
+/windows/manual-contact-sheet.png
+/windows/manual-text.txt
+
+# Local reverse-engineering databases and raw capture data
+/windows/ghidra-project/
+/windows/live-dpi/*.pcap
+/windows/live-dpi/*.pcapng
+/windows/live-dpi/config-*.ini

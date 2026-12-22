@@ -1,0 +1,209 @@
+Macro, host settings, startup, and persistence analysis
+=====================================================
+
+Scope and source
+----------------
+Offline review of GamingMouse.exe, SHA-256
+dd965474e2fb9ed0d72739215fa79b7a016c25d1347c4448d339c400c7e31dc4.
+No software launch, HID request, capture, macro recording, or input injection
+was performed for this analysis. All addresses below are image VAs (base
+0x00400000), not RVAs. Log line numbers are one-based.
+
+Primary evidence:
+  tools/ghidra/expanded-export.log
+  tools/ghidra/standalone-export.log
+  installed-app-pe-analysis.txt
+
+Ghidra pseudo-C contains overlapping-global and uncertain-prototype warnings.
+In particular, several HidD_SetFeature()/HidD_GetFeature() calls omit parameters
+in pseudo-C. Those omissions are decompiler artifacts; raw x86 arguments are
+the authority. Function names FUN_xxxxxxxx are analyst-generated names.
+
+1. Distinct vendor input and feature collections (high confidence)
+----------------------------------------------------------------
+FUN_00415830 copies HIDP_CAPS for usage page FF00 / usage 1 to VA 006087f8,
+and opens its read handle at 00608bcc. It copies the FF01 / usage 1 caps to
+00608838 and opens its write/configuration handle at 00608bc8.
+Evidence: expanded-export.log lines 270-319; standalone-export.log 157-207.
+
+HIDP_CAPS layout is Usage at +0, UsagePage +2, InputReportByteLength +4,
+OutputReportByteLength +6, FeatureReportByteLength +8. Consequently the WORD
+at 00608840 is the FF01 FeatureReportByteLength; the input length at 006087fc
+is the FF00 InputReportByteLength. This resolves the previous uncertainty
+about the source of the SetFeature length. It is not the FF00 feature length.
+The separately reported target caps (FF00 input=3/feature=0 and FF01 feature=8)
+are compatible with this split. Those measured numeric lengths are not
+derived from the executable alone.
+
+FUN_00415830 marks exact 30FA:1701 as family branch DAT_0060202c=1 after
+the VID/PID checks (expanded-export.log 234-256; standalone 121-143).
+The outer vendor/product membership tests still use separate candidate lists;
+Ubuntu should enforce the exact pair and parent itself.
+
+2. Startup GetFeature has an unusual fixed length (high confidence bytes;
+   runtime success/failure unverified)
+-----------------------------------------------------------------------
+FUN_0041c440 first calls device enumeration, initializes report ID 7, and
+calls HidD_GetFeature, ignoring its Boolean result before examining fields
+in the shared buffer. For the 30FA:1701 branch it reads VA 00608898, which
+is byte offset 16 of the buffer at 00608888.
+Evidence: expanded-export.log 1632-1641; standalone-export.log 1090-1099.
+
+Raw bytes of the installed executable resolve the missing pseudo-C arguments:
+  file 0x01bc5c / VA 0x0041c85c: 6a 20
+      PUSH 0x20                         ; fixed buffer length 32
+  file 0x01bc5e / VA 0x0041c85e: 68 88 88 60 00
+      PUSH 0x00608888                    ; shared feature buffer
+  file 0x01bc63 / VA 0x0041c863: ff 35 c8 8b 60 00
+      PUSH DWORD PTR [0x00608bc8]        ; FF01 handle
+  file 0x01bc6e / VA 0x0041c86e: c6 05 88 88 60 00 07
+      MOV BYTE PTR [0x00608888],7
+  file 0x01bc75 / VA 0x0041c875: e8 82 ca 15 00
+      CALL HidD_GetFeature import thunk
+
+Thus this request does not select FF00 or use its zero FeatureReportByteLength.
+Instead, it requests 32 bytes on the FF01 handle, whereas separately measured
+FF01 FeatureReportByteLength is 8. Hypothesis: Windows may reject this length
+or the app may rely on family behavior not represented by the target caps.
+Do not declare it a successful 32-byte device read. Its ignored return and
+subsequent byte-16 access warrant observing return/error and actual USB
+transactions before using it as a Linux protocol reference.
+
+3. Target macro execution is host-sequenced (high confidence)
+-----------------------------------------------------------
+Startup FUN_0041c440 selects the branch for family 0/1/3, which includes
+30FA:1701, then starts FUN_00417ed0 and FUN_004185b0 as worker functions.
+Evidence: expanded-export.log 1679-1687; standalone-export.log 1137-1145.
+
+FUN_00417ed0 continuously reads the FF00 handle using its input report length,
+checks report ID 0x06, and updates trigger/cancel state. The event name is
+"MacroSendEnd". It has 2 ms sleeps in its polling/control paths.
+Evidence: expanded-export.log 773-828, especially 780-818.
+
+FUN_004185b0 consumes the trigger state, selects a host RAM record for the
+assigned macro, loops over event records and repeats, performs cancellation
+checks, and delays on the host. It is not merely an upload of a complete
+sequence followed by an autonomous device-play command.
+Evidence: expanded-export.log 936-977, 1040-1086, 1217-1226.
+
+The output methods are mixed:
+  * Mouse motion is synthesized with Windows mouse_event, including signed
+    x/y movements (expanded-export.log 1087-1098).
+  * Keyboard-like event codes below F0 update a six-byte held-key array, put
+    the six bytes into report bytes 2..7, and select 07 15
+    (expanded-export.log 1100-1136). Actual HID keyboard interpretation is
+    strongly indicated by six held keycodes, but needs descriptor/traffic
+    confirmation for every event code and modifier convention.
+  * F0/F1/F2 mouse-button event values update a bitmap, use selector 07 16,
+    and put the bitmap in report byte 3 (expanded-export.log 1138-1179).
+  * Consumer/shortcut-like action values 0x15..0x1F fill a two-byte usage
+    payload and send selector 07 17 (expanded-export.log 980-1036).
+  * Action 0x28 directly invokes WinExec("cmd.exe",5) on the host
+    (expanded-export.log 981-983).
+
+Conclusion: this software's observed 30FA:1701 macro path requires a running
+host sequencer and uses device-assisted report synthesis for some actions,
+plus Windows synthesis/launch APIs for others. It is inaccurate to describe
+all macros as autonomous onboard macros or all events as Windows keybd_event
+calls. No claim is made that all possible firmware capabilities are exhausted
+by these paths. Native Linux parity may need a host service for these features.
+
+Additional branch: FUN_00418ea0 contains a host-generated double-click via
+mouse_event with 10/50/10 ms delays, but this function is associated with the
+other family branch's behavior; do not automatically attribute it to target
+30FA:1701. Evidence: expanded-export.log 1280-1328 and 1689-1694.
+
+4. Timing (high confidence where a value is explicit)
+----------------------------------------------------
+FUN_004185b0 decodes a 16-bit per-event delay, clamps delays below 15 ms to
+15 ms, and has a special mode with a 60 ms minimum. Optional randomization
+can increase the delay. Sleep executes on the host after each event.
+Evidence: expanded-export.log 1071-1086, 1181-1217.
+
+After a sequence, the same function waits 10 ms, sends selector 07 16 with
+the release-state bitmap, waits another 10 ms, clears all six held keys, and
+sends selector 07 15 with the cleared state.
+Evidence: expanded-export.log 1227-1253.
+
+These are macro timing rules, not general minimum configuration-report
+intervals. FUN_00427710 sends its settings reports consecutively with no
+explicit Sleep in the decompiled function. No configuration acknowledgement
+or retry contract is established by this observation.
+
+5. Sensitivity and scroll have Windows settings paths (high confidence)
+---------------------------------------------------------------------
+FUN_00427710 calls SPI_GETMOUSESPEED (0x70) and SPI_SETMOUSESPEED (0x71).
+It maps its internal sensitivity index as follows:
+  0->0, 1->1, 2->2, 3->4, 4->6, 5->8, 6->10, 7->12,
+  8->14, 9->16, 10->18, 11->20; unrecognized values default to 6.
+The internal index-to-visible-slider relation remains to be checked.
+Evidence: expanded-export.log 4548-4601; standalone 2024-2077.
+
+It also calls SPI_GETWHEELSCROLLLINES (0x68) and
+SPI_SETWHEELSCROLLLINES (0x69), passing DAT_00608ff7 as the line count.
+This corrects the earlier shallow analysis that did not identify wheel APIs.
+Evidence: expanded-export.log 4603-4606; standalone 2079-2082.
+
+The setter flags are 3 (SPIF_UPDATEINIFILE | SPIF_SENDCHANGE), so these paths
+can persist and broadcast changes to Windows user settings. A future Ubuntu
+application must distinguish device settings from desktop pointer/scroll
+preferences; Windows API values do not automatically translate to Ubuntu.
+These paths are skipped when DAT_00607de4==2 in this function.
+
+6. Apply/startup, profile/reset, and persistence (bounded conclusions)
+--------------------------------------------------------------------
+FUN_00419da0 is an apply-style routine: it writes Init/CurConfig to the host
+INI, calls the profile writer FUN_00427a00, then button mapping
+FUN_00428d50/FUN_00417b20, performance FUN_00427710, and lighting
+FUN_004286d0, and writes profile data again.
+Evidence: expanded-export.log 1333-1372; related writer 5021-5031.
+FUN_0041c440 calls FUN_00419da0 near the end of startup
+(expanded-export.log 1807-1810). Startup therefore can apply settings and
+alter Windows mouse/scroll preferences; simply launching the app is not
+a passive read-only experiment.
+
+The button routine explicitly copies macro records into host arrays and
+then issues one mapping report per button; it does not demonstrate an
+onboard macro-sequence storage transaction. Evidence: expanded-export.log
+620-664; command prefix 07 10 is initialized in FUN_00428d50 (5419-5420).
+
+FUN_00422760 chooses ConfigN versus CfgResetN/CfgReset_EN5 section names
+based on its arguments and reads settings with the Win32 INI APIs.
+Evidence: expanded-export.log 2822-2832, 2913-2938, 3400-3446.
+This establishes host reset-template support. It does not prove a unique
+hardware reset opcode, factory NVM operation, or a particular UI dispatch.
+
+FUN_00419ef0 removes the tray icon, sends command prefix 07 20, sets Windows
+mouse speed to 10 when the get succeeds, and calls another closing routine.
+Evidence: expanded-export.log 1388-1423; standalone 846-883.
+The context suggests an exit/cleanup path; command 0x20 could terminate a
+software-assisted mode, but its exact firmware effect is unverified. It is
+not evidence of a nonvolatile commit and must not be labelled one.
+
+Confirmed: host INI/profile persistence exists, and some functions need a
+running host sequencer or Windows preferences. Unresolved: whether device
+configuration survives process exit, unplug/replug, cold boot, or profile
+switch; whether any command commits settings; whether a firmware version
+supports autonomous macros; and physical SRAM/Flash/EEPROM architecture.
+No memory technology is identified from non-persistence, signer identity,
+host profile files, or the existence of these command paths.
+
+7. Completed DPI experiment and remaining evidence
+-------------------------------------------------
+The approved controlled DPI change/restore experiment is complete. See
+live-dpi/live-analysis.md, capture-audit.json, control-transfers.json,
+set-feature-reports.tsv, operator-events.json, and config-restoration.json.
+It captured two full Apply batches of 18 reports, eight-byte ID-7 Feature
+SET_REPORT transfers on interface 1, all completion statuses zero, and the
+stage-1 DPI encoding for 2400 then restoration to 2000. The operator verified
+the baseline displayed stage values, Windows pointer speed8, scroll lines2,
+and Left Click assignment; the installed host config was restored byte-exact.
+No USBPcap process remains. The vendor process was already running and was
+not closed, so startup GetFeature and exit command07 20 were not captured.
+
+Remaining questions include the startup GetFeature return/error behavior,
+independent hardware-setting readback/physical DPI, process-exit/replug/cold
+boot persistence, and firmware acknowledgement or commit semantics. A later
+separately scoped approval would be needed before those new experiments.
+No macro, reset, or profile-switch experiment was performed, and the macro
+conclusions above remain static-analysis results rather than live validation.

@@ -1,0 +1,21 @@
+{
+  "method": "Zero-access USBPcap GET_HUB_SYMLINK followed by IOCTL_USB_GET_NODE_CONNECTION_INFORMATION_EX for only known port 7; no HID requests",
+  "exact_parent": "USB\\VID_30FA&PID_1701\\5&1bff3bc1&0&7",
+  "capture_device": "\\\\.\\USBPcap1",
+  "hub_link": "\\??\\USB#ROOT_HUB30#4&24f1d31e&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8}",
+  "connection_index": 7,
+  "connection_info_ex_hex": "070000001201100100000008fa300117000102010001010000040002000000010000000705810308000a000000000705820308000a00000000",
+  "device_descriptor_hex": "1201100100000008fa300117000102010001",
+  "vid": "30fa",
+  "pid": "1701",
+  "usb_device_address": 4,
+  "configuration_value": 1,
+  "speed_enum": 1,
+  "connection_status": 1,
+  "open_pipes": [
+    {"endpoint": "81", "attributes": "03", "max_packet_size": 8, "interval": 10},
+    {"endpoint": "82", "attributes": "03", "max_packet_size": 8, "interval": 10}
+  ],
+  "capture_flags": "-d \\\\.\\USBPcap1 --devices 4 -o controlled-dpi-02.pcap; no capture-all, no new-device capture, no descriptor injection",
+  "scope_disclosure": "Exact-target and root-hub PnP properties incidentally listed sibling instance names; no sibling properties, descriptors or input handles were queried. Only exact target packets were captured."
+}

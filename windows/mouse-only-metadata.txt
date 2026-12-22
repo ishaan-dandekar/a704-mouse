@@ -1,0 +1,58 @@
+CURRENT-STATUS NOTICE (2026-11-25)
+==================================
+The cached-metadata notes below record the initial Phase 1 query only. Later
+read-only target vendor-collection capability inspection is saved separately
+under tools/hid-caps/vendor-caps.json and
+tools/hid-caps/target-subtree-interfaces.txt.
+It confirms exact 30FA:1701 MI_01 Col03 FF00/usage1 input length3/feature0,
+and Col04 FF01/usage1 feature length8. Zero-access metadata handles were
+opened for those exact vendor collections, without input reads or Feature
+requests by the capability-inspection helper. Raw report descriptors remain
+unavailable; parsed Windows HIDP_CAPS are not a raw report-descriptor dump.
+
+The final research scope also includes a separately approved controlled DPI
+Apply/restore capture of this exact parent (bus1/address4), documented in
+live-dpi/live-analysis.md and live-dpi/target-capture-mapping.json. This was live
+configuration evidence, separate from the cached-only observations below.
+The unplugged physical 30FA:2350 keyboard was not opened or captured. The
+mouse's own keyboard collection remains part of its exact 30FA:1701 tree.
+See windows-findings.md for current scope, authorization and limitations.
+Original cached-only notes follow; their no-handle/no-report statements
+apply to the original metadata query, not the later approved live test.
+
+Windows cached metadata for the exact target only
+=================================================
+
+Scope
+-----
+Target selector: USB VID:PID 30FA:1701.
+The separate physical keyboard 30FA:2350 was not opened and its properties or child interfaces were not queried. No device handles were opened and no HID reports were requested.
+
+One early read-only query enumerated names of USB root registry keys beginning with VID_30FA; its output incidentally included the already-known 2350 key name. No properties, children, or descriptors for that key were read. All detailed metadata queries below were restricted to VID_30FA&PID_1701. This scope slip is recorded explicitly.
+
+Cached target parent instances
+------------------------------
+Registry root inspected: HKLM\SYSTEM\CurrentControlSet\Enum\USB\VID_30FA&PID_1701.
+
+* Port_#0001.Hub_#0001: USB\VID_30FA&PID_1701\5&1bff3bc1&0&1, status Disconnected.
+* Port 8: USB\VID_30FA&PID_1701\5&1bff3bc1&0&8, status Disconnected.
+* Port 7: USB\VID_30FA&PID_1701\5&1bff3bc1&0&7, status Started. This is the active cached parent.
+
+The active parent has ParentIdPrefix 6&34c5688b&0, ContainerID {e4795b04-ce41-11f1-8cdf-806e6f6e6963}, and hardware revision REV_0100 (bcdDevice 1.00).
+
+Interfaces and HID collections belonging to the active parent
+--------------------------------------------------------------
+Both child USB interfaces have parent links and the same ContainerID as the active 30FA:1701 parent:
+
+* USB\VID_30FA&PID_1701&MI_00\6&34c5688b&0&0000, status Started; USB HID boot-mouse interface (SubClass_01, Prot_02). Windows exposes an HID-compliant mouse collection under it.
+* USB\VID_30FA&PID_1701&MI_01\6&34c5688b&0&0001, status Started; USB HID interface with cached SubClass_00, Prot_01. Subclass zero does not establish a boot-keyboard interface. Windows exposes these collections under this same mouse parent: Col01 HID Keyboard Device; Col02 consumer control; Col03 vendor-defined usage page FF00; Col04 vendor-defined usage page FF01; Col05 system controller.
+
+The keyboard collection is therefore descriptor evidence inside the mouse's own 30FA:1701 tree. It is not the separate 30FA:2350 physical keyboard.
+
+Descriptor limits
+-----------------
+Read-only exact-instance registry and PnP queries exposed interface classes, statuses, parentage, and container identity. They did not expose raw HID report descriptors, endpoint numbers, usage IDs beyond the listed collection classifications, or report lengths. Exact-target Device Parameters keys contained no raw descriptor values in the queried entries. Searching setupapi.dev.log for the exact target returned no matches.
+
+Methods and limits
+------------------
+Used cached Enum registry metadata and `pnputil /enum-devices /instanceid` with exact 30FA:1701 instance IDs. The agent's `Get-PnpDevice` query returned no useful records. No HID API, feature report, output report, vendor command, or live device handle was used. This is cached Windows metadata, not a fresh descriptor read.

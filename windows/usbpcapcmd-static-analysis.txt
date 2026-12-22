@@ -1,0 +1,271 @@
+FILE C:\Program Files\USBPcap\USBPcapCMD.exe
+SHA256 8b13173e9453fda9914d707c732880de44081e20e1113b3a2c827abd7a28b15d
+PE machine=0x8664 sections=5 image_base=0x1000000 optional_magic=0x020b
+SECTIONS name RVA virtual_size file_offset raw_size
+  .text 0x00001000 0xa2cc 0x00000400 0xa400
+  .data 0x0000c000 0xcd0 0x0000a800 0x800
+  .pdata 0x0000d000 0x3d8 0x0000b000 0x400
+  .rsrc 0x0000e000 0x5d0 0x0000b400 0x600
+  .reloc 0x0000f000 0xee 0x0000ba00 0x200
+IMPORTS directory_rva=0xa458 size=0x78
+  ADVAPI32.dll!GetTokenInformation IAT_RVA=0x1000
+  ADVAPI32.dll!RegOpenKeyA IAT_RVA=0x1008
+  ADVAPI32.dll!RegQueryValueExA IAT_RVA=0x1010
+  ADVAPI32.dll!RegOpenKeyExA IAT_RVA=0x1018
+  ADVAPI32.dll!RegCloseKey IAT_RVA=0x1020
+  ADVAPI32.dll!RegSetValueExA IAT_RVA=0x1028
+  ADVAPI32.dll!OpenProcessToken IAT_RVA=0x1030
+  KERNEL32.dll!HeapReAlloc IAT_RVA=0x1040
+  KERNEL32.dll!CreateFileA IAT_RVA=0x1048
+  KERNEL32.dll!SetInformationJobObject IAT_RVA=0x1050
+  KERNEL32.dll!AllocConsole IAT_RVA=0x1058
+  KERNEL32.dll!CreateProcessW IAT_RVA=0x1060
+  KERNEL32.dll!HeapAlloc IAT_RVA=0x1068
+  KERNEL32.dll!GetCurrentProcess IAT_RVA=0x1070
+  KERNEL32.dll!HeapFree IAT_RVA=0x1078
+  KERNEL32.dll!WaitForSingleObject IAT_RVA=0x1080
+  KERNEL32.dll!SetEvent IAT_RVA=0x1088
+  KERNEL32.dll!CreateNamedPipeW IAT_RVA=0x1090
+  KERNEL32.dll!GetProcessHeap IAT_RVA=0x1098
+  KERNEL32.dll!IsProcessInJob IAT_RVA=0x10a0
+  KERNEL32.dll!ReadConsoleInputA IAT_RVA=0x10a8
+  KERNEL32.dll!AssignProcessToJobObject IAT_RVA=0x10b0
+  KERNEL32.dll!FreeConsole IAT_RVA=0x10b8
+  KERNEL32.dll!CreateEventA IAT_RVA=0x10c0
+  KERNEL32.dll!TerminateProcess IAT_RVA=0x10c8
+  KERNEL32.dll!GetModuleFileNameW IAT_RVA=0x10d0
+  KERNEL32.dll!QueryInformationJobObject IAT_RVA=0x10d8
+  KERNEL32.dll!MultiByteToWideChar IAT_RVA=0x10e0
+  KERNEL32.dll!CreateJobObjectA IAT_RVA=0x10e8
+  KERNEL32.dll!GetStartupInfoA IAT_RVA=0x10f0
+  KERNEL32.dll!GetStdHandle IAT_RVA=0x10f8
+  KERNEL32.dll!GetLastError IAT_RVA=0x1100
+  KERNEL32.dll!SetLastError IAT_RVA=0x1108
+  KERNEL32.dll!AttachConsole IAT_RVA=0x1110
+  KERNEL32.dll!SetStdHandle IAT_RVA=0x1118
+  KERNEL32.dll!WaitForMultipleObjects IAT_RVA=0x1120
+  KERNEL32.dll!CloseHandle IAT_RVA=0x1128
+  KERNEL32.dll!GetFileInformationByHandle IAT_RVA=0x1130
+  KERNEL32.dll!ResumeThread IAT_RVA=0x1138
+  KERNEL32.dll!CreateThread IAT_RVA=0x1140
+  KERNEL32.dll!GetSystemTimeAsFileTime IAT_RVA=0x1148
+  KERNEL32.dll!DeviceIoControl IAT_RVA=0x1150
+  KERNEL32.dll!GlobalAlloc IAT_RVA=0x1158
+  KERNEL32.dll!WideCharToMultiByte IAT_RVA=0x1160
+  KERNEL32.dll!GetConsoleMode IAT_RVA=0x1168
+  KERNEL32.dll!WriteConsoleW IAT_RVA=0x1170
+  KERNEL32.dll!GlobalFree IAT_RVA=0x1178
+  KERNEL32.dll!GetFileType IAT_RVA=0x1180
+  KERNEL32.dll!FreeLibrary IAT_RVA=0x1188
+  KERNEL32.dll!GetProcAddress IAT_RVA=0x1190
+  KERNEL32.dll!LoadLibraryA IAT_RVA=0x1198
+  KERNEL32.dll!lstrlenA IAT_RVA=0x11a0
+  KERNEL32.dll!ConnectNamedPipe IAT_RVA=0x11a8
+  KERNEL32.dll!WriteFile IAT_RVA=0x11b0
+  KERNEL32.dll!ReadFile IAT_RVA=0x11b8
+  KERNEL32.dll!GetOverlappedResult IAT_RVA=0x11c0
+  KERNEL32.dll!FlushFileBuffers IAT_RVA=0x11c8
+  KERNEL32.dll!ResetEvent IAT_RVA=0x11d0
+  KERNEL32.dll!CancelIo IAT_RVA=0x11d8
+  KERNEL32.dll!Sleep IAT_RVA=0x11e0
+  KERNEL32.dll!GetCurrentProcessId IAT_RVA=0x11e8
+  KERNEL32.dll!GetCurrentThreadId IAT_RVA=0x11f0
+  KERNEL32.dll!GetTickCount IAT_RVA=0x11f8
+  KERNEL32.dll!QueryPerformanceCounter IAT_RVA=0x1200
+  KERNEL32.dll!GetModuleHandleW IAT_RVA=0x1208
+  KERNEL32.dll!SetUnhandledExceptionFilter IAT_RVA=0x1210
+  KERNEL32.dll!RtlCaptureContext IAT_RVA=0x1218
+  KERNEL32.dll!RtlLookupFunctionEntry IAT_RVA=0x1220
+  KERNEL32.dll!RtlVirtualUnwind IAT_RVA=0x1228
+  KERNEL32.dll!OutputDebugStringA IAT_RVA=0x1230
+  KERNEL32.dll!UnhandledExceptionFilter IAT_RVA=0x1238
+  msvcrt.dll!__getmainargs IAT_RVA=0x12d0
+  msvcrt.dll!__C_specific_handler IAT_RVA=0x12d8
+  msvcrt.dll!_XcptFilter IAT_RVA=0x12e0
+  msvcrt.dll!_exit IAT_RVA=0x12e8
+  msvcrt.dll!_cexit IAT_RVA=0x12f0
+  msvcrt.dll!_initterm IAT_RVA=0x12f8
+  msvcrt.dll!_amsg_exit IAT_RVA=0x1300
+  msvcrt.dll!__setusermatherr IAT_RVA=0x1308
+  msvcrt.dll!_commode IAT_RVA=0x1310
+  msvcrt.dll!_fmode IAT_RVA=0x1318
+  msvcrt.dll!__set_app_type IAT_RVA=0x1320
+  msvcrt.dll!_unlock IAT_RVA=0x1328
+  msvcrt.dll!__dllonexit IAT_RVA=0x1330
+  msvcrt.dll!_lock IAT_RVA=0x1338
+  msvcrt.dll!_onexit IAT_RVA=0x1340
+  msvcrt.dll!memcpy IAT_RVA=0x1348
+  msvcrt.dll!memset IAT_RVA=0x1350
+  msvcrt.dll!_errno IAT_RVA=0x1358
+  msvcrt.dll!?terminate@@YAXXZ IAT_RVA=0x1360
+  msvcrt.dll!mbtowc IAT_RVA=0x1368
+  msvcrt.dll!__mb_cur_max IAT_RVA=0x1370
+  msvcrt.dll!isleadbyte IAT_RVA=0x1378
+  msvcrt.dll!_snprintf IAT_RVA=0x1380
+  msvcrt.dll!_itoa IAT_RVA=0x1388
+  msvcrt.dll!ferror IAT_RVA=0x1390
+  msvcrt.dll!__badioinfo IAT_RVA=0x1398
+  msvcrt.dll!__pioinfo IAT_RVA=0x13a0
+  msvcrt.dll!_lseeki64 IAT_RVA=0x13a8
+  msvcrt.dll!_write IAT_RVA=0x13b0
+  msvcrt.dll!_isatty IAT_RVA=0x13b8
+  msvcrt.dll!atol IAT_RVA=0x13c0
+  msvcrt.dll!realloc IAT_RVA=0x13c8
+  msvcrt.dll!isdigit IAT_RVA=0x13d0
+  msvcrt.dll!getenv IAT_RVA=0x13d8
+  msvcrt.dll!vfprintf IAT_RVA=0x13e0
+  msvcrt.dll!strchr IAT_RVA=0x13e8
+  msvcrt.dll!__argv IAT_RVA=0x13f0
+  msvcrt.dll!wcsncmp IAT_RVA=0x13f8
+  msvcrt.dll!_setmode IAT_RVA=0x1400
+  msvcrt.dll!_fileno IAT_RVA=0x1408
+  msvcrt.dll!wprintf IAT_RVA=0x1410
+  msvcrt.dll!fflush IAT_RVA=0x1418
+  msvcrt.dll!_stricmp IAT_RVA=0x1420
+  msvcrt.dll!getchar IAT_RVA=0x1428
+  msvcrt.dll!exit IAT_RVA=0x1430
+  msvcrt.dll!freopen IAT_RVA=0x1438
+  msvcrt.dll!strrchr IAT_RVA=0x1440
+  msvcrt.dll!_iob IAT_RVA=0x1448
+  msvcrt.dll!_strdup IAT_RVA=0x1450
+  msvcrt.dll!fprintf IAT_RVA=0x1458
+  msvcrt.dll!printf IAT_RVA=0x1460
+  msvcrt.dll!fgets IAT_RVA=0x1468
+  msvcrt.dll!atoi IAT_RVA=0x1470
+  msvcrt.dll!malloc IAT_RVA=0x1478
+  msvcrt.dll!free IAT_RVA=0x1480
+  msvcrt.dll!strncmp IAT_RVA=0x1488
+  SETUPAPI.dll!SetupDiGetClassDevsExA IAT_RVA=0x1248
+  SETUPAPI.dll!SetupDiGetDeviceInfoListDetailA IAT_RVA=0x1250
+  SETUPAPI.dll!SetupDiGetDeviceInstallParamsA IAT_RVA=0x1258
+  SETUPAPI.dll!SetupDiEnumDeviceInfo IAT_RVA=0x1260
+  SETUPAPI.dll!SetupDiDestroyDeviceInfoList IAT_RVA=0x1268
+  SETUPAPI.dll!CM_Get_Device_ID_ExA IAT_RVA=0x1270
+  SETUPAPI.dll!SetupDiCallClassInstaller IAT_RVA=0x1278
+  SETUPAPI.dll!CM_Get_DevNode_Registry_PropertyA IAT_RVA=0x1280
+  SETUPAPI.dll!SetupDiSetClassInstallParamsA IAT_RVA=0x1288
+  SETUPAPI.dll!CM_Get_DevNode_Registry_PropertyW IAT_RVA=0x1290
+  SETUPAPI.dll!CM_Locate_DevNodeA IAT_RVA=0x1298
+  SETUPAPI.dll!CM_Get_Parent IAT_RVA=0x12a0
+  SETUPAPI.dll!CM_Get_Sibling IAT_RVA=0x12a8
+  SETUPAPI.dll!CM_Get_Child IAT_RVA=0x12b0
+  SHELL32.dll!ShellExecuteExW IAT_RVA=0x12c0
+RELEVANT_STRINGS file_offset encoding text
+  0x00000a38 ascii capture-from-new-devices
+  0x00000a58 ascii capture-from-all-devices
+  0x00000a78 ascii devices
+  0x00000ab0 ascii output
+  0x00000ab8 ascii device
+  0x00000ae8 ascii GetTokenInformation failed with code %d
+  0x00000b18 ascii Failed to get module path
+  0x00000b38 ascii Failed to allocate pipe name
+  0x00000b70 ascii Failed to create named pipe - %d
+  0x00000bd0 utf16le  --devices %S
+  0x00000bf0 utf16le  --capture-from-all-devices
+  0x00000c28 utf16le  --capture-from-new-devices
+  0x00000c90 ascii Failed to allocate command line
+  0x00000cf0 ascii Failed to create worker process!
+  0x00000d20 ascii create_breakaway_worker_in_job() cannot be called if data->job_handle is INVALID_HANDLE_VALUE!
+  0x00000d80 ascii Failed to allocate memory for processCmdLine!
+  0x00000dc0 ascii Failed to Assign process to job object - %d
+  0x00000e10 ascii No filter control devices are available.
+  0x00000e40 ascii Please reinstall USBPcapDriver.
+  0x00000e70 ascii USBPcap UpperFilter entry appears to be present.
+  0x00000ee6 ascii It is possible to restart all USB devices to get USBPcap working without reboot.
+  0x00000f41 ascii   Restarting all USB devices can result in data loss.
+  0x00000f77 ascii   If you are unsure please answer 'n' and reboot in order to use USBPcap.
+  0x00000fc8 ascii Do you want to restart all USB devices (y, n)? 
+  0x00000ff8 ascii Invalid input
+  0x00001008 ascii Following filter control devices are available:
+  0x00001070 ascii Output file name (.pcap): 
+  0x000010e0 ascii WaitForMultipleObjects failed in wait_for_exit_signal(): %d
+  0x00001158 ascii Add command-line option -A to capture from all devices.
+  0x00001198 ascii USBPcapInitAddressFilter failed!
+  0x000011c0 ascii Failed to create thread
+  0x000011e0 ascii Failed to generate command line
+  0x00001208 ascii Failed to query job information - %d
+  0x00001230 ascii Unhandled job limit flags 0x%08X
+  0x00001258 ascii Failed to create job object!
+  0x00001278 ascii extcap {version=1.5.4.0}{help=http://desowin.org/usbpcap/}
+  0x000012e0 ascii dlt {number=249}{name=USBPCAP}{display=USBPcap}
+  0x00001390 ascii arg {number=1}{call=--bufferlen}{display=Capture buffer length}{tooltip=USBPcap kernel-mode capture buffer length in bytes}{type=integer}{range=0,134217728}{default=%d}
+  0x00001440 ascii arg {number=2}{call=--capture-from-all-devices}{display=Capture from all devices connected}{tooltip=Capture from all devices connected despite other options}{type=boolflag}{default=true}
+  0x00001500 ascii arg {number=3}{call=--capture-from-new-devices}{display=Capture from newly connected devices}{tooltip=Automatically start capture on all newly connected devices}{type=boolflag}{default=true}
+  0x000015c0 ascii arg {number=4}{call=--inject-descriptors}{display=Inject already connected devices descriptors into capture data}{type=boolflag}{default=true}
+  0x00001650 ascii arg {number=%d}{call=--devices}{display=Attached USB Devices}{tooltip=Select individual devices to capture from}{type=multicheck}
+  0x000016e0 ascii Usage: USBPcapCMD.exe [options]
+  0x00001727 ascii   -d <device>, --device <device>
+  0x00001748 ascii     USBPcap control device to open. Example: -d \\.\USBPcap1.
+  0x00001786 ascii   -o <file>, --output <file>
+  0x000017a3 ascii     Output .pcap file name.
+  0x0000185a ascii   -A, --capture-from-all-devices
+  0x0000187b ascii     Captures data from all devices connected to selected Root Hub.
+  0x000018be ascii   --devices <list>
+  0x000018d1 ascii     Captures data only from devices with addresses present in list.
+  0x00001915 ascii     List is comma separated list of values. Example --devices 1,2,3.
+  0x00001971 ascii     Inject already connected devices descriptors into capture data.
+  0x000019d6 ascii     Initializes NonStandardHWIDs registry key used by USBPcapDriver.
+  0x00001a1b ascii     This registry key is needed for USB 3.0 capture.
+  0x00001ac0 ascii Try 'USBPcapCMD.exe --help' for more information.
+  0x00001af8 ascii getopt_long() returned character code 0x%X. Please report.
+  0x00001b90 ascii Failed to get descriptor - %d
+  0x00001c68 ascii *** Warning: Device tree might be incorrectly formatted. ***
+  0x00001cc0 ascii value {arg=%d}{value=%d_%d}{display=%s}{enabled=false}
+  0x00001d18 ascii value {arg=%d}{value=%d}{display=[%d] %s}{enabled=true}
+  0x00001d50 ascii Sanity check failed in PrintDevinstChildren()
+  0x00001da8 ascii Sanity check failed in PrintDeviceDesc() outer loop!
+  0x00001de0 ascii Failed to get CM_DRP_DRIVER: 0x%08X
+  0x00001e08 ascii Sanity check failed in PrintDeviceDesc() inner loop!
+  0x00001e68 ascii Couldn't open device - %d
+  0x00001ece utf16le e\Device
+  0x00001ee0 ascii HeapAlloc() failed
+  0x00001ef8 ascii NtOpenDirectoryObject() failed
+  0x00001f18 ascii NtQueryDirectoryObject() failed
+  0x00001f40 utf16le USBPcap
+  0x00001f51 ascii USBPcap
+  0x00001fb0 ascii Failed to open USB Class registry key! Code %d
+  0x00001ff0 ascii Failed to query UpperFilters value size! Code %d
+  0x00002050 ascii Failed to read UpperFilters value! Code %d
+  0x000021a8 ascii failed to insert %s to string array!
+  0x000021d0 ascii USB\ROOT_HUB
+  0x000021e0 ascii USB\ROOT_HUB20
+  0x000021f0 ascii USB\ROOT_HUB30
+  0x00002200 ascii SYSTEM\CurrentControlSet\services\USBPcap
+  0x00002248 ascii Failed to set NonStandardHWIDs value
+  0x00002270 ascii Failed to open USBPcap service key
+  0x00002370 ascii Failed to invoke DIF_PROPERTYCHANGE! Please reboot.
+  0x000023d0 ascii SetupDiCreateDeviceInfoListEx() failed
+  0x000023f8 ascii SetupDiGetDeviceInfoListDetail() failed
+  0x00002428 ascii DeviceIoControl failed with %d status (supplimentary code %d)
+  0x00002468 ascii GetOverlappedResult() on write handle failed: %d
+  0x000024d8 ascii Write failed (%d). Stopping capture.
+  0x00002500 ascii Failed to allocate user-mode buffer (length %d)
+  0x00002598 ascii ConnectNamedPipe() failed with code %d
+  0x000025c0 ascii WaitForMultipleObjects failed in read_thread(): %d
+  0x0000260c ascii c:\usbpcap\usbpcapcmd\objfre_win7_amd64\amd64\USBPcapCMD.pdb
+  0x00009e9a ascii CreateNamedPipeW
+  0x00009ed2 ascii ReadConsoleInputA
+  0x0000a072 ascii DeviceIoControl
+  0x0000a122 ascii ConnectNamedPipe
+  0x0000a178 ascii ResetEvent
+  0x0000a192 ascii Sleep
+  0x0000a4bc ascii SetupDiSetClassInstallParamsA
+  0x0000a4dc ascii SetupDiGetClassDevsExA
+  0x0000a4f6 ascii SetupDiCallClassInstaller
+  0x0000a512 ascii CM_Get_Device_ID_ExA
+  0x0000a52a ascii SetupDiDestroyDeviceInfoList
+  0x0000a54a ascii SetupDiEnumDeviceInfo
+  0x0000a562 ascii SetupDiGetDeviceInstallParamsA
+  0x0000a584 ascii SetupDiGetDeviceInfoListDetailA
+  0x0000a5d2 ascii OutputDebugStringA
+  0x0000a62a ascii SetUnhandledExceptionFilter
+  0x0000a6b2 ascii UnhandledExceptionFilter
+  0x0000b5a9 ascii      name="USBPcapCMD"/>
+  0x0000b5c3 ascii   <description>USBPcapCMD</description>
+  0x0000b7b0 utf16le USBPcap
+  0x0000b7c6 utf16le FileDescription
+  0x0000b7e8 utf16le USBPcap commandline interface
+  0x0000b874 utf16le USBPcap
+  0x0000b904 utf16le USBPcapCMD.exe
+  0x0000b944 utf16le USBPcap
+STRING_MATCH_COUNT 117

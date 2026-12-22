@@ -1,0 +1,74 @@
+CURRENT-STATUS NOTICE (2026-11-25)
+==================================
+This file preserves the initial Phase 1 static notes below as historical
+evidence. Later authorized research superseded several early unknowns.
+Use windows-findings.md and protocol-catalog.md for the current conclusions,
+tools/ghidra/expanded-export.log for successful function decompilation, and
+macro-persistence-analysis.txt for host/macro/startup/persistence analysis.
+
+Current resolved facts: target FF00/usage1 is the 3-byte vendor input channel;
+FF01/usage1 is the 8-byte Feature/configuration channel. SetFeature length is
+FF01 HIDP_CAPS.FeatureReportByteLength, copied to WORD VA00608840. Ghidra now
+confirms Windows mouse-speed AND wheel-line APIs (SPI70/71 and SPI68/69).
+The target macro path is host-sequenced with device-assisted HID synthesis;
+no live macro test was performed. The separately approved DPI change/restore
+experiment captured two 18-report Apply batches of 8-byte Feature reports,
+all USB completions successful; see live-dpi/live-analysis.md. Final displayed
+settings, Windows pointer/scroll values and exact host-config hash matched
+baseline. No physical memory technology or nonvolatile commit is established.
+
+References below to no Ghidra, no Feature request, unknown report length,
+unidentified wheel APIs, or capture limitations describe the initial phase,
+not the final scope or final knowledge. Capture later covered only the exact
+30FA:1701 parent after explicit revised authorization for its full traffic;
+the separate physical keyboard remained excluded. Original notes follow.
+
+Static-analysis evidence for SWAPITECH Fighter ST-MWG-01
+========================================================
+
+Tools and reproducibility
+-------------------------
+* 7-Zip 26.01 x64 listed and extracted PE sections/resources from the supplied installer. It identified an Inno Setup comment but did not expose an Inno payload handler.
+* `pe_static.py` is a read-only Python standard-library PE parser. It records import names, file offsets/RVAs, x86 references to import thunks, and relevant ASCII/UTF-16LE strings. It is not a general disassembler. No capstone, objdump, Ghidra, or other disassembler was available. Focused x86 instructions below were decoded manually from the recorded byte windows; no full decompilation is claimed.
+* Full parser output: `installer-pe-analysis.txt` and `installed-app-pe-analysis.txt`.
+
+Installer and existing application identity
+--------------------------------------------
+* Supplied installer is x86 PE32, PE image base 0x400000, with Inno Setup metadata. Version resource reports product version 1.0 and company `ST-MWG-01`; legal copyright names Instant, Inc. Windows Authenticode verification reported Valid, signer Wuxi Instant Microelectronics Co., Ltd.
+* Existing `GamingMouse.exe` is x86 PE32, file/product version 1.0.0.1, file description `Gaming Mouse`, with MFC RTTI strings including `IST_GMouseApp`, `IST_GMouseDlg`, `MouseAdvPage`, and `MouseLedPage`. Its Authenticode signature also verified Valid under Wuxi Instant Microelectronics Co., Ltd.
+* No standalone DLL is present in the pre-existing ST-MWG-01 app directory. HID and SetupAPI imports resolve to standard Windows DLLs.
+
+Device and interface selection in GamingMouse.exe
+-------------------------------------------------
+* RVA 0x158a6: call to `HidD_GetHidGuid`. RVA 0x158b6: call to `SetupDiGetClassDevsW`; its fourth argument is 0x12 (`DIGCF_PRESENT | DIGCF_DEVICEINTERFACE`). RVA 0x158e1: `SetupDiEnumDeviceInterfaces`. RVAs 0x15904 and 0x15940: `SetupDiGetDeviceInterfaceDetailW`.
+* RVA 0x15972: call to `HidD_GetAttributes`; immediately before it the code initializes HIDD_ATTRIBUTES.Size to 0x0C. The code reads VendorID from the attributes at offset 4 and ProductID at offset 6, and compares each against built-in candidate values.
+* The target-relevant constants are in the app's data at VAs 0x602014 and 0x602018 (file offset 0x1FFE14): DWORDs 0x000030FA and 0x00001701. The code checks the vendor and product values in separate candidate lists rather than an explicit paired table. This proves that both target values are accepted by the software's filters; it does not establish that cross-pair combinations are rejected.
+* RVAs 0x15ab4 and 0x15ac1 call `HidD_GetPreparsedData` and `HidP_GetCaps`. The parsed caps code accepts a top-level usage of 1 on vendor-defined usage page 0xFF00 or 0xFF01. It does not select a standard keyboard usage page. The Windows cache shows both FF00 and FF01 collections in the target mouse's own MI_01 tree, but did not expose their usage IDs; which of the two the app uses for a particular session is unresolved.
+* This supports a strict Ubuntu-side selector: exact 30FA:1701 parent, then the vendor-defined collection(s) associated with that parent. Do not select by vendor string, vendor ID alone, or generic HID class. The target's own keyboard collection remains a separate collection from the vendor usage collection.
+
+Feature-report path and observed bytes
+--------------------------------------
+* Imports and call references include `HidD_GetFeature`, `HidD_SetFeature`, and `HidP_GetCaps`. Static x86 thunk tracing found one `HidD_GetFeature` call site and 16 `HidD_SetFeature` call sites.
+* The shared feature buffer is referenced at VA 0x608888. Before SetFeature calls, code reads a 16-bit length from VA 0x608840 and pushes that length, the buffer, and a handle. The numeric runtime length and its assignment source were not resolved; `HidP_GetCaps` is used but the precise dataflow into 0x608840 remains unproven.
+* At RVA 0x1C875, code sets buffer byte 0 to 0x07 before a `HidD_GetFeature` call. SetFeature code writes report ID 0x07 and observed second-byte selectors 0x09, 0x11, 0x15, and 0x17. Examples: bytes `[0]=0x07,[1]=0x15` near RVA 0x18C6D; `[1]=0x17` and `[3]=CL` near RVA 0x18D06; `[1]=0x11` and `[3]=0` near RVA 0x277C6; `[0]=0x07,[1]=0x09` near RVAs 0x287ED and 0x3203F. These are observed feature-buffer values, not decoded feature names.
+* The app therefore uses HID Feature Reports rather than a kernel driver-specific protocol. Report length, command semantics, value encoding, per-command timing, acknowledgement behavior, and any nonvolatile commit command remain unknown. No Feature Report request was issued during this research.
+
+Windows settings and host-side keyboard paths
+----------------------------------------------
+* `SystemParametersInfoW` has 22 statically referenced calls. At RVAs 0x19FB1 and 0x19FCD, the UI path passes action values 0x70 and 0x71, which are `SPI_GETMOUSESPEED` and `SPI_SETMOUSESPEED`. A feature-report call is adjacent at RVA 0x19F95. This strongly ties the app's sensitivity path to Windows pointer speed as well as a HID feature path; the exact slider-to-value mapping is not resolved.
+* No callsite was identified with the wheel-line actions 0x68/0x69 (`SPI_GET/SETWHEELSCROLLLINES`). The manual's Scroll Speed control may therefore be device-side, but this remains an inference until a targeted call path or capture confirms it.
+* `SetWindowsHookExW` includes a call at RVA 0x1DD47 with hook id 0x0D (`WH_KEYBOARD_LL`). The executable also calls `GetAsyncKeyState` and `keybd_event` (call sites at RVAs 0x192D0 and 0x1965D). Together with the manual's keyboard-recording workflow, this confirms host-side keyboard capture/synthesis code paths. Macro recording is host-involved; whether macro playback is entirely host-side or also uploaded for device execution is not established.
+
+Profile, reset, apply, and persistence evidence
+-----------------------------------------------
+* Win32 INI read/write APIs have 41 and 25 static call references respectively. Strings and local config files show profile sections and fields such as DPI, wheel speed, lighting, button mapping, macro mode, and fire interval.
+* The manual says Apply saves key mappings and performance changes, describes four profiles, and presents Import, Export, and Reset controls. App strings include `CfgReset`, `CfgReset_EN5`, `DPI_LEVEL`, `MACRO_MODE2`, `macroGrp.ini`, and reset/import/export macro-group menu labels.
+* No explicit flash, EEPROM, SRAM, NVRAM, write-protect, or commit marker was identified in the inspected executable strings/resources. This absence does not identify the device's memory technology. The user's non-persistence observation also does not identify it.
+
+Timing
+------
+`Sleep` is imported and has 19 static call references, but no reliable delay was tied to a specific feature-report command. The report pacing and any inter-command delay remain unknown.
+
+Capture-tool filtering evidence
+-------------------------------
+`USBPcapCMD.exe` version 1.5.4.0 was inspected statically, not launched. Its extcap strings expose a `--devices` address list described as capturing only devices whose USB addresses are listed, and include `USBPcapInitAddressFilter`. The advertised options include no endpoint or transfer-type filter. The local Wireshark `dumpcap.html` says capture filters are handled by the pcap library, but support for filtering USBPcap DLT 249 traffic by endpoint and transfer type was not verified. A display filter is applied after capture and cannot prevent packets from being stored. Because the mouse's keyboard collection shares its USB parent, parent-address filtering alone cannot guarantee exclusion of that collection's interrupt-IN reports.

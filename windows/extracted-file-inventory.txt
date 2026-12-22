@@ -1,0 +1,279 @@
+HISTORICAL SCOPE NOTICE (added 2026-11-25)
+The original inventory below records PE extraction and a pre-existing installed
+directory at the initial observation time. Installed assets were not all copied.
+The vendor app was found already running; research did not launch or close it.
+Later separately approved live work is in live-dpi/. See windows-findings.md.
+Current portable files are listed in the FINAL RETAINED section at the end.
+
+Installer payload extraction result
+The 7-Zip PE handler extracted PE sections, resources, the raw [0] overlay, and certificate data. It did not decode an Inno Setup application payload. See windows-findings.md for the missing innoextract/innounp tools and limitations.
+
+Installer PE components exposed by 7-Zip 26.01
+.bss | 0 bytes
+.data | 3208 bytes
+.idata | 3588 bytes
+.itext | 3940 bytes
+.rdata | 24 bytes
+.rsrc_1 | 53 bytes
+.rsrc\0\RCDATA\11111 | 44 bytes
+.rsrc\0\RCDATA\DVCLAL | 16 bytes
+.rsrc\0\RCDATA\PACKAGEINFO | 336 bytes
+.rsrc\0\string.txt | 3802 bytes
+.rsrc\1033\GROUP_ICON\MAINICON | 188 bytes
+.rsrc\1033\ICON\1.ico | 766 bytes
+.rsrc\1033\ICON\10.ico | 4286 bytes
+.rsrc\1033\ICON\11.ico | 2462 bytes
+.rsrc\1033\ICON\12.ico | 1742 bytes
+.rsrc\1033\ICON\13.ico | 1150 bytes
+.rsrc\1033\ICON\2.ico | 318 bytes
+.rsrc\1033\ICON\3.ico | 3774 bytes
+.rsrc\1033\ICON\4.ico | 2238 bytes
+.rsrc\1033\ICON\5.ico | 1406 bytes
+.rsrc\1033\ICON\6 | 51943 bytes
+.rsrc\1033\ICON\7.ico | 16958 bytes
+.rsrc\1033\ICON\8.ico | 9662 bytes
+.rsrc\1033\ICON\9.ico | 6782 bytes
+.rsrc\1033\MANIFEST\1 | 1591 bytes
+.rsrc\1033\RCDATA\CHARTABLE | 33512 bytes
+.rsrc\1033\version.txt | 1956 bytes
+.text | 62020 bytes
+.tls | 0 bytes
+[0] | 3746232 bytes
+CERTIFICATE | 12232 bytes
+
+Pre-existing ST-MWG-01 installation inspected statically; not extracted by this research and never launched
+config_backup.ini | 7639 bytes
+config.ini | 7731 bytes
+constMacro.dat | 31987 bytes
+GamingMouse.exe | 2440136 bytes
+Macro_CN.dat | 38377 bytes
+Macro_EN.dat | 9610 bytes
+setup.ini | 50 bytes
+skins\advanced menu_down.jpg | 46250 bytes
+skins\advanced menu_mask.bmp | 59888 bytes
+skins\advanced menu_mask.jpg | 15765 bytes
+skins\advanced menu_normal.jpg | 30011 bytes
+skins\advanced menu_over.jpg | 40994 bytes
+skins\advanced_down.jpg | 214273 bytes
+skins\advanced_normal.jpg | 186181 bytes
+skins\advanced_over.jpg | 198548 bytes
+skins\close.png | 1068 bytes
+skins\color_down_purple.jpg | 183962 bytes
+skins\color_normal_gray.jpg | 163653 bytes
+skins\color_normal_pink.jpg | 179665 bytes
+skins\color_over_blue.jpg | 190555 bytes
+skins\color_over_red.jpg | 187954 bytes
+skins\dpi_slider.jpg | 363281 bytes
+skins\INI_CN\defMacro.dat | 38377 bytes
+skins\INI_CN\language.ini | 2714 bytes
+skins\INI_CN\LBWarning.ini | 382 bytes
+skins\INI_CN\macro\.dat | 12810 bytes
+skins\INI_CN\macro\macroGrp.ini | 286 bytes
+skins\INI_CN\macroReset\macroGrp.ini | 286 bytes
+skins\INI_CN\skin_advance.ini | 2212 bytes
+skins\INI_CN\skin_color.ini | 532 bytes
+skins\INI_CN\skin_keyset.ini | 270 bytes
+skins\INI_CN\skin_mac.ini | 1204 bytes
+skins\INI_CN\skin_main.ini | 4094 bytes
+skins\INI_EN\defMacro.dat | 3218 bytes
+skins\INI_EN\language_en.ini | 1765 bytes
+skins\INI_EN\LBWarning_en.ini | 318 bytes
+skins\INI_EN\macro\.dat | 9613 bytes
+skins\INI_EN\macro\macroGrp.ini | 286 bytes
+skins\INI_EN\macroReset\macroGrp.ini | 286 bytes
+skins\INI_EN\skin_advance_en.ini | 2190 bytes
+skins\INI_EN\skin_color_en.ini | 536 bytes
+skins\INI_EN\skin_keyset_en.ini | 308 bytes
+skins\INI_EN\skin_mac_en.ini | 1190 bytes
+skins\INI_EN\skin_main_en.ini | 9840 bytes
+skins\keyset_down.jpg | 35973 bytes
+skins\keyset_mask.jpg | 2852 bytes
+skins\keyset_normal.jpg | 33327 bytes
+skins\keyset_over.jpg | 35973 bytes
+skins\mac_down.jpg | 161028 bytes
+skins\mac_normal.jpg | 153894 bytes
+skins\mac_over.jpg | 166098 bytes
+skins\MacMenu\Insert_down.jpg | 16369 bytes
+skins\MacMenu\Insert_mask.jpg | 2285 bytes
+skins\MacMenu\Insert_normal.jpg | 13839 bytes
+skins\MacMenu\Insert_over.jpg | 16369 bytes
+skins\MacMenu\Insert2th_down.jpg | 15309 bytes
+skins\MacMenu\Insert2th_mask.jpg | 2211 bytes
+skins\MacMenu\Insert2th_normal.jpg | 13570 bytes
+skins\MacMenu\Insert2th_over.jpg | 15309 bytes
+skins\MacMenu\MacG_down.jpg | 18089 bytes
+skins\MacMenu\MacG_mask.jpg | 2624 bytes
+skins\MacMenu\MacG_normal.jpg | 13444 bytes
+skins\MacMenu\MacG_over.jpg | 18089 bytes
+skins\MacMenu\MacR_down.jpg | 10905 bytes
+skins\MacMenu\MacR_mask.jpg | 1822 bytes
+skins\MacMenu\MacR_normal.jpg | 10767 bytes
+skins\MacMenu\MacR_over.jpg | 10905 bytes
+skins\main_down.jpg | 230035 bytes
+skins\main_mask.bak.jpg | 24943 bytes
+skins\main_mask.jpg | 10052 bytes
+skins\main_normal.jpg | 217997 bytes
+skins\main_over.jpg | 227646 bytes
+skins\menu_down.jpg | 43108 bytes
+skins\menu_mask.bmp | 68752 bytes
+skins\menu_mask.jpg | 15608 bytes
+skins\menu_normal.jpg | 30608 bytes
+skins\menu_over.jpg | 42019 bytes
+skins\moveRect.png | 26890 bytes
+skins\open.png | 578 bytes
+skins\warning_down.jpg | 30806 bytes
+skins\warning_mask.bmp | 89096 bytes
+skins\warning_mask.jpg | 2528 bytes
+skins\warning_normal.jpg | 28710 bytes
+skins\warning_over.jpg | 30798 bytes
+unins000.dat | 22173 bytes
+unins000.exe | 1301885 bytes
+
+Resources extracted from the pre-existing GamingMouse.exe
+.rsrc\2052\string.txt | 7880 bytes
+.rsrc\2052\version.txt | 1388 bytes
+
+Other retained research material: manual-text.txt and manual-pages/page-01 through page-13 PNG renders; manual-contact-sheet.png; installer-pe-analysis.txt; installed-app-pe-analysis.txt; usbpcapcmd-static-analysis.txt; pe_static.py; profile-format-evidence.txt; mouse-only-metadata.txt; static-analysis-evidence.txt; windows-findings.md.
+
+=== FINAL RETAINED-ARTIFACT INVENTORY (2026-11-25) ===
+Scope: actual files retained under research/windows; paths are relative.
+Index excludes itself, asset-hashes.txt and artifact-manifest.sha256 to avoid
+self-reference. The manifest separately covers both indexes.
+Format: path | bytes | observed PE versions where available
+
+DumpRelevantFunctions.java | 2135
+controls-coverage.md | 11005
+ghidra-analysis.log | 58160
+ghidra-function-decompilation.txt | 18846
+ghidra-project/MouseResearch.gpr | 0
+ghidra-project/MouseResearch.rep/idata/00/00000000.prp | 501
+ghidra-project/MouseResearch.rep/idata/00/~00000000.db/db.2.gbf | 62701568
+ghidra-project/MouseResearch.rep/idata/00/~00000000.db/db.3.gbf | 62701568
+ghidra-project/MouseResearch.rep/idata/~index.bak | 115
+ghidra-project/MouseResearch.rep/idata/~index.dat | 115
+ghidra-project/MouseResearch.rep/project.prp | 165
+ghidra-project/MouseResearch.rep/user/~index.dat | 63
+ghidra-project/MouseResearch.rep/versioned/~index.bak | 63
+ghidra-project/MouseResearch.rep/versioned/~index.dat | 63
+ghidra_decompile.py | 2958
+installed-app-pe-analysis.txt | 97373
+installed-app-resources/.rsrc/2052/string.txt | 7880
+installed-app-resources/.rsrc/2052/version.txt | 1388
+installer-pe-analysis.txt | 28947
+installer-pe-components/.bss | 0
+installer-pe-components/.data | 3208
+installer-pe-components/.idata | 3588
+installer-pe-components/.itext | 3940
+installer-pe-components/.rdata | 24
+installer-pe-components/.rsrc/0/RCDATA/11111 | 44
+installer-pe-components/.rsrc/0/RCDATA/DVCLAL | 16
+installer-pe-components/.rsrc/0/RCDATA/PACKAGEINFO | 336
+installer-pe-components/.rsrc/0/string.txt | 3802
+installer-pe-components/.rsrc/1033/GROUP_ICON/MAINICON | 188
+installer-pe-components/.rsrc/1033/ICON/1.ico | 766
+installer-pe-components/.rsrc/1033/ICON/10.ico | 4286
+installer-pe-components/.rsrc/1033/ICON/11.ico | 2462
+installer-pe-components/.rsrc/1033/ICON/12.ico | 1742
+installer-pe-components/.rsrc/1033/ICON/13.ico | 1150
+installer-pe-components/.rsrc/1033/ICON/2.ico | 318
+installer-pe-components/.rsrc/1033/ICON/3.ico | 3774
+installer-pe-components/.rsrc/1033/ICON/4.ico | 2238
+installer-pe-components/.rsrc/1033/ICON/5.ico | 1406
+installer-pe-components/.rsrc/1033/ICON/6 | 51943
+installer-pe-components/.rsrc/1033/ICON/7.ico | 16958
+installer-pe-components/.rsrc/1033/ICON/8.ico | 9662
+installer-pe-components/.rsrc/1033/ICON/9.ico | 6782
+installer-pe-components/.rsrc/1033/MANIFEST/1 | 1591
+installer-pe-components/.rsrc/1033/RCDATA/CHARTABLE | 33512
+installer-pe-components/.rsrc/1033/version.txt | 1956
+installer-pe-components/.rsrc_1 | 53
+installer-pe-components/.text | 62020
+installer-pe-components/.tls | 0
+installer-pe-components/CERTIFICATE | 12232
+installer-pe-components/[0] | 3746232
+live-dpi/apply-batch-differences.json | 1393
+live-dpi/capinfos.txt | 1194
+live-dpi/capture-audit.json | 490
+live-dpi/config-after-restore.ini | 7731
+live-dpi/config-backup-after-restore.ini | 7639
+live-dpi/config-backup-before.ini | 7639
+live-dpi/config-before.ini | 7731
+live-dpi/config-restoration.json | 374
+live-dpi/control-transfers.json | 32983
+live-dpi/controlled-dpi-02.pcap | 34086
+live-dpi/controlled-dpi.pcap | 24
+live-dpi/live-analysis.md | 9784
+live-dpi/operator-events.json | 1613
+live-dpi/set-feature-reports.tsv | 2673
+live-dpi/target-capture-mapping.json | 1259
+macro-persistence-analysis.txt | 12025
+manual-contact-sheet.png | 530237
+manual-pages/page-01.png | 203353
+manual-pages/page-02.png | 204527
+manual-pages/page-03.png | 237135
+manual-pages/page-04.png | 210191
+manual-pages/page-05.png | 225705
+manual-pages/page-06.png | 221592
+manual-pages/page-07.png | 175199
+manual-pages/page-08.png | 150554
+manual-pages/page-09.png | 209612
+manual-pages/page-10.png | 296524
+manual-pages/page-11.png | 182445
+manual-pages/page-12.png | 192244
+manual-pages/page-13.png | 162576
+manual-text.txt | 70224
+mouse-only-metadata.txt | 4357
+pe_static.py | 8202
+profile-format-evidence.txt | 2606
+protocol-catalog.md | 21099
+sources/GamingMouse.exe | 2440136 | FileVersion=1.0.0.1; ProductVersion=1.0.0.1
+sources/SWAPITECH_FIGHTER_SOFTWARE_MANUAL.pdf | 6240233
+sources/SWAPITECH_FIGHTER_ST-MWG-01.exe | 3978624 | FileVersion=not specified; ProductVersion=1.0
+static-analysis-evidence.txt | 9386
+tool-provenance.md | 7706
+tools/USBPcap.h | 6014
+tools/__pycache__/target_capture_mapping.cpython-312.pyc | 4389
+tools/analyze_control_capture.py | 3672
+tools/capture_access_check.py | 344
+tools/finalize_handoff.py | 7688
+tools/ghidra/StaticBootstrap.java | 707
+tools/ghidra/StaticControlBootstrap.java | 718
+tools/ghidra/StaticControls.class | 7112
+tools/ghidra/StaticControls.java | 4644
+tools/ghidra/StaticExport.class | 7680
+tools/ghidra/StaticExport.java | 5203
+tools/ghidra/application.properties.txt | 663
+tools/ghidra/bootstrap/StaticBootstrap.class | 1063
+tools/ghidra/bootstrap/StaticControlBootstrap.class | 1079
+tools/ghidra/controls-export.log | 176958
+tools/ghidra/expanded-export.log | 215002
+tools/ghidra/javac-args.txt | 26945
+tools/ghidra/javac-controls-args.txt | 26947
+tools/ghidra/javac-controls.log | 1511
+tools/ghidra/javac.log | 1511
+tools/ghidra/jdk-release.txt | 1651
+tools/ghidra/protocol-notes.md | 8026
+tools/ghidra/run-export.cmd | 450
+tools/ghidra/standalone-export.log | 74419
+tools/hid-caps/README.txt | 1924
+tools/hid-caps/read_vendor_caps.py | 4433
+tools/hid-caps/target-subtree-interfaces.txt | 2133
+tools/hid-caps/vendor-caps.json | 2331
+tools/installed-tool-identities.json | 1174
+tools/read_windows_mouse_settings.py | 424
+tools/restore-vendor-config.ps1 | 1259
+tools/target_capture_mapping.py | 2384
+tools/tool-archive-identities.json | 435
+tools/usbpcap-cmd.c | 51767
+tools/usbpcap-descriptors.c | 13239
+tools/usbpcap-enum.c | 30278
+tools/usbpcap-filters.c | 10015
+tools/usbpcap-iocontrol.c | 2969
+tools/usbpcap-source-tree.json | 17122
+tools/usbpcap-thread.c | 12010
+ui-skin-evidence/language_en.ini | 1765
+ui-skin-evidence/skin_advance_en.ini | 2190
+ui-skin-evidence/skin_color_en.ini | 536
+ui-skin-evidence/skin_main_en.ini | 9840
+usbpcapcmd-static-analysis.txt | 14013
+windows-findings.md | 17013

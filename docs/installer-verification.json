@@ -1,0 +1,14 @@
+{
+  "installer_sha256": "173d6d6c6d4e29628f7927072ac7d89a40e1deea61b491ae8fa41a8c53c84e94",
+  "installer_type": "Inno Setup 5.5.7 unicode",
+  "payload_binary_sha256": "dd965474e2fb9ed0d72739215fa79b7a016c25d1347c4448d339c400c7e31dc4",
+  "windows_analyzed_binary_sha256": "dd965474e2fb9ed0d72739215fa79b7a016c25d1347c4448d339c400c7e31dc4",
+  "binary_identical": true,
+  "payload_file_count": 83,
+  "skin_matches": {
+    "skin_main_en.ini": true,
+    "language_en.ini": true,
+    "skin_color_en.ini": true,
+    "skin_advance_en.ini": true
+  }
+}

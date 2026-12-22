@@ -1,0 +1,37 @@
+[
+  {
+    "Path": "C:\\Program Files\\7-Zip\\7z.exe",
+    "Bytes": 576512,
+    "FileVersion": "26.01",
+    "ProductVersion": "26.01",
+    "SHA256": "2bff20bd679d45166b8c2d039044a4ca16189e6d69ff9c82345b4c1306986ec4"
+  },
+  {
+    "Path": "C:\\Program Files\\Wireshark\\Wireshark.exe",
+    "Bytes": 18683560,
+    "FileVersion": "4.6.7",
+    "ProductVersion": "4.6.7",
+    "SHA256": "e6d31f54036c28a9a81d0f641ceb79ae108d7d201159c83966af2ca9fe044ec0"
+  },
+  {
+    "Path": "C:\\Program Files\\Wireshark\\tshark.exe",
+    "Bytes": 623272,
+    "FileVersion": "4.6.7",
+    "ProductVersion": "4.6.7",
+    "SHA256": "78108cd2cab8981f4b1bbb9005da26524d5ec184a84670a122756fd5a2e3380a"
+  },
+  {
+    "Path": "C:\\Program Files\\Wireshark\\capinfos.exe",
+    "Bytes": 348840,
+    "FileVersion": "4.6.7",
+    "ProductVersion": "4.6.7",
+    "SHA256": "86192e3a5b3cbc3411dc9bc8db2287de729bb19d247b26d0749a1dba1089fb12"
+  },
+  {
+    "Path": "C:\\Program Files\\USBPcap\\USBPcapCMD.exe",
+    "Bytes": 56448,
+    "FileVersion": "1.5.4.0",
+    "ProductVersion": "1.5.4.0",
+    "SHA256": "8b13173e9453fda9914d707c732880de44081e20e1113b3a2c827abd7a28b15d"
+  }
+]

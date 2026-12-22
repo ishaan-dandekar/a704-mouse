@@ -1,0 +1,23 @@
+Configuration and profile format notes
+=======================================
+
+Historical scope note (2026-11-25): the values-omitted statements below apply
+to this initial format report. Later approved live research retained baseline
+and post-Apply config.ini/config_backup.ini snapshots, including their values,
+under live-dpi/ to prove restoration. Existing macro .dat contents were not
+copied into the handoff. See live-dpi/live-analysis.md and
+live-dpi/config-restoration.json for the inactive-profile side effect and final exact
+host-file restoration. Read/write call counts below came from heuristic raw
+byte-pattern analysis and are not an exhaustive validated call graph.
+
+Source is the pre-existing static installation at C:\Program Files (x86)\ST-MWG-01. No values or macro contents from the local profile files were copied into this report.
+
+* `config.ini` and `config_backup.ini` are line-oriented ANSI/ASCII INI files (`[section]` and `key=value`). They contain `Init`, `PRODUCTNAME`, `KEYNUM`, `Config1` through `Config6`, and multiple `CfgReset...` sections.
+* Profile-section key names include K0-K10, LED_STATUS, WHEEL_STATUS, MACRO_MODE2, DPI_SPEED, DPI_SET*, DPI_LEVEL, DPI_C_SET*, DPI_C2_SET*, DPI_E_SET*, DPI_E2_SET*, DPI_F_SET*, F_DPI_SET*, USB_SPEED, WHEEL_SPEED, and FIRE_TIME. The live profile values are intentionally omitted.
+* The manual presents four selectable profiles, while this installation's config template has six `ConfigN` sections. The active profile count and relationship between these sections and the four visible profile buttons are unresolved.
+* `constMacro.dat`, `Macro_CN.dat`, `Macro_EN.dat`, `skins\INI_EN\defMacro.dat`, and `skins\INI_EN\macro\.dat` are text files despite the `.dat` extension. Their structure begins with `[Macros]`, a `macroNum` field, and numeric-indexed entries whose values are long digit strings. The event schema, timing units, and firmware encoding are not established.
+* `skins\INI_EN\macro\macroGrp.ini` is UTF-16LE INI text with `MACRO_GROUP_NUM` and `MACRO_GROUP_NAME` sections. Group values are not included.
+* `setup.ini` is a short INI file with an `ID` section.
+* The app imports and references `GetPrivateProfileStringW`, `GetPrivateProfileIntW`, and `WritePrivateProfileStringW`; static call-site analysis found 41 reads and 25 writes to the Win32 profile API. This confirms host-side INI persistence paths, not hardware persistence.
+
+The inventory and SHA-256 values are in `asset-hashes.txt`. This directory was present before this research; its files were not extracted from the supplied installer during this task.

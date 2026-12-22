@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Swapitech Fighter Profile Editor
+Comment=Local profiles for ST-MWG-01; hardware writes unavailable in this version
+Exec=swapitech-fighter
+Icon=swapitech-fighter
+Terminal=false
+Categories=Settings;HardwareSettings;
+StartupNotify=true

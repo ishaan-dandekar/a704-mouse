@@ -1,0 +1,284 @@
+FILE SWAPITECH_FIGHTER_ST-MWG-01.exe
+SHA256 173d6d6c6d4e29628f7927072ac7d89a40e1deea61b491ae8fa41a8c53c84e94
+PE machine=0x014c sections=8 image_base=0x400000 optional_magic=0x010b
+SECTIONS name RVA virtual_size file_offset raw_size
+  .text 0x00001000 0xf244 0x00000400 0xf400
+  .itext 0x00011000 0xf64 0x0000f800 0x1000
+  .data 0x00012000 0xc88 0x00010800 0xe00
+  .bss 0x00013000 0x56bc 0x00011600 0x0
+  .idata 0x00019000 0xe04 0x00011600 0x1000
+  .tls 0x0001a000 0x8 0x00012600 0x0
+  .rdata 0x0001b000 0x18 0x00012600 0x200
+  .rsrc 0x0001c000 0x233cc 0x00012800 0x23400
+IMPORTS directory_rva=0x19000 size=0xe04
+  oleaut32.dll!SysFreeString IAT_RVA=0x19304
+  oleaut32.dll!SysReAllocStringLen IAT_RVA=0x19308
+  oleaut32.dll!SysAllocStringLen IAT_RVA=0x1930c
+  advapi32.dll!RegQueryValueExW IAT_RVA=0x19314
+  advapi32.dll!RegOpenKeyExW IAT_RVA=0x19318
+  advapi32.dll!RegCloseKey IAT_RVA=0x1931c
+  user32.dll!GetKeyboardType IAT_RVA=0x19324
+  user32.dll!LoadStringW IAT_RVA=0x19328
+  user32.dll!MessageBoxA IAT_RVA=0x1932c
+  user32.dll!CharNextW IAT_RVA=0x19330
+  kernel32.dll!GetACP IAT_RVA=0x19338
+  kernel32.dll!Sleep IAT_RVA=0x1933c
+  kernel32.dll!VirtualFree IAT_RVA=0x19340
+  kernel32.dll!VirtualAlloc IAT_RVA=0x19344
+  kernel32.dll!GetSystemInfo IAT_RVA=0x19348
+  kernel32.dll!GetTickCount IAT_RVA=0x1934c
+  kernel32.dll!QueryPerformanceCounter IAT_RVA=0x19350
+  kernel32.dll!GetVersion IAT_RVA=0x19354
+  kernel32.dll!GetCurrentThreadId IAT_RVA=0x19358
+  kernel32.dll!VirtualQuery IAT_RVA=0x1935c
+  kernel32.dll!WideCharToMultiByte IAT_RVA=0x19360
+  kernel32.dll!MultiByteToWideChar IAT_RVA=0x19364
+  kernel32.dll!lstrlenW IAT_RVA=0x19368
+  kernel32.dll!lstrcpynW IAT_RVA=0x1936c
+  kernel32.dll!LoadLibraryExW IAT_RVA=0x19370
+  kernel32.dll!GetThreadLocale IAT_RVA=0x19374
+  kernel32.dll!GetStartupInfoA IAT_RVA=0x19378
+  kernel32.dll!GetProcAddress IAT_RVA=0x1937c
+  kernel32.dll!GetModuleHandleW IAT_RVA=0x19380
+  kernel32.dll!GetModuleFileNameW IAT_RVA=0x19384
+  kernel32.dll!GetLocaleInfoW IAT_RVA=0x19388
+  kernel32.dll!GetCommandLineW IAT_RVA=0x1938c
+  kernel32.dll!FreeLibrary IAT_RVA=0x19390
+  kernel32.dll!FindFirstFileW IAT_RVA=0x19394
+  kernel32.dll!FindClose IAT_RVA=0x19398
+  kernel32.dll!ExitProcess IAT_RVA=0x1939c
+  kernel32.dll!WriteFile IAT_RVA=0x193a0
+  kernel32.dll!UnhandledExceptionFilter IAT_RVA=0x193a4
+  kernel32.dll!RtlUnwind IAT_RVA=0x193a8
+  kernel32.dll!RaiseException IAT_RVA=0x193ac
+  kernel32.dll!GetStdHandle IAT_RVA=0x193b0
+  kernel32.dll!CloseHandle IAT_RVA=0x193b4
+  kernel32.dll!TlsSetValue IAT_RVA=0x193bc
+  kernel32.dll!TlsGetValue IAT_RVA=0x193c0
+  kernel32.dll!LocalAlloc IAT_RVA=0x193c4
+  kernel32.dll!GetModuleHandleW IAT_RVA=0x193c8
+  user32.dll!CreateWindowExW IAT_RVA=0x193d0
+  user32.dll!TranslateMessage IAT_RVA=0x193d4
+  user32.dll!SetWindowLongW IAT_RVA=0x193d8
+  user32.dll!PeekMessageW IAT_RVA=0x193dc
+  user32.dll!MsgWaitForMultipleObjects IAT_RVA=0x193e0
+  user32.dll!MessageBoxW IAT_RVA=0x193e4
+  user32.dll!LoadStringW IAT_RVA=0x193e8
+  user32.dll!GetSystemMetrics IAT_RVA=0x193ec
+  user32.dll!ExitWindowsEx IAT_RVA=0x193f0
+  user32.dll!DispatchMessageW IAT_RVA=0x193f4
+  user32.dll!DestroyWindow IAT_RVA=0x193f8
+  user32.dll!CharUpperBuffW IAT_RVA=0x193fc
+  user32.dll!CallWindowProcW IAT_RVA=0x19400
+  kernel32.dll!WriteFile IAT_RVA=0x19408
+  kernel32.dll!WideCharToMultiByte IAT_RVA=0x1940c
+  kernel32.dll!WaitForSingleObject IAT_RVA=0x19410
+  kernel32.dll!VirtualQuery IAT_RVA=0x19414
+  kernel32.dll!VirtualProtect IAT_RVA=0x19418
+  kernel32.dll!VirtualFree IAT_RVA=0x1941c
+  kernel32.dll!VirtualAlloc IAT_RVA=0x19420
+  kernel32.dll!SizeofResource IAT_RVA=0x19424
+  kernel32.dll!SignalObjectAndWait IAT_RVA=0x19428
+  kernel32.dll!SetLastError IAT_RVA=0x1942c
+  kernel32.dll!SetFilePointer IAT_RVA=0x19430
+  kernel32.dll!SetEvent IAT_RVA=0x19434
+  kernel32.dll!SetErrorMode IAT_RVA=0x19438
+  kernel32.dll!SetEndOfFile IAT_RVA=0x1943c
+  kernel32.dll!ResetEvent IAT_RVA=0x19440
+  kernel32.dll!RemoveDirectoryW IAT_RVA=0x19444
+  kernel32.dll!ReadFile IAT_RVA=0x19448
+  kernel32.dll!MultiByteToWideChar IAT_RVA=0x1944c
+  kernel32.dll!LockResource IAT_RVA=0x19450
+  kernel32.dll!LoadResource IAT_RVA=0x19454
+  kernel32.dll!LoadLibraryW IAT_RVA=0x19458
+  kernel32.dll!GetWindowsDirectoryW IAT_RVA=0x1945c
+  kernel32.dll!GetVersionExW IAT_RVA=0x19460
+  kernel32.dll!GetVersion IAT_RVA=0x19464
+  kernel32.dll!GetUserDefaultLangID IAT_RVA=0x19468
+  kernel32.dll!GetThreadLocale IAT_RVA=0x1946c
+  kernel32.dll!GetSystemInfo IAT_RVA=0x19470
+  kernel32.dll!GetSystemDirectoryW IAT_RVA=0x19474
+  kernel32.dll!GetStdHandle IAT_RVA=0x19478
+  kernel32.dll!GetProcAddress IAT_RVA=0x1947c
+  kernel32.dll!GetModuleHandleW IAT_RVA=0x19480
+  kernel32.dll!GetModuleFileNameW IAT_RVA=0x19484
+  kernel32.dll!GetLocaleInfoW IAT_RVA=0x19488
+  kernel32.dll!GetLastError IAT_RVA=0x1948c
+  kernel32.dll!GetFullPathNameW IAT_RVA=0x19490
+  kernel32.dll!GetFileSize IAT_RVA=0x19494
+  kernel32.dll!GetFileAttributesW IAT_RVA=0x19498
+  kernel32.dll!GetExitCodeProcess IAT_RVA=0x1949c
+  kernel32.dll!GetEnvironmentVariableW IAT_RVA=0x194a0
+  kernel32.dll!GetDiskFreeSpaceW IAT_RVA=0x194a4
+  kernel32.dll!GetCurrentProcess IAT_RVA=0x194a8
+  kernel32.dll!GetCommandLineW IAT_RVA=0x194ac
+  kernel32.dll!GetCPInfo IAT_RVA=0x194b0
+  kernel32.dll!InterlockedExchange IAT_RVA=0x194b4
+  kernel32.dll!InterlockedCompareExchange IAT_RVA=0x194b8
+  kernel32.dll!FreeLibrary IAT_RVA=0x194bc
+  kernel32.dll!FormatMessageW IAT_RVA=0x194c0
+  kernel32.dll!FindResourceW IAT_RVA=0x194c4
+  kernel32.dll!EnumCalendarInfoW IAT_RVA=0x194c8
+  kernel32.dll!DeleteFileW IAT_RVA=0x194cc
+  kernel32.dll!CreateProcessW IAT_RVA=0x194d0
+  kernel32.dll!CreateFileW IAT_RVA=0x194d4
+  kernel32.dll!CreateEventW IAT_RVA=0x194d8
+  kernel32.dll!CreateDirectoryW IAT_RVA=0x194dc
+  kernel32.dll!CloseHandle IAT_RVA=0x194e0
+  advapi32.dll!RegQueryValueExW IAT_RVA=0x194e8
+  advapi32.dll!RegOpenKeyExW IAT_RVA=0x194ec
+  advapi32.dll!RegCloseKey IAT_RVA=0x194f0
+  advapi32.dll!OpenProcessToken IAT_RVA=0x194f4
+  advapi32.dll!LookupPrivilegeValueW IAT_RVA=0x194f8
+  comctl32.dll!InitCommonControls IAT_RVA=0x19500
+  kernel32.dll!Sleep IAT_RVA=0x19508
+  advapi32.dll!AdjustTokenPrivileges IAT_RVA=0x19510
+X86_IMPORT_CALLSITES opcode FF15=call [IAT], FF25=jump [IAT]
+  JMP oleaut32.dll!SysFreeString file_offset=0x590 RVA=0x1190 bytes[0x57c:0x59a]=41 00 8b c0 ff 25 0c 93 41 00 8b c0 ff 25 08 93 41 00 8b c0 ff 25 04 93 41 00 8b c0 ff 25
+  JMP oleaut32.dll!SysReAllocStringLen file_offset=0x588 RVA=0x1188 bytes[0x574:0x592]=41 00 8b c0 ff 25 5c 93 41 00 8b c0 ff 25 0c 93 41 00 8b c0 ff 25 08 93 41 00 8b c0 ff 25
+  JMP oleaut32.dll!SysAllocStringLen file_offset=0x580 RVA=0x1180 bytes[0x56c:0x58a]=41 00 8b c0 ff 25 60 93 41 00 8b c0 ff 25 5c 93 41 00 8b c0 ff 25 0c 93 41 00 8b c0 ff 25
+  JMP advapi32.dll!RegQueryValueExW file_offset=0x568 RVA=0x1168 bytes[0x554:0x572]=41 00 8b c0 ff 25 1c 93 41 00 8b c0 ff 25 18 93 41 00 8b c0 ff 25 14 93 41 00 8b c0 ff 25
+  JMP advapi32.dll!RegOpenKeyExW file_offset=0x560 RVA=0x1160 bytes[0x54c:0x56a]=41 00 8b c0 ff 25 64 93 41 00 8b c0 ff 25 1c 93 41 00 8b c0 ff 25 18 93 41 00 8b c0 ff 25
+  JMP advapi32.dll!RegCloseKey file_offset=0x558 RVA=0x1158 bytes[0x544:0x562]=41 00 8b c0 ff 25 68 93 41 00 8b c0 ff 25 64 93 41 00 8b c0 ff 25 1c 93 41 00 8b c0 ff 25
+  JMP user32.dll!GetKeyboardType file_offset=0x2adc RVA=0x36dc bytes[0x2ac8:0x2ae6]=97 20 8a 02 52 60 c4 25 75 f0 59 d5 6e 62 11 35 ae ca 7b c3 ff 25 24 93 41 00 8b c0 53 33
+  JMP user32.dll!LoadStringW file_offset=0x538 RVA=0x1138 bytes[0x524:0x542]=41 00 8b c0 ff 25 74 93 41 00 8b c0 ff 25 70 93 41 00 8b c0 ff 25 28 93 41 00 8b c0 ff 25
+  JMP user32.dll!MessageBoxA file_offset=0x4d8 RVA=0x10d8 bytes[0x4c4:0x4e2]=41 00 8b c0 ff 25 30 93 41 00 8b c0 ff 25 9c 93 41 00 8b c0 ff 25 2c 93 41 00 8b c0 ff 25
+  JMP user32.dll!CharNextW file_offset=0x4c8 RVA=0x10c8 bytes[0x4b4:0x4d2]=41 00 8b c0 ff 25 a4 93 41 00 8b c0 ff 25 a0 93 41 00 8b c0 ff 25 30 93 41 00 8b c0 ff 25
+  JMP kernel32.dll!GetACP file_offset=0x5850 RVA=0x6450 bytes[0x583c:0x585a]=c6 8b 53 04 e8 cf e9 ff ff 81 c4 00 20 00 00 5e 5b c3 8b c0 ff 25 38 93 41 00 8b c0 83 c4
+  JMP kernel32.dll!Sleep file_offset=0x5fc RVA=0x11fc bytes[0x5e8:0x606]=c3 8d 40 00 ff 25 44 93 41 00 8b c0 ff 25 40 93 41 00 8b c0 ff 25 3c 93 41 00 8b c0 e4 04
+  JMP kernel32.dll!VirtualFree file_offset=0x5f4 RVA=0x11f4 bytes[0x5e0:0x5fe]=24 30 8b c3 83 c4 44 5b c3 8d 40 00 ff 25 44 93 41 00 8b c0 ff 25 40 93 41 00 8b c0 ff 25
+  JMP kernel32.dll!VirtualAlloc file_offset=0x5ec RVA=0x11ec bytes[0x5d8:0x5f6]=24 2c 01 74 05 0f b7 5c 24 30 8b c3 83 c4 44 5b c3 8d 40 00 ff 25 44 93 41 00 8b c0 ff 25
+  JMP kernel32.dll!GetSystemInfo file_offset=0x5b8 RVA=0x11b8 bytes[0x5a4:0x5c2]=41 00 8b c0 ff 25 50 93 41 00 8b c0 ff 25 4c 93 41 00 8b c0 ff 25 48 93 41 00 8b c0 53 83
+  JMP kernel32.dll!GetTickCount file_offset=0x5b0 RVA=0x11b0 bytes[0x59c:0x5ba]=41 00 8b c0 ff 25 54 93 41 00 8b c0 ff 25 50 93 41 00 8b c0 ff 25 4c 93 41 00 8b c0 ff 25
+  JMP kernel32.dll!QueryPerformanceCounter file_offset=0x5a8 RVA=0x11a8 bytes[0x594:0x5b2]=41 00 8b c0 ff 25 58 93 41 00 8b c0 ff 25 54 93 41 00 8b c0 ff 25 50 93 41 00 8b c0 ff 25
+  JMP kernel32.dll!GetVersion file_offset=0x5a0 RVA=0x11a0 bytes[0x58c:0x5aa]=41 00 8b c0 ff 25 04 93 41 00 8b c0 ff 25 58 93 41 00 8b c0 ff 25 54 93 41 00 8b c0 ff 25
+  JMP kernel32.dll!GetCurrentThreadId file_offset=0x598 RVA=0x1198 bytes[0x584:0x5a2]=41 00 8b c0 ff 25 08 93 41 00 8b c0 ff 25 04 93 41 00 8b c0 ff 25 58 93 41 00 8b c0 ff 25
+  JMP kernel32.dll!VirtualQuery file_offset=0x578 RVA=0x1178 bytes[0x564:0x582]=41 00 8b c0 ff 25 14 93 41 00 8b c0 ff 25 60 93 41 00 8b c0 ff 25 5c 93 41 00 8b c0 ff 25
+  JMP kernel32.dll!WideCharToMultiByte file_offset=0x570 RVA=0x1170 bytes[0x55c:0x57a]=41 00 8b c0 ff 25 18 93 41 00 8b c0 ff 25 14 93 41 00 8b c0 ff 25 60 93 41 00 8b c0 ff 25
+  JMP kernel32.dll!MultiByteToWideChar file_offset=0x550 RVA=0x1150 bytes[0x53c:0x55a]=41 00 8b c0 ff 25 6c 93 41 00 8b c0 ff 25 68 93 41 00 8b c0 ff 25 64 93 41 00 8b c0 ff 25
+  JMP kernel32.dll!lstrlenW file_offset=0x548 RVA=0x1148 bytes[0x534:0x552]=41 00 8b c0 ff 25 28 93 41 00 8b c0 ff 25 6c 93 41 00 8b c0 ff 25 68 93 41 00 8b c0 ff 25
+  JMP kernel32.dll!lstrcpynW file_offset=0x540 RVA=0x1140 bytes[0x52c:0x54a]=41 00 8b c0 ff 25 70 93 41 00 8b c0 ff 25 28 93 41 00 8b c0 ff 25 6c 93 41 00 8b c0 ff 25
+  JMP kernel32.dll!LoadLibraryExW file_offset=0x530 RVA=0x1130 bytes[0x51c:0x53a]=41 00 8b c0 ff 25 78 93 41 00 8b c0 ff 25 74 93 41 00 8b c0 ff 25 70 93 41 00 8b c0 ff 25
+  JMP kernel32.dll!GetThreadLocale file_offset=0x528 RVA=0x1128 bytes[0x514:0x532]=41 00 8b c0 ff 25 7c 93 41 00 8b c0 ff 25 78 93 41 00 8b c0 ff 25 74 93 41 00 8b c0 ff 25
+  JMP kernel32.dll!GetStartupInfoA file_offset=0x520 RVA=0x1120 bytes[0x50c:0x52a]=41 00 8b c0 ff 25 80 93 41 00 8b c0 ff 25 7c 93 41 00 8b c0 ff 25 78 93 41 00 8b c0 ff 25
+  JMP kernel32.dll!GetProcAddress file_offset=0x518 RVA=0x1118 bytes[0x504:0x522]=41 00 8b c0 ff 25 84 93 41 00 8b c0 ff 25 80 93 41 00 8b c0 ff 25 7c 93 41 00 8b c0 ff 25
+  JMP kernel32.dll!GetModuleHandleW file_offset=0x510 RVA=0x1110 bytes[0x4fc:0x51a]=41 00 8b c0 ff 25 88 93 41 00 8b c0 ff 25 84 93 41 00 8b c0 ff 25 80 93 41 00 8b c0 ff 25
+  JMP kernel32.dll!GetModuleFileNameW file_offset=0x508 RVA=0x1108 bytes[0x4f4:0x512]=41 00 8b c0 ff 25 8c 93 41 00 8b c0 ff 25 88 93 41 00 8b c0 ff 25 84 93 41 00 8b c0 ff 25
+  JMP kernel32.dll!GetLocaleInfoW file_offset=0x500 RVA=0x1100 bytes[0x4ec:0x50a]=41 00 8b c0 ff 25 90 93 41 00 8b c0 ff 25 8c 93 41 00 8b c0 ff 25 88 93 41 00 8b c0 ff 25
+  JMP kernel32.dll!GetCommandLineW file_offset=0x4f8 RVA=0x10f8 bytes[0x4e4:0x502]=41 00 8b c0 ff 25 94 93 41 00 8b c0 ff 25 90 93 41 00 8b c0 ff 25 8c 93 41 00 8b c0 ff 25
+  JMP kernel32.dll!FreeLibrary file_offset=0x4f0 RVA=0x10f0 bytes[0x4dc:0x4fa]=41 00 8b c0 ff 25 98 93 41 00 8b c0 ff 25 94 93 41 00 8b c0 ff 25 90 93 41 00 8b c0 ff 25
+  JMP kernel32.dll!FindFirstFileW file_offset=0x4e8 RVA=0x10e8 bytes[0x4d4:0x4f2]=41 00 8b c0 ff 25 2c 93 41 00 8b c0 ff 25 98 93 41 00 8b c0 ff 25 94 93 41 00 8b c0 ff 25
+  JMP kernel32.dll!FindClose file_offset=0x4e0 RVA=0x10e0 bytes[0x4cc:0x4ea]=41 00 8b c0 ff 25 9c 93 41 00 8b c0 ff 25 2c 93 41 00 8b c0 ff 25 98 93 41 00 8b c0 ff 25
+  JMP kernel32.dll!ExitProcess file_offset=0x4d0 RVA=0x10d0 bytes[0x4bc:0x4da]=41 00 8b c0 ff 25 a0 93 41 00 8b c0 ff 25 30 93 41 00 8b c0 ff 25 9c 93 41 00 8b c0 ff 25
+  JMP kernel32.dll!WriteFile file_offset=0x4c0 RVA=0x10c0 bytes[0x4ac:0x4ca]=41 00 8b c0 ff 25 a8 93 41 00 8b c0 ff 25 a4 93 41 00 8b c0 ff 25 a0 93 41 00 8b c0 ff 25
+  JMP kernel32.dll!UnhandledExceptionFilter file_offset=0x4b8 RVA=0x10b8 bytes[0x4a4:0x4c2]=41 00 8b c0 ff 25 ac 93 41 00 8b c0 ff 25 a8 93 41 00 8b c0 ff 25 a4 93 41 00 8b c0 ff 25
+  JMP kernel32.dll!RtlUnwind file_offset=0x4b0 RVA=0x10b0 bytes[0x49c:0x4ba]=41 00 8b c0 ff 25 b0 93 41 00 8b c0 ff 25 ac 93 41 00 8b c0 ff 25 a8 93 41 00 8b c0 ff 25
+  JMP kernel32.dll!RaiseException file_offset=0x4a8 RVA=0x10a8 bytes[0x494:0x4b2]=6a 65 63 74 ff 25 b4 93 41 00 8b c0 ff 25 b0 93 41 00 8b c0 ff 25 ac 93 41 00 8b c0 ff 25
+  JMP kernel32.dll!GetStdHandle file_offset=0x4a0 RVA=0x10a0 bytes[0x48c:0x4aa]=84 38 40 00 07 54 4f 62 6a 65 63 74 ff 25 b4 93 41 00 8b c0 ff 25 b0 93 41 00 8b c0 ff 25
+  JMP kernel32.dll!CloseHandle file_offset=0x498 RVA=0x1098 bytes[0x484:0x4a2]=2c 38 40 00 48 38 40 00 84 38 40 00 07 54 4f 62 6a 65 63 74 ff 25 b4 93 41 00 8b c0 ff 25
+  JMP kernel32.dll!TlsSetValue file_offset=0x5928 RVA=0x6528 bytes[0x5914:0x5932]=41 00 8b c0 ff 25 c4 93 41 00 8b c0 ff 25 c0 93 41 00 8b c0 ff 25 bc 93 41 00 8b c0 50 6a
+  JMP kernel32.dll!TlsGetValue file_offset=0x5920 RVA=0x6520 bytes[0x590c:0x592a]=f8 5d c3 90 ff 25 c8 93 41 00 8b c0 ff 25 c4 93 41 00 8b c0 ff 25 c0 93 41 00 8b c0 ff 25
+  JMP kernel32.dll!LocalAlloc file_offset=0x5918 RVA=0x6518 bytes[0x5904:0x5922]=00 c3 e9 9d d9 ff ff eb f8 5d c3 90 ff 25 c8 93 41 00 8b c0 ff 25 c4 93 41 00 8b c0 ff 25
+  JMP kernel32.dll!GetModuleHandleW file_offset=0x5910 RVA=0x6510 bytes[0x58fc:0x591a]=59 64 89 10 68 0d 65 40 00 c3 e9 9d d9 ff ff eb f8 5d c3 90 ff 25 c8 93 41 00 8b c0 ff 25
+  JMP user32.dll!CreateWindowExW file_offset=0x5ce4 RVA=0x68e4 bytes[0x5cd0:0x5cee]=41 00 8b c0 ff 25 d8 93 41 00 8b c0 ff 25 d4 93 41 00 8b c0 ff 25 d0 93 41 00 8b c0 55 8b
+  JMP user32.dll!TranslateMessage file_offset=0x5cdc RVA=0x68dc bytes[0x5cc8:0x5ce6]=41 00 8b c0 ff 25 dc 93 41 00 8b c0 ff 25 d8 93 41 00 8b c0 ff 25 d4 93 41 00 8b c0 ff 25
+  JMP user32.dll!SetWindowLongW file_offset=0x5cd4 RVA=0x68d4 bytes[0x5cc0:0x5cde]=41 00 8b c0 ff 25 e0 93 41 00 8b c0 ff 25 dc 93 41 00 8b c0 ff 25 d8 93 41 00 8b c0 ff 25
+  JMP user32.dll!PeekMessageW file_offset=0x5ccc RVA=0x68cc bytes[0x5cb8:0x5cd6]=41 00 8b c0 ff 25 e4 93 41 00 8b c0 ff 25 e0 93 41 00 8b c0 ff 25 dc 93 41 00 8b c0 ff 25
+  JMP user32.dll!MsgWaitForMultipleObjects file_offset=0x5cc4 RVA=0x68c4 bytes[0x5cb0:0x5cce]=41 00 8b c0 ff 25 e8 93 41 00 8b c0 ff 25 e4 93 41 00 8b c0 ff 25 e0 93 41 00 8b c0 ff 25
+  JMP user32.dll!MessageBoxW file_offset=0x5cbc RVA=0x68bc bytes[0x5ca8:0x5cc6]=41 00 8b c0 ff 25 ec 93 41 00 8b c0 ff 25 e8 93 41 00 8b c0 ff 25 e4 93 41 00 8b c0 ff 25
+  JMP user32.dll!LoadStringW file_offset=0x5cb4 RVA=0x68b4 bytes[0x5ca0:0x5cbe]=41 00 8b c0 ff 25 f0 93 41 00 8b c0 ff 25 ec 93 41 00 8b c0 ff 25 e8 93 41 00 8b c0 ff 25
+  JMP user32.dll!GetSystemMetrics file_offset=0x5cac RVA=0x68ac bytes[0x5c98:0x5cb6]=41 00 8b c0 ff 25 f4 93 41 00 8b c0 ff 25 f0 93 41 00 8b c0 ff 25 ec 93 41 00 8b c0 ff 25
+  JMP user32.dll!ExitWindowsEx file_offset=0x5ca4 RVA=0x68a4 bytes[0x5c90:0x5cae]=41 00 8b c0 ff 25 f8 93 41 00 8b c0 ff 25 f4 93 41 00 8b c0 ff 25 f0 93 41 00 8b c0 ff 25
+  JMP user32.dll!DispatchMessageW file_offset=0x5c9c RVA=0x689c bytes[0x5c88:0x5ca6]=41 00 8b c0 ff 25 fc 93 41 00 8b c0 ff 25 f8 93 41 00 8b c0 ff 25 f4 93 41 00 8b c0 ff 25
+  JMP user32.dll!DestroyWindow file_offset=0x5c94 RVA=0x6894 bytes[0x5c80:0x5c9e]=41 00 8b c0 ff 25 00 94 41 00 8b c0 ff 25 fc 93 41 00 8b c0 ff 25 f8 93 41 00 8b c0 ff 25
+  JMP user32.dll!CharUpperBuffW file_offset=0x5c8c RVA=0x688c bytes[0x5c78:0x5c96]=41 00 8b c0 ff 25 08 94 41 00 8b c0 ff 25 00 94 41 00 8b c0 ff 25 fc 93 41 00 8b c0 ff 25
+  JMP user32.dll!CallWindowProcW file_offset=0x5c84 RVA=0x6884 bytes[0x5c70:0x5c8e]=41 00 8b c0 ff 25 0c 94 41 00 8b c0 ff 25 08 94 41 00 8b c0 ff 25 00 94 41 00 8b c0 ff 25
+  JMP kernel32.dll!WriteFile file_offset=0x5c7c RVA=0x687c bytes[0x5c68:0x5c86]=41 00 8b c0 ff 25 10 94 41 00 8b c0 ff 25 0c 94 41 00 8b c0 ff 25 08 94 41 00 8b c0 ff 25
+  JMP kernel32.dll!WideCharToMultiByte file_offset=0x5c74 RVA=0x6874 bytes[0x5c60:0x5c7e]=41 00 8b c0 ff 25 14 94 41 00 8b c0 ff 25 10 94 41 00 8b c0 ff 25 0c 94 41 00 8b c0 ff 25
+  JMP kernel32.dll!WaitForSingleObject file_offset=0x5c6c RVA=0x686c bytes[0x5c58:0x5c76]=41 00 8b c0 ff 25 18 94 41 00 8b c0 ff 25 14 94 41 00 8b c0 ff 25 10 94 41 00 8b c0 ff 25
+  JMP kernel32.dll!VirtualQuery file_offset=0x5c64 RVA=0x6864 bytes[0x5c50:0x5c6e]=41 00 8b c0 ff 25 1c 94 41 00 8b c0 ff 25 18 94 41 00 8b c0 ff 25 14 94 41 00 8b c0 ff 25
+  JMP kernel32.dll!VirtualProtect file_offset=0x5c5c RVA=0x685c bytes[0x5c48:0x5c66]=41 00 8b c0 ff 25 20 94 41 00 8b c0 ff 25 1c 94 41 00 8b c0 ff 25 18 94 41 00 8b c0 ff 25
+  JMP kernel32.dll!VirtualFree file_offset=0x5c54 RVA=0x6854 bytes[0x5c40:0x5c5e]=41 00 8b c0 ff 25 24 94 41 00 8b c0 ff 25 20 94 41 00 8b c0 ff 25 1c 94 41 00 8b c0 ff 25
+  JMP kernel32.dll!VirtualAlloc file_offset=0x5c4c RVA=0x684c bytes[0x5c38:0x5c56]=41 00 8b c0 ff 25 28 94 41 00 8b c0 ff 25 24 94 41 00 8b c0 ff 25 20 94 41 00 8b c0 ff 25
+  JMP kernel32.dll!SizeofResource file_offset=0x5c44 RVA=0x6844 bytes[0x5c30:0x5c4e]=41 00 8b c0 ff 25 2c 94 41 00 8b c0 ff 25 28 94 41 00 8b c0 ff 25 24 94 41 00 8b c0 ff 25
+  JMP kernel32.dll!SignalObjectAndWait file_offset=0x5c3c RVA=0x683c bytes[0x5c28:0x5c46]=41 00 8b c0 ff 25 30 94 41 00 8b c0 ff 25 2c 94 41 00 8b c0 ff 25 28 94 41 00 8b c0 ff 25
+  JMP kernel32.dll!SetLastError file_offset=0x5c34 RVA=0x6834 bytes[0x5c20:0x5c3e]=41 00 8b c0 ff 25 34 94 41 00 8b c0 ff 25 30 94 41 00 8b c0 ff 25 2c 94 41 00 8b c0 ff 25
+  JMP kernel32.dll!SetFilePointer file_offset=0x5c2c RVA=0x682c bytes[0x5c18:0x5c36]=41 00 8b c0 ff 25 38 94 41 00 8b c0 ff 25 34 94 41 00 8b c0 ff 25 30 94 41 00 8b c0 ff 25
+  JMP kernel32.dll!SetEvent file_offset=0x5c24 RVA=0x6824 bytes[0x5c10:0x5c2e]=41 00 8b c0 ff 25 3c 94 41 00 8b c0 ff 25 38 94 41 00 8b c0 ff 25 34 94 41 00 8b c0 ff 25
+  JMP kernel32.dll!SetErrorMode file_offset=0x5c1c RVA=0x681c bytes[0x5c08:0x5c26]=41 00 8b c0 ff 25 40 94 41 00 8b c0 ff 25 3c 94 41 00 8b c0 ff 25 38 94 41 00 8b c0 ff 25
+  JMP kernel32.dll!SetEndOfFile file_offset=0x5c14 RVA=0x6814 bytes[0x5c00:0x5c1e]=41 00 8b c0 ff 25 44 94 41 00 8b c0 ff 25 40 94 41 00 8b c0 ff 25 3c 94 41 00 8b c0 ff 25
+  JMP kernel32.dll!ResetEvent file_offset=0x5c0c RVA=0x680c bytes[0x5bf8:0x5c16]=41 00 8b c0 ff 25 48 94 41 00 8b c0 ff 25 44 94 41 00 8b c0 ff 25 40 94 41 00 8b c0 ff 25
+  JMP kernel32.dll!RemoveDirectoryW file_offset=0x5c04 RVA=0x6804 bytes[0x5bf0:0x5c0e]=41 00 8b c0 ff 25 4c 94 41 00 8b c0 ff 25 48 94 41 00 8b c0 ff 25 44 94 41 00 8b c0 ff 25
+  JMP kernel32.dll!ReadFile file_offset=0x5bfc RVA=0x67fc bytes[0x5be8:0x5c06]=41 00 8b c0 ff 25 50 94 41 00 8b c0 ff 25 4c 94 41 00 8b c0 ff 25 48 94 41 00 8b c0 ff 25
+  JMP kernel32.dll!MultiByteToWideChar file_offset=0x5bf4 RVA=0x67f4 bytes[0x5be0:0x5bfe]=41 00 8b c0 ff 25 54 94 41 00 8b c0 ff 25 50 94 41 00 8b c0 ff 25 4c 94 41 00 8b c0 ff 25
+  JMP kernel32.dll!LockResource file_offset=0x5bec RVA=0x67ec bytes[0x5bd8:0x5bf6]=41 00 8b c0 ff 25 58 94 41 00 8b c0 ff 25 54 94 41 00 8b c0 ff 25 50 94 41 00 8b c0 ff 25
+  JMP kernel32.dll!LoadResource file_offset=0x5be4 RVA=0x67e4 bytes[0x5bd0:0x5bee]=41 00 8b c0 ff 25 5c 94 41 00 8b c0 ff 25 58 94 41 00 8b c0 ff 25 54 94 41 00 8b c0 ff 25
+  JMP kernel32.dll!LoadLibraryW file_offset=0x5bdc RVA=0x67dc bytes[0x5bc8:0x5be6]=41 00 8b c0 ff 25 60 94 41 00 8b c0 ff 25 5c 94 41 00 8b c0 ff 25 58 94 41 00 8b c0 ff 25
+  JMP kernel32.dll!GetWindowsDirectoryW file_offset=0x5bd4 RVA=0x67d4 bytes[0x5bc0:0x5bde]=41 00 8b c0 ff 25 64 94 41 00 8b c0 ff 25 60 94 41 00 8b c0 ff 25 5c 94 41 00 8b c0 ff 25
+  JMP kernel32.dll!GetVersionExW file_offset=0x5bcc RVA=0x67cc bytes[0x5bb8:0x5bd6]=41 00 8b c0 ff 25 68 94 41 00 8b c0 ff 25 64 94 41 00 8b c0 ff 25 60 94 41 00 8b c0 ff 25
+  JMP kernel32.dll!GetVersion file_offset=0x5bc4 RVA=0x67c4 bytes[0x5bb0:0x5bce]=41 00 8b c0 ff 25 6c 94 41 00 8b c0 ff 25 68 94 41 00 8b c0 ff 25 64 94 41 00 8b c0 ff 25
+  JMP kernel32.dll!GetUserDefaultLangID file_offset=0x5bbc RVA=0x67bc bytes[0x5ba8:0x5bc6]=41 00 8b c0 ff 25 70 94 41 00 8b c0 ff 25 6c 94 41 00 8b c0 ff 25 68 94 41 00 8b c0 ff 25
+  JMP kernel32.dll!GetThreadLocale file_offset=0x5bb4 RVA=0x67b4 bytes[0x5ba0:0x5bbe]=41 00 8b c0 ff 25 74 94 41 00 8b c0 ff 25 70 94 41 00 8b c0 ff 25 6c 94 41 00 8b c0 ff 25
+  JMP kernel32.dll!GetSystemInfo file_offset=0x5bac RVA=0x67ac bytes[0x5b98:0x5bb6]=c2 08 00 90 ff 25 78 94 41 00 8b c0 ff 25 74 94 41 00 8b c0 ff 25 70 94 41 00 8b c0 ff 25
+  JMP kernel32.dll!GetSystemDirectoryW file_offset=0x5ba4 RVA=0x67a4 bytes[0x5b90:0x5bae]=eb f0 8b c3 5e 5b 59 5d c2 08 00 90 ff 25 78 94 41 00 8b c0 ff 25 74 94 41 00 8b c0 ff 25
+  JMP kernel32.dll!GetStdHandle file_offset=0x5b9c RVA=0x679c bytes[0x5b88:0x5ba6]=ff ff c3 e9 18 d7 ff ff eb f0 8b c3 5e 5b 59 5d c2 08 00 90 ff 25 78 94 41 00 8b c0 ff 25
+  JMP kernel32.dll!GetProcAddress file_offset=0x5b20 RVA=0x6720 bytes[0x5b0c:0x5b2a]=41 00 8b c0 ff 25 84 94 41 00 8b c0 ff 25 80 94 41 00 8b c0 ff 25 7c 94 41 00 8b c0 55 8b
+  JMP kernel32.dll!GetModuleHandleW file_offset=0x5b18 RVA=0x6718 bytes[0x5b04:0x5b22]=41 00 8b c0 ff 25 88 94 41 00 8b c0 ff 25 84 94 41 00 8b c0 ff 25 80 94 41 00 8b c0 ff 25
+  JMP kernel32.dll!GetModuleFileNameW file_offset=0x5b10 RVA=0x6710 bytes[0x5afc:0x5b1a]=41 00 8b c0 ff 25 8c 94 41 00 8b c0 ff 25 88 94 41 00 8b c0 ff 25 84 94 41 00 8b c0 ff 25
+  JMP kernel32.dll!GetLocaleInfoW file_offset=0x5b08 RVA=0x6708 bytes[0x5af4:0x5b12]=41 00 8b c0 ff 25 90 94 41 00 8b c0 ff 25 8c 94 41 00 8b c0 ff 25 88 94 41 00 8b c0 ff 25
+  JMP kernel32.dll!GetLastError file_offset=0x5b00 RVA=0x6700 bytes[0x5aec:0x5b0a]=41 00 8b c0 ff 25 94 94 41 00 8b c0 ff 25 90 94 41 00 8b c0 ff 25 8c 94 41 00 8b c0 ff 25
+  JMP kernel32.dll!GetFullPathNameW file_offset=0x5af8 RVA=0x66f8 bytes[0x5ae4:0x5b02]=41 00 8b c0 ff 25 98 94 41 00 8b c0 ff 25 94 94 41 00 8b c0 ff 25 90 94 41 00 8b c0 ff 25
+  JMP kernel32.dll!GetFileSize file_offset=0x5af0 RVA=0x66f0 bytes[0x5adc:0x5afa]=41 00 8b c0 ff 25 9c 94 41 00 8b c0 ff 25 98 94 41 00 8b c0 ff 25 94 94 41 00 8b c0 ff 25
+  JMP kernel32.dll!GetFileAttributesW file_offset=0x5ae8 RVA=0x66e8 bytes[0x5ad4:0x5af2]=41 00 8b c0 ff 25 a0 94 41 00 8b c0 ff 25 9c 94 41 00 8b c0 ff 25 98 94 41 00 8b c0 ff 25
+  JMP kernel32.dll!GetExitCodeProcess file_offset=0x5ae0 RVA=0x66e0 bytes[0x5acc:0x5aea]=41 00 8b c0 ff 25 a4 94 41 00 8b c0 ff 25 a0 94 41 00 8b c0 ff 25 9c 94 41 00 8b c0 ff 25
+  JMP kernel32.dll!GetEnvironmentVariableW file_offset=0x5ad8 RVA=0x66d8 bytes[0x5ac4:0x5ae2]=41 00 8b c0 ff 25 a8 94 41 00 8b c0 ff 25 a4 94 41 00 8b c0 ff 25 a0 94 41 00 8b c0 ff 25
+  JMP kernel32.dll!GetDiskFreeSpaceW file_offset=0x5ad0 RVA=0x66d0 bytes[0x5abc:0x5ada]=41 00 8b c0 ff 25 ac 94 41 00 8b c0 ff 25 a8 94 41 00 8b c0 ff 25 a4 94 41 00 8b c0 ff 25
+  JMP kernel32.dll!GetCurrentProcess file_offset=0x5ac8 RVA=0x66c8 bytes[0x5ab4:0x5ad2]=41 00 8b c0 ff 25 b0 94 41 00 8b c0 ff 25 ac 94 41 00 8b c0 ff 25 a8 94 41 00 8b c0 ff 25
+  JMP kernel32.dll!GetCommandLineW file_offset=0x5ac0 RVA=0x66c0 bytes[0x5aac:0x5aca]=c3 8d 40 00 ff 25 b4 94 41 00 8b c0 ff 25 b0 94 41 00 8b c0 ff 25 ac 94 41 00 8b c0 ff 25
+  JMP kernel32.dll!GetCPInfo file_offset=0x5ab8 RVA=0x66b8 bytes[0x5aa4:0x5ac2]=e8 e7 ff ff ff 5f 5e 5b c3 8d 40 00 ff 25 b4 94 41 00 8b c0 ff 25 b0 94 41 00 8b c0 ff 25
+  JMP kernel32.dll!InterlockedExchange file_offset=0x5ab0 RVA=0x66b0 bytes[0x5a9c:0x5aba]=f9 8b f2 8b d8 57 56 53 e8 e7 ff ff ff 5f 5e 5b c3 8d 40 00 ff 25 b4 94 41 00 8b c0 ff 25
+  JMP kernel32.dll!InterlockedCompareExchange file_offset=0x5a90 RVA=0x6690 bytes[0x5a7c:0x5a9a]=41 00 8b c0 ff 25 c0 94 41 00 8b c0 ff 25 bc 94 41 00 8b c0 ff 25 b8 94 41 00 8b c0 53 56
+  JMP kernel32.dll!FreeLibrary file_offset=0x5a88 RVA=0x6688 bytes[0x5a74:0x5a92]=41 00 8b c0 ff 25 c4 94 41 00 8b c0 ff 25 c0 94 41 00 8b c0 ff 25 bc 94 41 00 8b c0 ff 25
+  JMP kernel32.dll!FormatMessageW file_offset=0x5a80 RVA=0x6680 bytes[0x5a6c:0x5a8a]=41 00 8b c0 ff 25 c8 94 41 00 8b c0 ff 25 c4 94 41 00 8b c0 ff 25 c0 94 41 00 8b c0 ff 25
+  JMP kernel32.dll!FindResourceW file_offset=0x5a78 RVA=0x6678 bytes[0x5a64:0x5a82]=41 00 8b c0 ff 25 cc 94 41 00 8b c0 ff 25 c8 94 41 00 8b c0 ff 25 c4 94 41 00 8b c0 ff 25
+  JMP kernel32.dll!EnumCalendarInfoW file_offset=0x5a70 RVA=0x6670 bytes[0x5a5c:0x5a7a]=41 00 8b c0 ff 25 d0 94 41 00 8b c0 ff 25 cc 94 41 00 8b c0 ff 25 c8 94 41 00 8b c0 ff 25
+  JMP kernel32.dll!DeleteFileW file_offset=0x5a68 RVA=0x6668 bytes[0x5a54:0x5a72]=41 00 8b c0 ff 25 d4 94 41 00 8b c0 ff 25 d0 94 41 00 8b c0 ff 25 cc 94 41 00 8b c0 ff 25
+  JMP kernel32.dll!CreateProcessW file_offset=0x5a60 RVA=0x6660 bytes[0x5a4c:0x5a6a]=41 00 8b c0 ff 25 d8 94 41 00 8b c0 ff 25 d4 94 41 00 8b c0 ff 25 d0 94 41 00 8b c0 ff 25
+  JMP kernel32.dll!CreateFileW file_offset=0x5a58 RVA=0x6658 bytes[0x5a44:0x5a62]=41 00 8b c0 ff 25 dc 94 41 00 8b c0 ff 25 d8 94 41 00 8b c0 ff 25 d4 94 41 00 8b c0 ff 25
+  JMP kernel32.dll!CreateEventW file_offset=0x5a50 RVA=0x6650 bytes[0x5a3c:0x5a5a]=41 00 8b c0 ff 25 e0 94 41 00 8b c0 ff 25 dc 94 41 00 8b c0 ff 25 d8 94 41 00 8b c0 ff 25
+  JMP kernel32.dll!CreateDirectoryW file_offset=0x5a48 RVA=0x6648 bytes[0x5a34:0x5a52]=41 00 8b c0 ff 25 e8 94 41 00 8b c0 ff 25 e0 94 41 00 8b c0 ff 25 dc 94 41 00 8b c0 ff 25
+  JMP kernel32.dll!CloseHandle file_offset=0x5a40 RVA=0x6640 bytes[0x5a2c:0x5a4a]=41 00 8b c0 ff 25 ec 94 41 00 8b c0 ff 25 e8 94 41 00 8b c0 ff 25 e0 94 41 00 8b c0 ff 25
+  JMP advapi32.dll!RegQueryValueExW file_offset=0x5a38 RVA=0x6638 bytes[0x5a24:0x5a42]=41 00 8b c0 ff 25 f0 94 41 00 8b c0 ff 25 ec 94 41 00 8b c0 ff 25 e8 94 41 00 8b c0 ff 25
+  JMP advapi32.dll!RegOpenKeyExW file_offset=0x5a30 RVA=0x6630 bytes[0x5a1c:0x5a3a]=41 00 8b c0 ff 25 f4 94 41 00 8b c0 ff 25 f0 94 41 00 8b c0 ff 25 ec 94 41 00 8b c0 ff 25
+  JMP advapi32.dll!RegCloseKey file_offset=0x5a28 RVA=0x6628 bytes[0x5a14:0x5a32]=c3 8d 40 00 ff 25 f8 94 41 00 8b c0 ff 25 f4 94 41 00 8b c0 ff 25 f0 94 41 00 8b c0 ff 25
+  JMP advapi32.dll!OpenProcessToken file_offset=0x5a20 RVA=0x6620 bytes[0x5a0c:0x5a2a]=8b c3 e8 bd dc ff ff 5b c3 8d 40 00 ff 25 f8 94 41 00 8b c0 ff 25 f4 94 41 00 8b c0 ff 25
+  JMP advapi32.dll!LookupPrivilegeValueW file_offset=0x5a18 RVA=0x6618 bytes[0x5a04:0x5a22]=ff ff ff ba b4 27 41 00 8b c3 e8 bd dc ff ff 5b c3 8d 40 00 ff 25 f8 94 41 00 8b c0 ff 25
+  JMP comctl32.dll!InitCommonControls file_offset=0x5e8c RVA=0x6a8c bytes[0x5e78:0x5e96]=64 89 10 68 88 6a 40 00 c3 e9 22 d4 ff ff eb f8 5d c3 8b c0 ff 25 00 95 41 00 8b c0 55 8b
+  JMP kernel32.dll!Sleep file_offset=0x9fcc RVA=0xabcc bytes[0x9fb8:0x9fd6]=18 ad ff ff 8b 04 24 33 d2 89 50 14 83 c4 0c 5d 5f 5e 5b c3 ff 25 08 95 41 00 8b c0 53 56
+  JMP advapi32.dll!AdjustTokenPrivileges file_offset=0xd930 RVA=0xe530 bytes[0xd91c:0xd93a]=ff ff ff ff 04 00 00 00 2e 00 74 00 6d 00 70 00 00 00 00 00 ff 25 10 95 41 00 8b c0 83 c4
+RELEVANT_STRINGS file_offset encoding text
+  0x00006759 ascii EZeroDivide
+  0x00006c19 ascii EAssertionFailed
+  0x0000aef8 utf16le USERPROFILE
+  0x0000c378 utf16le LzmaDecode failed (%d)
+  0x0000ed20 utf16le /SAVEINF="filename"
+  0x0000ed4a utf16le Instructs Setup to save installation settings to the specified file.
+  0x0000f3f6 utf16le For more detailed information, please visit http://www.jrsoftware.org/ishelp/index.php?topic=setupcmdline
+  0x00011bae ascii GetKeyboardType
+  0x00011c00 ascii Sleep
+  0x00011db4 ascii UnhandledExceptionFilter
+  0x0001204c ascii ResetEvent
+  0x000123d8 ascii Sleep
+  0x0001c440 ascii LUSb
+  0x0002c3a8 utf16le Assertion failed
+  0x0002c9c4 utf16le Invalid numeric input
+  0x0003524e utf16le FileDescription
+  0x00035372 utf16le   2022 Instant, Inc.                                                                     
+  0x00035964 ascii         <dpiAware xmlns="http://schemas.microsoft.com/SMI/2005/WindowsSettings">true</dpiAware>
+  0x0011c540 ascii ZdpI
+  0x001a360d ascii  pid
+  0x00215941 ascii usbj
+  0x00262dee ascii &#VID
+  0x003c9433 ascii 'Wuxi Instant Microelectronics Co., Ltd.100.
+  0x003c9465 ascii 'Wuxi Instant Microelectronics Co., Ltd.0
+STRING_MATCH_COUNT 24

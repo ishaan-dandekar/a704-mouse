@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-25",
+  "profile": "Office (CurConfig=1)",
+  "before": {"dpi_stages":[2000,2400,3200,2400],"enabled_mask":"0f","current_stage_zero_based":0,"sensitivity_ui":5,"windows_pointer_speed":8,"scroll_lines":2,"fire_interval_ms_ui":8,"left_button":"Left Click"},
+  "apply_events": [
+    {"ui_action":"Apply DPI stage 1 = 2400","time_utc":"2026-11-25T12:35:28.152Z"},
+    {"ui_action":"Apply DPI stage 1 restored to 2000","time_utc":"2026-11-25T12:36:07.096Z"}
+  ],
+  "slider_note": "Initial drag displayed 3200; corrected to 2400 before first Apply. No control transfer preceded the first Apply in the successful capture.",
+  "after": {"dpi_stages":[2000,2400,3200,2400],"windows_pointer_speed":8,"scroll_lines":2,"left_button_ui":"Left Click","all_usbpcap_processes_stopped":true,"installed_config_exact_baseline_sha256":"541458ab7bdd758b62b2cb25d685ff0b783ff1d6c37296d61a639867c3a8f3e3"},
+  "capture_shutdown": "Console q did not stop the hidden helper. Stopped the specific parent, then its elevated worker via an elevated Stop-Process for PID 18816. capinfos and offline parser confirmed 724 complete records without truncation. No worker remained.",
+  "vendor_process": "GamingMouse.exe PID 7052 was already running when found; it was not launched or closed during this continuation. Closing it would execute an observed state-changing exit path.",
+  "limits": "No independent hardware-settings readback or physical DPI calibration; restoration is established by displayed values, sent restoration packets, Windows reads, and file hashes. No persistence, macro, reset, or profile-switch test."
+}

@@ -1,0 +1,63 @@
+{
+  "exact_parent": "USB\\VID_30FA&PID_1701\\5&1bff3bc1&0&7",
+  "method": "zero-access CreateFile; HidD_GetAttributes; HidD_GetPreparsedData; HidP_GetCaps; free/close",
+  "input_report_reads": 0,
+  "feature_requests": 0,
+  "output_reports": 0,
+  "attributes_size": 12,
+  "caps_size": 64,
+  "collections": [
+    {
+      "path": "\\\\?\\HID#VID_30FA&PID_1701&MI_01&Col03#7&2541ee9b&0&0002#{4d1e55b2-f16f-11cf-88cb-001111000030}",
+      "VID": "30fa",
+      "PID": "1701",
+      "VersionNumber": "0100",
+      "UsagePage": "ff00",
+      "caps": {
+        "Usage": 1,
+        "UsagePage": 65280,
+        "InputReportByteLength": 3,
+        "OutputReportByteLength": 0,
+        "FeatureReportByteLength": 0,
+        "NumberLinkCollectionNodes": 1,
+        "NumberInputButtonCaps": 0,
+        "NumberInputValueCaps": 1,
+        "NumberInputDataIndices": 1,
+        "NumberOutputButtonCaps": 0,
+        "NumberOutputValueCaps": 0,
+        "NumberOutputDataIndices": 0,
+        "NumberFeatureButtonCaps": 0,
+        "NumberFeatureValueCaps": 0,
+        "NumberFeatureDataIndices": 0
+      },
+      "caps_raw_hex": "010000ff030000000000000000000000000000000000000000000000000000000000000000000000000000000100000001000100000000000000000000000000",
+      "HidP_GetCaps_status": "0x110000"
+    },
+    {
+      "path": "\\\\?\\HID#VID_30FA&PID_1701&MI_01&Col04#7&2541ee9b&0&0003#{4d1e55b2-f16f-11cf-88cb-001111000030}",
+      "VID": "30fa",
+      "PID": "1701",
+      "VersionNumber": "0100",
+      "UsagePage": "ff01",
+      "caps": {
+        "Usage": 1,
+        "UsagePage": 65281,
+        "InputReportByteLength": 0,
+        "OutputReportByteLength": 0,
+        "FeatureReportByteLength": 8,
+        "NumberLinkCollectionNodes": 1,
+        "NumberInputButtonCaps": 0,
+        "NumberInputValueCaps": 0,
+        "NumberInputDataIndices": 0,
+        "NumberOutputButtonCaps": 0,
+        "NumberOutputValueCaps": 0,
+        "NumberOutputDataIndices": 0,
+        "NumberFeatureButtonCaps": 0,
+        "NumberFeatureValueCaps": 1,
+        "NumberFeatureDataIndices": 1
+      },
+      "caps_raw_hex": "010001ff000000000800000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000001000100",
+      "HidP_GetCaps_status": "0x110000"
+    }
+  ]
+}

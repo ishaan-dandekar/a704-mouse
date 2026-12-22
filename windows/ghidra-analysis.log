@@ -1,0 +1,626 @@
+2026-11-25 17:09:17 INFO  (LoggingInitialization) Using log config file: jar:file:/C:/Users/Ishaan/AppData/Local/Temp/Windows-Recon-Ghidra/ghidra_12.2_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-11-25 17:09:17 INFO  (LoggingInitialization) Using log file: C:\Users\Ishaan\Documents\Windows-Recon\research\windows\ghidra-analysis.log  
+2026-11-25 17:09:17 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
+2026-11-25 17:09:17 INFO  (Preferences) Loading user preferences: C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\appdata\ghidra\ghidra_12.2_PUBLIC\preferences  
+2026-11-25 17:09:17 INFO  (ClassSearcher) Searching for classes...  
+2026-11-25 17:09:18 INFO  (ClassSearcher) Class search complete (774 ms)  
+2026-11-25 17:09:18 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
+2026-11-25 17:09:18 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-11-25 17:09:18 INFO  (SecureRandomFactory) Random Number Generator initialization complete: SHA1PRNG  
+2026-11-25 17:09:18 INFO  (DefaultTrustManagerFactory) Loaded 35 trusted CA certificates from the OS trust store.  
+2026-11-25 17:09:18 INFO  (DefaultTrustManagerFactory) Loaded 117 trusted CA certificates from the Java default trust store.  
+2026-11-25 17:09:18 INFO  (FileCacheMaintenanceDaemon) Starting cache cleanup: C:\Users\Ishaan\AppData\Local\Temp\ghidra\fscache2  
+2026-11-25 17:09:18 INFO  (FileCacheMaintenanceDaemon) Finished cache cleanup, estimated storage used: 0  
+2026-11-25 17:09:18 INFO  (AnalyzeHeadless) Headless startup complete (1926 ms)  
+2026-11-25 17:09:18 INFO  (ClassSearcher) Class searcher loaded 60 extension points (19 false positives)  
+2026-11-25 17:09:18 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
+    C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\Swift\ghidra_scripts
+    C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts
+    C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    C:\Users\Ishaan\Documents\Windows-Recon\research\windows  
+2026-11-25 17:09:18 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
+2026-11-25 17:09:18 INFO  (HeadlessAnalyzer) Creating project: C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\project\MouseResearch  
+2026-11-25 17:09:18 DEBUG (DefaultProjectManager) No tools found; Installing default tools  
+2026-11-25 17:09:18 DEBUG (DefaultProjectManager) 	no recent project directories found  
+2026-11-25 17:09:18 ERROR (HeadlessAnalyzer) Abort due to error: Directory not found: C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\project  
+2026-11-25 17:09:49 INFO  (LoggingInitialization) Using log config file: jar:file:/C:/Users/Ishaan/AppData/Local/Temp/Windows-Recon-Ghidra/ghidra_12.2_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-11-25 17:09:49 INFO  (LoggingInitialization) Using log file: C:\Users\Ishaan\Documents\Windows-Recon\research\windows\ghidra-analysis.log  
+2026-11-25 17:09:49 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
+2026-11-25 17:09:49 INFO  (Preferences) Loading user preferences: C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\appdata\ghidra\ghidra_12.2_PUBLIC\preferences  
+2026-11-25 17:09:49 INFO  (ClassSearcher) Searching for classes...  
+2026-11-25 17:09:50 INFO  (ClassSearcher) Class search complete (768 ms)  
+2026-11-25 17:09:50 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
+2026-11-25 17:09:50 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-11-25 17:09:50 INFO  (SecureRandomFactory) Random Number Generator initialization complete: SHA1PRNG  
+2026-11-25 17:09:50 INFO  (DefaultTrustManagerFactory) Loaded 35 trusted CA certificates from the OS trust store.  
+2026-11-25 17:09:50 INFO  (DefaultTrustManagerFactory) Loaded 117 trusted CA certificates from the Java default trust store.  
+2026-11-25 17:09:50 INFO  (AnalyzeHeadless) Headless startup complete (1927 ms)  
+2026-11-25 17:09:50 INFO  (ClassSearcher) Class searcher loaded 60 extension points (19 false positives)  
+2026-11-25 17:09:50 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
+    C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\Swift\ghidra_scripts
+    C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts
+    C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    C:\Users\Ishaan\Documents\Windows-Recon\research\windows  
+2026-11-25 17:09:50 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
+2026-11-25 17:09:50 INFO  (HeadlessAnalyzer) Creating project: C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\project\MouseResearch  
+2026-11-25 17:09:51 INFO  (DefaultProject) Creating project: C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\project\MouseResearch  
+2026-11-25 17:09:51 INFO  (HeadlessAnalyzer) REPORT: Processing input files:   
+2026-11-25 17:09:51 INFO  (HeadlessAnalyzer)      project: C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\project\MouseResearch  
+2026-11-25 17:09:51 INFO  (HeadlessAnalyzer) IMPORTING: file:///C:/Users/Ishaan/AppData/Local/Temp/Windows-Recon-Ghidra/GamingMouse.exe  
+2026-11-25 17:09:52 DEBUG (SleighLanguage) Took 296ms (124ms inside lock) to initialize language C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Processors\x86\data\languages\x86.slaspec -> C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Processors\x86\data\languages\x86.sla  
+2026-11-25 17:09:52 INFO  (ProgramLoader) Using Loader: Portable Executable (PE)  
+2026-11-25 17:09:52 INFO  (ProgramLoader) Using Language/Compiler: x86:LE:32:default:windows  
+2026-11-25 17:09:52 INFO  (ProgramLoader) Using Library Search Path: [., C:\WINDOWS\SysWOW64, C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\jdk-25.0.5.1+2\bin, C:\WINDOWS\Sun\Java\bin, C:\WINDOWS\system32, C:\WINDOWS, C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\native\powershell, C:\Users\Ishaan\.codex\tmp\arg0-windows\codex-arg0HOTmhT, C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\native\libheif\libheif\bin, C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\native\jxrlib\jxrlib\bin, C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\native\poppler\Library\bin, C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\native\tectonic, C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\bin\override, C:\WINDOWS\System32\Wbem, C:\WINDOWS\System32\WindowsPowerShell\v1.0\, C:\WINDOWS\System32\OpenSSH\, C:\WINDOWS\AtlasModules, C:\WINDOWS\AtlasModules\Tools, C:\WINDOWS\AtlasModules\Scripts, C:\Users\Ishaan\AppData\Local\Microsoft\WindowsApps, C:\Program Files\AntiMicroX\bin, C:\Users\Ishaan\AppData\Local\PowerToys\DSCModules\, C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\bin\fallback, C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\node\bin, C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\native\git\cmd, C:\Program Files\WindowsApps\OpenAI.Codex_26.1120.6357.0_x64__2p2nqsd0c76g0\app\resources]  
+2026-11-25 17:09:52 INFO  (TLSDirectory) TLS callbacks at 5a7e10  
+2026-11-25 17:09:54 WARN  (ExportDataDirectory) Invalid or missing function at 100754dc  
+2026-11-25 17:09:57 INFO  (TLSDirectory) TLS callbacks at 100057cc  
+2026-11-25 17:09:57 DEBUG (WEVTResourceDataType) Error processing Provider Element.  
+2026-11-25 17:09:57 INFO  (TLSDirectory) TLS callbacks at 10006fe4  
+2026-11-25 17:09:57 WARN  (ExportDataDirectory) Invalid or missing function at 1008f108  
+2026-11-25 17:09:57 INFO  (TLSDirectory) TLS callbacks at 100015cc  
+2026-11-25 17:09:58 DEBUG (WEVTResourceDataType) Error processing Provider Element.  
+2026-11-25 17:09:58 INFO  (TLSDirectory) TLS callbacks at 100295f8  
+2026-11-25 17:09:58 WARN  (ExportDataDirectory) Invalid or missing function at 105f0c6c  
+2026-11-25 17:10:00 INFO  (TLSDirectory) TLS callbacks at 10002168  
+2026-11-25 17:10:00 WARN  (ExportDataDirectory) Invalid or missing function at 100dcd7c  
+2026-11-25 17:10:00 DEBUG (WEVTResourceDataType) Error processing Provider Element.  
+2026-11-25 17:10:01 DEBUG (WEVTResourceDataType) Error processing Provider Element.  
+2026-11-25 17:10:01 INFO  (TLSDirectory) TLS callbacks at 10002504  
+2026-11-25 17:10:01 WARN  (ExportDataDirectory) Invalid or missing function at 10065f64  
+2026-11-25 17:10:01 DEBUG (WEVTResourceDataType) Error processing Provider Element.  
+2026-11-25 17:10:01 INFO  (ProgramLoader) Additional info:
+Loading file:///C:/Users/Ishaan/AppData/Local/Temp/Windows-Recon-Ghidra/GamingMouse.exe?MD5=c670017fdd204f330ce8e670cd0197e3...
+------------------------------------------------
+
+Searching 23 paths for library ADVAPI32.DLL...
+Loading file:///C:/Windows/SysWOW64/advapi32.dll?MD5=6f319acb447453b1365b3c508cf6b344...
+Created exports file: C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\appdata\ghidra\ghidra_12.2_PUBLIC\symbols\win32\advapi32.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 23 paths for library COMCTL32.DLL...
+Loading file:///C:/Windows/SysWOW64/comctl32.dll?MD5=a19d57953ec5f48772f24bad3b51dcac...
+Created exports file: C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\appdata\ghidra\ghidra_12.2_PUBLIC\symbols\win32\comctl32.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 23 paths for library GDI32.DLL...
+Loading file:///C:/Windows/SysWOW64/gdi32.dll?MD5=37002dbb23f87dae9ebd7dd7b5051995...
+Created exports file: C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\appdata\ghidra\ghidra_12.2_PUBLIC\symbols\win32\gdi32.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 23 paths for library GDIPLUS.DLL...
+Loading file:///C:/Windows/SysWOW64/GdiPlus.dll?MD5=d112028c593b1e51982e66cbd768c4be...
+Created exports file: C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\appdata\ghidra\ghidra_12.2_PUBLIC\symbols\win32\gdiplus.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 23 paths for library HID.DLL...
+Loading file:///C:/Windows/SysWOW64/hid.dll?MD5=cfcacbdccead3b2560034e775fdc38be...
+Created exports file: C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\appdata\ghidra\ghidra_12.2_PUBLIC\symbols\win32\hid.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 23 paths for library IMM32.DLL...
+Loading file:///C:/Windows/SysWOW64/imm32.dll?MD5=e8b0c9d09c8ab10941ef74c0c4cfd03e...
+Created exports file: C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\appdata\ghidra\ghidra_12.2_PUBLIC\symbols\win32\imm32.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 23 paths for library KERNEL32.DLL...
+Loading file:///C:/Windows/SysWOW64/kernel32.dll?MD5=770414a520903821a02bbcad3ca69fcc...
+Created exports file: C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\appdata\ghidra\ghidra_12.2_PUBLIC\symbols\win32\kernel32.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 23 paths for library MSIMG32.DLL...
+Loading file:///C:/Windows/SysWOW64/msimg32.dll?MD5=426e01a425e16a4df1cf1601f1d285ab...
+Created exports file: C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\appdata\ghidra\ghidra_12.2_PUBLIC\symbols\win32\msimg32.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 23 paths for library OLE32.DLL...
+Loading file:///C:/Windows/SysWOW64/ole32.dll?MD5=d1ff0e61ad5f77f5661664728a6b2eaf...
+[ole32.dll]: failed to create WEVTResource at 10139740: Failed to resolve data length for WEVTResource
+Created exports file: C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\appdata\ghidra\ghidra_12.2_PUBLIC\symbols\win32\ole32.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 23 paths for library OLEACC.DLL...
+Loading file:///C:/Windows/SysWOW64/oleacc.dll?MD5=351a6fc214eeee384ec721ec109d716d...
+Created exports file: C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\appdata\ghidra\ghidra_12.2_PUBLIC\symbols\win32\oleacc.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 23 paths for library OLEAUT32.DLL...
+Loading file:///C:/Windows/SysWOW64/oleaut32.dll?MD5=5e87103ae474f375ce2f3dfbf5406104...
+Created exports file: C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\appdata\ghidra\ghidra_12.2_PUBLIC\symbols\win32\oleaut32.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 23 paths for library OLEDLG.DLL...
+Loading file:///C:/Windows/SysWOW64/oledlg.dll?MD5=fd6e6bfd9c843e7fd01cc717f4d243b2...
+Created exports file: C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\appdata\ghidra\ghidra_12.2_PUBLIC\symbols\win32\oledlg.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 23 paths for library PSAPI.DLL...
+Loading file:///C:/Windows/SysWOW64/psapi.dll?MD5=3baaf5dfef03cc4f8c8c59b6c93a1500...
+Created exports file: C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\appdata\ghidra\ghidra_12.2_PUBLIC\symbols\win32\psapi.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 23 paths for library SETUPAPI.DLL...
+Loading file:///C:/Windows/SysWOW64/setupapi.dll?MD5=e9edca066682233acf31e364e82a705e...
+[setupapi.dll]: failed to create WEVTResource at 1043ce20: Failed to resolve data length for WEVTResource
+Created exports file: C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\appdata\ghidra\ghidra_12.2_PUBLIC\symbols\win32\setupapi.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 23 paths for library SHELL32.DLL...
+Loading file:///C:/Windows/SysWOW64/shell32.dll?MD5=61ed45c783402049778830620b45a8ed...
+Created exports file: C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\appdata\ghidra\ghidra_12.2_PUBLIC\symbols\win32\shell32.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 23 paths for library SHLWAPI.DLL...
+Loading file:///C:/Windows/SysWOW64/shlwapi.dll?MD5=ac134157a0697e5ad3e0f0e8055c87a3...
+Created exports file: C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\appdata\ghidra\ghidra_12.2_PUBLIC\symbols\win32\shlwapi.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 23 paths for library USER32.DLL...
+Loading file:///C:/Windows/SysWOW64/user32.dll?MD5=a87613d5a9420564cc848130252fed2b...
+[user32.dll]: failed to create WEVTResource at 100fba70: Failed to resolve data length for WEVTResource
+Created exports file: C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\appdata\ghidra\ghidra_12.2_PUBLIC\symbols\win32\user32.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 23 paths for library UXTHEME.DLL...
+Loading file:///C:/Windows/SysWOW64/uxtheme.dll?MD5=cdf6531a909018aed76ea1698eaa5a20...
+Created exports file: C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\appdata\ghidra\ghidra_12.2_PUBLIC\symbols\win32\uxtheme.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 23 paths for library VERSION.DLL...
+Loading file:///C:/Windows/SysWOW64/version.dll?MD5=e540ee5a5c515d5c3005f0cd6d133124...
+Created exports file: C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\appdata\ghidra\ghidra_12.2_PUBLIC\symbols\win32\version.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 23 paths for library WINMM.DLL...
+Loading file:///C:/Windows/SysWOW64/winmm.dll?MD5=75d3005314fd1d51e05457c52583792f...
+[winmm.dll]: failed to create WEVTResource at 1002c310: Failed to resolve data length for WEVTResource
+Created exports file: C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\appdata\ghidra\ghidra_12.2_PUBLIC\symbols\win32\winmm.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 23 paths for library WINSPOOL.DRV...
+Loading file:///C:/Windows/SysWOW64/winspool.drv?MD5=0fc8e0f15450b42ae311f73ccdb6686c...
+[winspool.drv]: failed to create WEVTResource at 1006e4b8: Failed to resolve data length for WEVTResource
+Created exports file: C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\appdata\ghidra\ghidra_12.2_PUBLIC\symbols\win32\winspool.exports
+Library not saved to project.
+------------------------------------------------
+
+Applying cached symbols from PSAPI.DLL
+Applying cached symbols from VERSION.DLL
+Applying C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\appdata\ghidra\ghidra_12.2_PUBLIC\symbols\win32\kernel32.exports
+Applying cached symbols from USER32.DLL
+Applying C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\appdata\ghidra\ghidra_12.2_PUBLIC\symbols\win32\gdi32.exports
+Applying C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\appdata\ghidra\ghidra_12.2_PUBLIC\symbols\win32\msimg32.exports
+Applying cached symbols from WINSPOOL.DRV
+Applying C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\appdata\ghidra\ghidra_12.2_PUBLIC\symbols\win32\advapi32.exports
+Applying C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\appdata\ghidra\ghidra_12.2_PUBLIC\symbols\win32\shell32.exports
+Applying C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\appdata\ghidra\ghidra_12.2_PUBLIC\symbols\win32\comctl32.exports
+Applying C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\appdata\ghidra\ghidra_12.2_PUBLIC\symbols\win32\shlwapi.exports
+Applying C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\appdata\ghidra\ghidra_12.2_PUBLIC\symbols\win32\uxtheme.exports
+Applying C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\appdata\ghidra\ghidra_12.2_PUBLIC\symbols\win32\ole32.exports
+Applying C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\appdata\ghidra\ghidra_12.2_PUBLIC\symbols\win32\oleaut32.exports
+Applying C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\appdata\ghidra\ghidra_12.2_PUBLIC\symbols\win32\oledlg.exports
+Applying C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\appdata\ghidra\ghidra_12.2_PUBLIC\symbols\win32\gdiplus.exports
+Applying C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\appdata\ghidra\ghidra_12.2_PUBLIC\symbols\win32\hid.exports
+Applying C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\appdata\ghidra\ghidra_12.2_PUBLIC\symbols\win32\setupapi.exports
+Applying C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\appdata\ghidra\ghidra_12.2_PUBLIC\symbols\win32\oleacc.exports
+Applying C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\appdata\ghidra\ghidra_12.2_PUBLIC\symbols\win32\winmm.exports
+Applying C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\appdata\ghidra\ghidra_12.2_PUBLIC\symbols\win32\imm32.exports
+Linking the External Programs of 'GamingMouse.exe' to imported libraries...
+  [PSAPI.DLL] -> not found in project
+  [VERSION.DLL] -> not found in project
+  [KERNEL32.DLL] -> not found in project
+  [USER32.DLL] -> not found in project
+  [GDI32.DLL] -> not found in project
+  [MSIMG32.DLL] -> not found in project
+  [WINSPOOL.DRV] -> not found in project
+  [ADVAPI32.DLL] -> not found in project
+  [SHELL32.DLL] -> not found in project
+  [COMCTL32.DLL] -> not found in project
+  [SHLWAPI.DLL] -> not found in project
+  [UXTHEME.DLL] -> not found in project
+  [OLE32.DLL] -> not found in project
+  [OLEAUT32.DLL] -> not found in project
+  [OLEDLG.DLL] -> not found in project
+  [GDIPLUS.DLL] -> not found in project
+  [HID.DLL] -> not found in project
+  [SETUPAPI.DLL] -> not found in project
+  [OLEACC.DLL] -> not found in project
+  [WINMM.DLL] -> not found in project
+  [IMM32.DLL] -> not found in project
+------------------------------------------------
+
+  
+2026-11-25 17:10:01 INFO  (HeadlessAnalyzer) IMPORTING: Loaded 0 additional files  
+2026-11-25 17:10:02 INFO  (HeadlessAnalyzer) ANALYZING all memory and code: file:///C:/Users/Ishaan/AppData/Local/Temp/Windows-Recon-Ghidra/GamingMouse.exe  
+2026-11-25 17:10:02 WARN  (NoReturnFunctionAnalyzer) Ignoring leading '_' chars on no-return name '___raise_securityfailure' specified in file: C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\Base\data\PEFunctionsThatDoNotReturn  
+2026-11-25 17:10:02 WARN  (NoReturnFunctionAnalyzer) Ignoring leading '_' chars on no-return name '___report_rangecheckfailure' specified in file: C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\Base\data\PEFunctionsThatDoNotReturn  
+2026-11-25 17:10:02 INFO  (DWARFAnalyzer) Unable to find DWARF information, skipping DWARF analysis  
+2026-11-25 17:10:02 DEBUG (SymbolServerService) SymbolServerService: querying Program's Import Location - C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra for GamingMouse.pdb, 83bffb5b-6237-4217-95ab-5368bd7e11d0, 1, 0, ???  
+2026-11-25 17:10:02 DEBUG (SymbolServerService) SymbolServerService: got 0 results from Program's Import Location - C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra  
+2026-11-25 17:10:02 DEBUG (SymbolServerService) SymbolServerService: found 0 matches  
+2026-11-25 17:10:02 INFO  (PdbUniversalAnalyzer) Skipping PDB processing: failed to locate PDB file in configured locations  
+2026-11-25 17:10:02 INFO  (PdbUniversalAnalyzer) Use a script to set the PDB file location. I.e.,
+    PdbAnalyzer.setPdbFileOption(currentProgram, new File("/path/to/pdb/file.pdb")); or
+    PdbUniversalAnalyzer.setPdbFileOption(currentProgram, new File("/path/to/pdb/file.pdb"));
+Or set the symbol server search configuration using:    PdbPlugin.saveSymbolServerServiceConfig(...);
+ This must be done using a pre-script (prior to analysis).  
+2026-11-25 17:10:02 INFO  (PackedDatabaseCache) Packed database cache: C:\Users\Ishaan\AppData\Local\Temp\ghidra\packed-db-cache  
+2026-11-25 17:10:02 DEBUG (PackedDatabaseCache) Caching packed database: C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\Base\data\typeinfo\win32\windows_vs12_32.gdt  
+2026-11-25 17:10:02 DEBUG (PackedDatabase) Unpacking database C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\Base\data\typeinfo\win32\windows_vs12_32.gdt -> C:\Users\Ishaan\AppData\Local\Temp\ghidra\packed-db-cache\pdb3F821E50\db.1.gbf  
+2026-11-25 17:10:02 DEBUG (PackedDatabaseCache) Cache update completed: C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\Base\data\typeinfo\win32\windows_vs12_32.gdt  
+2026-11-25 17:10:32 INFO  (TypeDescriptorModel) Unprocessed TypeDescriptor: void *  
+2026-11-25 17:10:32 INFO  (TypeDescriptorModel) Unprocessed TypeDescriptor: void *  
+2026-11-25 17:10:35 INFO  (TypeDescriptorModel) Unprocessed TypeDescriptor: void *  
+2026-11-25 17:10:35 INFO  (TypeDescriptorModel) Unprocessed TypeDescriptor: void *  
+2026-11-25 17:10:37 ERROR (EHDataTypeUtilities) Failed to disassemble at 004f0054  
+2026-11-25 17:10:37 ERROR (EHDataTypeUtilities) Failed to disassemble at 004c004f  
+2026-11-25 17:10:37 ERROR (EHDataTypeUtilities) Failed to disassemble at 00410042  
+2026-11-25 17:10:37 ERROR (EHDataTypeUtilities) Failed to disassemble at 00460041  
+2026-11-25 17:10:37 ERROR (EHDataTypeUtilities) Failed to disassemble at 00460041  
+2026-11-25 17:10:37 ERROR (EHDataTypeUtilities) Failed to disassemble at 00460041  
+2026-11-25 17:10:37 ERROR (EHDataTypeUtilities) Failed to disassemble at 00460041  
+2026-11-25 17:10:37 ERROR (EHDataTypeUtilities) Failed to disassemble at 00460041  
+2026-11-25 17:10:38 ERROR (EHDataTypeUtilities) Failed to disassemble at 0046004d  
+2026-11-25 17:10:38 ERROR (EHDataTypeUtilities) Failed to disassemble at 00460041  
+2026-11-25 17:10:38 ERROR (EHDataTypeUtilities) Failed to disassemble at 00460041  
+2026-11-25 17:10:38 ERROR (EHDataTypeUtilities) Failed to disassemble at 004f0054  
+2026-11-25 17:10:38 ERROR (EHDataTypeUtilities) Failed to disassemble at 004c004f  
+2026-11-25 17:10:38 ERROR (EHDataTypeUtilities) Failed to disassemble at 00410042  
+2026-11-25 17:10:48 INFO  (ApplyDataArchiveAnalyzer) Applied data type archive: windows_vs12_32  
+2026-11-25 17:10:48 INFO  (ApplyDataArchiveAnalyzer) Applied data type archive: windows_vs12_32  
+2026-11-25 17:11:01 WARN  (java) ghidra.app.script.GhidraScriptLoadException: The class could not be found. It must be the public class of the .java file: Failed to get OSGi bundle containing script: C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts\WindowsResourceReference.java  
+2026-11-25 17:11:15 INFO  (AutoAnalysisManager) -----------------------------------------------------
+    ASCII Strings                              0.422 secs
+    Apply Data Archives                        0.404 secs
+    Call Convention ID                         0.124 secs
+    Call-Fixup Installer                       0.236 secs
+    Create Address Tables                      0.554 secs
+    Create Address Tables - One Time           0.453 secs
+    Create Function                            1.431 secs
+    DWARF                                      0.002 secs
+    Data Reference                             0.836 secs
+    Decompiler Switch Analysis                16.935 secs
+    Demangler Microsoft                        0.818 secs
+    Disassemble                                4.066 secs
+    Disassemble Entry Points                   0.046 secs
+    Embedded Media                             0.024 secs
+    External Entry References                  0.000 secs
+    Function ID                                3.841 secs
+    Function Start Pre Search                  0.030 secs
+    Function Start Search                      0.547 secs
+    Function Start Search After Code           0.119 secs
+    Function Start Search After Data           0.203 secs
+    Non-Returning Functions - Discovered       1.833 secs
+    Non-Returning Functions - Known            0.007 secs
+    PDB Universal                              0.012 secs
+    Reference                                  0.745 secs
+    Scalar Operand References                  2.589 secs
+    Shared Return Calls                        2.000 secs
+    Source Language Support                    0.005 secs
+    Stack                                      8.794 secs
+    Subroutine References                      0.587 secs
+    Subroutine References - One Time           0.026 secs
+    Variadic Function Signature Override       5.116 secs
+    Windows x86 PE Exception Handling          3.494 secs
+    Windows x86 PE RTTI Analyzer               6.469 secs
+    Windows x86 Thread Environment Block (TEB) Analyzer     0.011 secs
+    WindowsResourceReference                   2.673 secs
+    X86 Function Callee Purge                  0.419 secs
+    x86 Constant Reference Analyzer            7.868 secs
+-----------------------------------------------------
+     Total Time   73 secs
+-----------------------------------------------------
+  
+2026-11-25 17:11:15 INFO  (HeadlessAnalyzer) REPORT: Analysis succeeded for file: file:///C:/Users/Ishaan/AppData/Local/Temp/Windows-Recon-Ghidra/GamingMouse.exe  
+2026-11-25 17:11:15 INFO  (HeadlessAnalyzer) REPORT: Execute script: DumpRelevantFunctions.java   
+2026-11-25 17:11:16 ERROR (HeadlessAnalyzer) Unexpected error activating bundle: C:\Users\Ishaan\Documents\Windows-Recon\research\windows
+java.nio.file.AccessDeniedException: C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Debug\Debugger-agent-drgn\lib\Debugger-agent-drgn.jar
+	at java.base/sun.nio.fs.WindowsException.translateToIOException(WindowsException.java:89)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:96)
+	at java.base/sun.nio.fs.WindowsLinkSupport.getRealPath(WindowsLinkSupport.java:280)
+	at java.base/sun.nio.fs.WindowsPath.toRealPath(WindowsPath.java:907)
+	at java.base/sun.nio.fs.WindowsPath.toRealPath(WindowsPath.java:42)
+	at jdk.zipfs/jdk.nio.zipfs.ZipFileSystemProvider.removeFileSystem(ZipFileSystemProvider.java:319)
+	at jdk.zipfs/jdk.nio.zipfs.ZipFileSystem.close(ZipFileSystem.java:553)
+	at jdk.compiler/com.sun.tools.javac.file.JavacFileManager$ArchiveContainer.close(JavacFileManager.java:667)
+	at jdk.compiler/com.sun.tools.javac.file.JavacFileManager.close(JavacFileManager.java:745)
+	at java.compiler@25.0.5.1/javax.tools.ForwardingJavaFileManager.close(ForwardingJavaFileManager.java:250)
+	at ghidra.app.plugin.core.osgi.GhidraSourceBundle.buildDefaultActivator(GhidraSourceBundle.java:1026)
+	at ghidra.app.plugin.core.osgi.GhidraSourceBundle.addActivatorClass(GhidraSourceBundle.java:947)
+	at ghidra.app.plugin.core.osgi.GhidraSourceBundle.generateManifest(GhidraSourceBundle.java:906)
+	at ghidra.app.plugin.core.osgi.GhidraSourceBundle.compileToExplodedBundle(GhidraSourceBundle.java:1093)
+	at ghidra.app.plugin.core.osgi.GhidraSourceBundle.build(GhidraSourceBundle.java:615)
+	at ghidra.app.plugin.core.osgi.BundleHost.activateAll(BundleHost.java:706)
+	at ghidra.app.script.JavaScriptProvider.loadClass(JavaScriptProvider.java:158)
+	at ghidra.app.script.JavaScriptProvider.getScriptInstance(JavaScriptProvider.java:97)
+	at ghidra.app.util.headless.HeadlessAnalyzer.runScriptsList(HeadlessAnalyzer.java:929)
+	at ghidra.app.util.headless.HeadlessAnalyzer.analyzeProgram(HeadlessAnalyzer.java:1107)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processFileWithImport(HeadlessAnalyzer.java:1606)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processWithLoader(HeadlessAnalyzer.java:1770)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processWithImport(HeadlessAnalyzer.java:1705)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processWithImport(HeadlessAnalyzer.java:1795)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processLocal(HeadlessAnalyzer.java:464)
+	at ghidra.app.util.headless.AnalyzeHeadless.launch(AnalyzeHeadless.java:211)
+	at ghidra.GhidraLauncher.launch(GhidraLauncher.java:78)
+	at ghidra.Ghidra.main(Ghidra.java:41)
+	Suppressed: java.nio.file.AccessDeniedException: C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Framework\Graph\lib\Graph.jar
+		at java.base/sun.nio.fs.WindowsException.translateToIOException(WindowsException.java:89)
+		at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:96)
+		at java.base/sun.nio.fs.WindowsLinkSupport.getRealPath(WindowsLinkSupport.java:280)
+		at java.base/sun.nio.fs.WindowsPath.toRealPath(WindowsPath.java:907)
+		at java.base/sun.nio.fs.WindowsPath.toRealPath(WindowsPath.java:42)
+		at jdk.zipfs/jdk.nio.zipfs.ZipFileSystemProvider.removeFileSystem(ZipFileSystemProvider.java:319)
+		at jdk.zipfs/jdk.nio.zipfs.ZipFileSystem.close(ZipFileSystem.java:553)
+		at jdk.compiler/com.sun.tools.javac.file.JavacFileManager$ArchiveContainer.close(JavacFileManager.java:667)
+		at jdk.compiler/com.sun.tools.javac.file.JavacFileManager.close(JavacFileManager.java:745)
+		at ghidra.app.plugin.core.osgi.GhidraSourceBundle.buildDefaultActivator(GhidraSourceBundle.java:1006)
+		... 17 more
+	Suppressed: java.nio.file.AccessDeniedException: C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Debug\Debugger-agent-drgn\lib\Debugger-agent-drgn.jar
+		at java.base/sun.nio.fs.WindowsException.translateToIOException(WindowsException.java:89)
+		at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:96)
+		at java.base/sun.nio.fs.WindowsLinkSupport.getRealPath(WindowsLinkSupport.java:280)
+		at java.base/sun.nio.fs.WindowsPath.toRealPath(WindowsPath.java:907)
+		at java.base/sun.nio.fs.WindowsPath.toRealPath(WindowsPath.java:42)
+		at jdk.zipfs/jdk.nio.zipfs.ZipFileSystemProvider.removeFileSystem(ZipFileSystemProvider.java:319)
+		at jdk.zipfs/jdk.nio.zipfs.ZipFileSystem.close(ZipFileSystem.java:553)
+		at jdk.compiler/com.sun.tools.javac.file.JavacFileManager$ArchiveContainer.close(JavacFileManager.java:667)
+		at jdk.compiler/com.sun.tools.javac.file.JavacFileManager.close(JavacFileManager.java:745)
+		at ghidra.app.script.ResourceFileJavaFileManager.close(ResourceFileJavaFileManager.java:203)
+		at java.compiler@25.0.5.1/javax.tools.ForwardingJavaFileManager.close(ForwardingJavaFileManager.java:250)
+		at ghidra.app.plugin.core.osgi.GhidraSourceBundle.compileToExplodedBundle(GhidraSourceBundle.java:1059)
+		... 14 more
+  
+2026-11-25 17:11:16 ERROR (HeadlessAnalyzer) REPORT SCRIPT ERROR: DumpRelevantFunctions.java : The class could not be found. It must be the public class of the .java file: Failed to get OSGi bundle containing script: C:\Users\Ishaan\Documents\Windows-Recon\research\windows\DumpRelevantFunctions.java ghidra.app.script.GhidraScriptLoadException: The class could not be found. It must be the public class of the .java file: Failed to get OSGi bundle containing script: C:\Users\Ishaan\Documents\Windows-Recon\research\windows\DumpRelevantFunctions.java
+	at ghidra.app.script.JavaScriptProvider.getScriptInstance(JavaScriptProvider.java:114)
+	at ghidra.app.util.headless.HeadlessAnalyzer.runScriptsList(HeadlessAnalyzer.java:929)
+	at ghidra.app.util.headless.HeadlessAnalyzer.analyzeProgram(HeadlessAnalyzer.java:1107)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processFileWithImport(HeadlessAnalyzer.java:1606)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processWithLoader(HeadlessAnalyzer.java:1770)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processWithImport(HeadlessAnalyzer.java:1705)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processWithImport(HeadlessAnalyzer.java:1795)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processLocal(HeadlessAnalyzer.java:464)
+	at ghidra.app.util.headless.AnalyzeHeadless.launch(AnalyzeHeadless.java:211)
+	at ghidra.GhidraLauncher.launch(GhidraLauncher.java:78)
+	at ghidra.Ghidra.main(Ghidra.java:41)
+Caused by: java.lang.ClassNotFoundException: Failed to get OSGi bundle containing script: C:\Users\Ishaan\Documents\Windows-Recon\research\windows\DumpRelevantFunctions.java
+	at ghidra.app.script.JavaScriptProvider.loadClass(JavaScriptProvider.java:163)
+	at ghidra.app.script.JavaScriptProvider.getScriptInstance(JavaScriptProvider.java:97)
+	... 10 more
+ 
+2026-11-25 17:11:16 INFO  (HeadlessAnalyzer) ANALYZING changes made by post scripts: file:///C:/Users/Ishaan/AppData/Local/Temp/Windows-Recon-Ghidra/GamingMouse.exe  
+2026-11-25 17:11:16 INFO  (HeadlessAnalyzer) REPORT: Post-analysis succeeded for file: file:///C:/Users/Ishaan/AppData/Local/Temp/Windows-Recon-Ghidra/GamingMouse.exe  
+2026-11-25 17:11:16 INFO  (LocalFileSystem) /GamingMouse.exe: file created (Ishaan)  
+2026-11-25 17:11:16 INFO  (HeadlessAnalyzer) REPORT: Save succeeded for: /GamingMouse.exe (MouseResearch:/GamingMouse.exe)  
+2026-11-25 17:11:16 INFO  (HeadlessAnalyzer) REPORT: Import succeeded  
+2026-11-25 17:18:51 INFO  (LoggingInitialization) Using log config file: jar:file:/C:/Users/Ishaan/AppData/Local/Temp/Windows-Recon-Ghidra/ghidra_12.2_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-11-25 17:18:51 INFO  (LoggingInitialization) Using log file: C:\Users\Ishaan\Documents\Windows-Recon\research\windows\ghidra-analysis.log  
+2026-11-25 17:18:51 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
+2026-11-25 17:18:51 INFO  (Preferences) Loading user preferences: C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\appdata\ghidra\ghidra_12.2_PUBLIC\preferences  
+2026-11-25 17:18:51 INFO  (ClassSearcher) Searching for classes...  
+2026-11-25 17:18:52 INFO  (ClassSearcher) Class search complete (773 ms)  
+2026-11-25 17:18:52 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
+2026-11-25 17:18:52 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-11-25 17:18:52 INFO  (SecureRandomFactory) Random Number Generator initialization complete: SHA1PRNG  
+2026-11-25 17:18:52 INFO  (DefaultTrustManagerFactory) Loaded 35 trusted CA certificates from the OS trust store.  
+2026-11-25 17:18:52 INFO  (DefaultTrustManagerFactory) Loaded 117 trusted CA certificates from the Java default trust store.  
+2026-11-25 17:18:53 INFO  (AnalyzeHeadless) Headless startup complete (1931 ms)  
+2026-11-25 17:18:53 INFO  (ClassSearcher) Class searcher loaded 60 extension points (19 false positives)  
+2026-11-25 17:18:53 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
+    C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\Swift\ghidra_scripts
+    C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts
+    C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\PDB\ghidra_scripts  
+2026-11-25 17:18:53 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
+2026-11-25 17:18:53 INFO  (HeadlessAnalyzer) Opening existing project: C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\project\MouseResearch  
+2026-11-25 17:18:53 INFO  (HeadlessProject) Opening project: C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\project\MouseResearch  
+2026-11-25 17:18:54 DEBUG (SleighLanguage) Took 284ms (117ms inside lock) to initialize language C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Processors\x86\data\languages\x86.slaspec -> C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Processors\x86\data\languages\x86.sla  
+2026-11-25 17:18:54 INFO  (HeadlessAnalyzer) REPORT: Processing project file: /GamingMouse.exe  
+2026-11-25 17:18:55 INFO  (HeadlessAnalyzer) ANALYZING all memory and code: /GamingMouse.exe  
+2026-11-25 17:18:55 WARN  (NoReturnFunctionAnalyzer) Ignoring leading '_' chars on no-return name '___raise_securityfailure' specified in file: C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\Base\data\PEFunctionsThatDoNotReturn  
+2026-11-25 17:18:55 WARN  (NoReturnFunctionAnalyzer) Ignoring leading '_' chars on no-return name '___report_rangecheckfailure' specified in file: C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\Base\data\PEFunctionsThatDoNotReturn  
+2026-11-25 17:18:55 INFO  (DWARFAnalyzer) Unable to find DWARF information, skipping DWARF analysis  
+2026-11-25 17:18:55 DEBUG (SymbolServerService) SymbolServerService: querying Program's Import Location - C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra for GamingMouse.pdb, 83bffb5b-6237-4217-95ab-5368bd7e11d0, 1, 0, ???  
+2026-11-25 17:18:55 DEBUG (SymbolServerService) SymbolServerService: got 0 results from Program's Import Location - C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra  
+2026-11-25 17:18:55 DEBUG (SymbolServerService) SymbolServerService: found 0 matches  
+2026-11-25 17:18:55 INFO  (PdbUniversalAnalyzer) Skipping PDB processing: failed to locate PDB file in configured locations  
+2026-11-25 17:18:55 INFO  (PdbUniversalAnalyzer) Use a script to set the PDB file location. I.e.,
+    PdbAnalyzer.setPdbFileOption(currentProgram, new File("/path/to/pdb/file.pdb")); or
+    PdbUniversalAnalyzer.setPdbFileOption(currentProgram, new File("/path/to/pdb/file.pdb"));
+Or set the symbol server search configuration using:    PdbPlugin.saveSymbolServerServiceConfig(...);
+ This must be done using a pre-script (prior to analysis).  
+2026-11-25 17:20:08 INFO  (PackedDatabaseCache) Packed database cache: C:\Users\Ishaan\AppData\Local\Temp\ghidra\packed-db-cache  
+2026-11-25 17:20:08 DEBUG (PackedDatabaseCache) Using cached packed database: C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\Base\data\typeinfo\win32\windows_vs12_32.gdt  
+2026-11-25 17:20:09 INFO  (ApplyDataArchiveAnalyzer) Applied data type archive: windows_vs12_32  
+2026-11-25 17:20:11 WARN  (java) ghidra.app.script.GhidraScriptLoadException: The class could not be found. It must be the public class of the .java file: Failed to get OSGi bundle containing script: C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts\WindowsResourceReference.java  
+2026-11-25 17:20:18 INFO  (AutoAnalysisManager) -----------------------------------------------------
+    ASCII Strings                              0.429 secs
+    Apply Data Archives                        0.478 secs
+    Call Convention ID                         0.093 secs
+    Call-Fixup Installer                       0.132 secs
+    Create Address Tables                      1.155 secs
+    Create Address Tables - One Time           0.027 secs
+    Create Function                            0.008 secs
+    DWARF                                      0.003 secs
+    Data Reference                             1.105 secs
+    Decompiler Switch Analysis                48.722 secs
+    Demangler Microsoft                        0.382 secs
+    Disassemble Entry Points                   0.510 secs
+    Embedded Media                             0.016 secs
+    External Entry References                  0.001 secs
+    Function ID                                4.736 secs
+    Function Start Pre Search                  0.053 secs
+    Function Start Search                      0.395 secs
+    Function Start Search After Code           0.211 secs
+    Function Start Search After Data           0.215 secs
+    Non-Returning Functions - Discovered       2.680 secs
+    Non-Returning Functions - Known            0.117 secs
+    PDB Universal                              0.018 secs
+    Reference                                  1.112 secs
+    Scalar Operand References                  2.402 secs
+    Shared Return Calls                        1.052 secs
+    Source Language Support                    0.018 secs
+    Stack                                      2.049 secs
+    Subroutine References                      0.994 secs
+    Variadic Function Signature Override       4.998 secs
+    Windows x86 PE Exception Handling          0.567 secs
+    Windows x86 PE RTTI Analyzer               0.000 secs
+    Windows x86 Thread Environment Block (TEB) Analyzer     0.000 secs
+    WindowsResourceReference                   0.075 secs
+    X86 Function Callee Purge                  0.075 secs
+    x86 Constant Reference Analyzer            8.894 secs
+-----------------------------------------------------
+     Total Time   83 secs
+-----------------------------------------------------
+  
+2026-11-25 17:20:19 INFO  (HeadlessAnalyzer) REPORT: Analysis succeeded for file: /GamingMouse.exe  
+2026-11-25 17:20:19 INFO  (HeadlessAnalyzer) REPORT: Execute script: DumpRelevantFunctions.java   
+2026-11-25 17:20:22 ERROR (HeadlessAnalyzer) Unexpected error activating bundle: C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+java.nio.file.AccessDeniedException: C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Debug\Debugger-agent-drgn\lib\Debugger-agent-drgn.jar
+	at java.base/sun.nio.fs.WindowsException.translateToIOException(WindowsException.java:89)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:96)
+	at java.base/sun.nio.fs.WindowsLinkSupport.getRealPath(WindowsLinkSupport.java:280)
+	at java.base/sun.nio.fs.WindowsPath.toRealPath(WindowsPath.java:907)
+	at java.base/sun.nio.fs.WindowsPath.toRealPath(WindowsPath.java:42)
+	at jdk.zipfs/jdk.nio.zipfs.ZipFileSystemProvider.removeFileSystem(ZipFileSystemProvider.java:319)
+	at jdk.zipfs/jdk.nio.zipfs.ZipFileSystem.close(ZipFileSystem.java:553)
+	at jdk.compiler/com.sun.tools.javac.file.JavacFileManager$ArchiveContainer.close(JavacFileManager.java:667)
+	at jdk.compiler/com.sun.tools.javac.file.JavacFileManager.close(JavacFileManager.java:745)
+	at java.compiler@25.0.5.1/javax.tools.ForwardingJavaFileManager.close(ForwardingJavaFileManager.java:250)
+	at ghidra.app.plugin.core.osgi.GhidraSourceBundle.buildDefaultActivator(GhidraSourceBundle.java:1026)
+	at ghidra.app.plugin.core.osgi.GhidraSourceBundle.addActivatorClass(GhidraSourceBundle.java:947)
+	at ghidra.app.plugin.core.osgi.GhidraSourceBundle.generateManifest(GhidraSourceBundle.java:906)
+	at ghidra.app.plugin.core.osgi.GhidraSourceBundle.compileToExplodedBundle(GhidraSourceBundle.java:1093)
+	at ghidra.app.plugin.core.osgi.GhidraSourceBundle.build(GhidraSourceBundle.java:615)
+	at ghidra.app.plugin.core.osgi.BundleHost.activateAll(BundleHost.java:706)
+	at ghidra.app.script.JavaScriptProvider.loadClass(JavaScriptProvider.java:158)
+	at ghidra.app.script.JavaScriptProvider.getScriptInstance(JavaScriptProvider.java:97)
+	at ghidra.app.util.headless.HeadlessAnalyzer.runScriptsList(HeadlessAnalyzer.java:929)
+	at ghidra.app.util.headless.HeadlessAnalyzer.analyzeProgram(HeadlessAnalyzer.java:1107)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processFileNoImport(HeadlessAnalyzer.java:1206)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processFolderNoImport(HeadlessAnalyzer.java:1376)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processNoImport(HeadlessAnalyzer.java:1405)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processLocal(HeadlessAnalyzer.java:461)
+	at ghidra.app.util.headless.AnalyzeHeadless.launch(AnalyzeHeadless.java:211)
+	at ghidra.GhidraLauncher.launch(GhidraLauncher.java:78)
+	at ghidra.Ghidra.main(Ghidra.java:41)
+	Suppressed: java.nio.file.AccessDeniedException: C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Framework\Graph\lib\Graph.jar
+		at java.base/sun.nio.fs.WindowsException.translateToIOException(WindowsException.java:89)
+		at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:96)
+		at java.base/sun.nio.fs.WindowsLinkSupport.getRealPath(WindowsLinkSupport.java:280)
+		at java.base/sun.nio.fs.WindowsPath.toRealPath(WindowsPath.java:907)
+		at java.base/sun.nio.fs.WindowsPath.toRealPath(WindowsPath.java:42)
+		at jdk.zipfs/jdk.nio.zipfs.ZipFileSystemProvider.removeFileSystem(ZipFileSystemProvider.java:319)
+		at jdk.zipfs/jdk.nio.zipfs.ZipFileSystem.close(ZipFileSystem.java:553)
+		at jdk.compiler/com.sun.tools.javac.file.JavacFileManager$ArchiveContainer.close(JavacFileManager.java:667)
+		at jdk.compiler/com.sun.tools.javac.file.JavacFileManager.close(JavacFileManager.java:745)
+		at ghidra.app.plugin.core.osgi.GhidraSourceBundle.buildDefaultActivator(GhidraSourceBundle.java:1006)
+		... 16 more
+	Suppressed: java.nio.file.AccessDeniedException: C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Debug\Debugger-agent-drgn\lib\Debugger-agent-drgn.jar
+		at java.base/sun.nio.fs.WindowsException.translateToIOException(WindowsException.java:89)
+		at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:96)
+		at java.base/sun.nio.fs.WindowsLinkSupport.getRealPath(WindowsLinkSupport.java:280)
+		at java.base/sun.nio.fs.WindowsPath.toRealPath(WindowsPath.java:907)
+		at java.base/sun.nio.fs.WindowsPath.toRealPath(WindowsPath.java:42)
+		at jdk.zipfs/jdk.nio.zipfs.ZipFileSystemProvider.removeFileSystem(ZipFileSystemProvider.java:319)
+		at jdk.zipfs/jdk.nio.zipfs.ZipFileSystem.close(ZipFileSystem.java:553)
+		at jdk.compiler/com.sun.tools.javac.file.JavacFileManager$ArchiveContainer.close(JavacFileManager.java:667)
+		at jdk.compiler/com.sun.tools.javac.file.JavacFileManager.close(JavacFileManager.java:745)
+		at ghidra.app.script.ResourceFileJavaFileManager.close(ResourceFileJavaFileManager.java:203)
+		at java.compiler@25.0.5.1/javax.tools.ForwardingJavaFileManager.close(ForwardingJavaFileManager.java:250)
+		at ghidra.app.plugin.core.osgi.GhidraSourceBundle.compileToExplodedBundle(GhidraSourceBundle.java:1059)
+		... 13 more
+  
+2026-11-25 17:20:22 ERROR (HeadlessAnalyzer) REPORT SCRIPT ERROR: DumpRelevantFunctions.java : The class could not be found. It must be the public class of the .java file: Failed to get OSGi bundle containing script: C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\Base\ghidra_scripts\DumpRelevantFunctions.java ghidra.app.script.GhidraScriptLoadException: The class could not be found. It must be the public class of the .java file: Failed to get OSGi bundle containing script: C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\Base\ghidra_scripts\DumpRelevantFunctions.java
+	at ghidra.app.script.JavaScriptProvider.getScriptInstance(JavaScriptProvider.java:114)
+	at ghidra.app.util.headless.HeadlessAnalyzer.runScriptsList(HeadlessAnalyzer.java:929)
+	at ghidra.app.util.headless.HeadlessAnalyzer.analyzeProgram(HeadlessAnalyzer.java:1107)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processFileNoImport(HeadlessAnalyzer.java:1206)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processFolderNoImport(HeadlessAnalyzer.java:1376)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processNoImport(HeadlessAnalyzer.java:1405)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processLocal(HeadlessAnalyzer.java:461)
+	at ghidra.app.util.headless.AnalyzeHeadless.launch(AnalyzeHeadless.java:211)
+	at ghidra.GhidraLauncher.launch(GhidraLauncher.java:78)
+	at ghidra.Ghidra.main(Ghidra.java:41)
+Caused by: java.lang.ClassNotFoundException: Failed to get OSGi bundle containing script: C:\Users\Ishaan\AppData\Local\Temp\Windows-Recon-Ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\Base\ghidra_scripts\DumpRelevantFunctions.java
+	at ghidra.app.script.JavaScriptProvider.loadClass(JavaScriptProvider.java:163)
+	at ghidra.app.script.JavaScriptProvider.getScriptInstance(JavaScriptProvider.java:97)
+	... 9 more
+ 
+2026-11-25 17:20:22 INFO  (HeadlessAnalyzer) ANALYZING changes made by post scripts: /GamingMouse.exe  
+2026-11-25 17:20:22 INFO  (HeadlessAnalyzer) REPORT: Post-analysis succeeded for file: /GamingMouse.exe  
+2026-11-25 17:20:22 INFO  (HeadlessAnalyzer) REPORT: Save succeeded for processed file: /GamingMouse.exe  

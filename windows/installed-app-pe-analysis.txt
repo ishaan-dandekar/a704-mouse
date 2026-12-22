@@ -1,0 +1,1324 @@
+FILE C:\Program Files (x86)\ST-MWG-01\GamingMouse.exe
+SHA256 dd965474e2fb9ed0d72739215fa79b7a016c25d1347c4448d339c400c7e31dc4
+PE machine=0x014c sections=5 image_base=0x400000 optional_magic=0x010b
+SECTIONS name RVA virtual_size file_offset raw_size
+  .text 0x00001000 0x1a5471 0x00000400 0x1a5600
+  .rdata 0x001a7000 0x5a30a 0x001a5a00 0x5a400
+  .data 0x00202000 0x50624 0x001ffe00 0x5e00
+  .rsrc 0x00253000 0x23c08 0x00205c00 0x23e00
+  .reloc 0x00277000 0x271e8 0x00229a00 0x27200
+IMPORTS directory_rva=0x1fda0c size=0x1b8
+  PSAPI.DLL!GetModuleFileNameExW IAT_RVA=0x1a7504
+  VERSION.dll!GetFileVersionInfoSizeW IAT_RVA=0x1a7930
+  VERSION.dll!GetFileVersionInfoW IAT_RVA=0x1a7934
+  VERSION.dll!VerQueryValueW IAT_RVA=0x1a7938
+  KERNEL32.dll!GetStringTypeW IAT_RVA=0x1a7208
+  KERNEL32.dll!GetACP IAT_RVA=0x1a720c
+  KERNEL32.dll!GetStdHandle IAT_RVA=0x1a7210
+  KERNEL32.dll!GetFileType IAT_RVA=0x1a7214
+  KERNEL32.dll!SetStdHandle IAT_RVA=0x1a7218
+  KERNEL32.dll!HeapQueryInformation IAT_RVA=0x1a721c
+  KERNEL32.dll!GetCommandLineW IAT_RVA=0x1a7220
+  KERNEL32.dll!GetCommandLineA IAT_RVA=0x1a7224
+  KERNEL32.dll!FreeLibraryAndExitThread IAT_RVA=0x1a7228
+  KERNEL32.dll!ExitThread IAT_RVA=0x1a722c
+  KERNEL32.dll!GetModuleHandleExW IAT_RVA=0x1a7230
+  KERNEL32.dll!ExitProcess IAT_RVA=0x1a7234
+  KERNEL32.dll!VirtualQuery IAT_RVA=0x1a7238
+  KERNEL32.dll!VirtualAlloc IAT_RVA=0x1a723c
+  KERNEL32.dll!GetSystemInfo IAT_RVA=0x1a7240
+  KERNEL32.dll!RtlUnwind IAT_RVA=0x1a7244
+  KERNEL32.dll!QueryPerformanceFrequency IAT_RVA=0x1a7248
+  KERNEL32.dll!LCMapStringW IAT_RVA=0x1a724c
+  KERNEL32.dll!GetDriveTypeW IAT_RVA=0x1a7250
+  KERNEL32.dll!GetTimeZoneInformation IAT_RVA=0x1a7254
+  KERNEL32.dll!GetConsoleCP IAT_RVA=0x1a7258
+  KERNEL32.dll!GetConsoleMode IAT_RVA=0x1a725c
+  KERNEL32.dll!SetFilePointerEx IAT_RVA=0x1a7260
+  KERNEL32.dll!IsValidCodePage IAT_RVA=0x1a7264
+  KERNEL32.dll!GetOEMCP IAT_RVA=0x1a7268
+  KERNEL32.dll!GetCPInfo IAT_RVA=0x1a726c
+  KERNEL32.dll!GetEnvironmentStringsW IAT_RVA=0x1a7270
+  KERNEL32.dll!GetStartupInfoW IAT_RVA=0x1a7274
+  KERNEL32.dll!IsDebuggerPresent IAT_RVA=0x1a7278
+  KERNEL32.dll!InitializeSListHead IAT_RVA=0x1a727c
+  KERNEL32.dll!GetSystemTimeAsFileTime IAT_RVA=0x1a7280
+  KERNEL32.dll!QueryPerformanceCounter IAT_RVA=0x1a7284
+  KERNEL32.dll!IsProcessorFeaturePresent IAT_RVA=0x1a7288
+  KERNEL32.dll!TerminateProcess IAT_RVA=0x1a728c
+  KERNEL32.dll!SetUnhandledExceptionFilter IAT_RVA=0x1a7290
+  KERNEL32.dll!UnhandledExceptionFilter IAT_RVA=0x1a7294
+  KERNEL32.dll!WaitForSingleObjectEx IAT_RVA=0x1a7298
+  KERNEL32.dll!ResetEvent IAT_RVA=0x1a729c
+  KERNEL32.dll!GetTempFileNameW IAT_RVA=0x1a72a0
+  KERNEL32.dll!FindFirstFileExW IAT_RVA=0x1a72a4
+  KERNEL32.dll!GetTempPathW IAT_RVA=0x1a72a8
+  KERNEL32.dll!GetProfileIntW IAT_RVA=0x1a72ac
+  KERNEL32.dll!GetTickCount IAT_RVA=0x1a72b0
+  KERNEL32.dll!SearchPathW IAT_RVA=0x1a72b4
+  KERNEL32.dll!GetWindowsDirectoryW IAT_RVA=0x1a72b8
+  KERNEL32.dll!FindResourceExW IAT_RVA=0x1a72bc
+  KERNEL32.dll!SetErrorMode IAT_RVA=0x1a72c0
+  KERNEL32.dll!GetFileTime IAT_RVA=0x1a72c4
+  KERNEL32.dll!GetFileSizeEx IAT_RVA=0x1a72c8
+  KERNEL32.dll!GetFileAttributesExW IAT_RVA=0x1a72cc
+  KERNEL32.dll!GetFileAttributesW IAT_RVA=0x1a72d0
+  KERNEL32.dll!VerifyVersionInfoW IAT_RVA=0x1a72d4
+  KERNEL32.dll!VerSetConditionMask IAT_RVA=0x1a72d8
+  KERNEL32.dll!GetCurrentDirectoryW IAT_RVA=0x1a72dc
+  KERNEL32.dll!VirtualProtect IAT_RVA=0x1a72e0
+  KERNEL32.dll!GetUserDefaultUILanguage IAT_RVA=0x1a72e4
+  KERNEL32.dll!GetSystemDefaultUILanguage IAT_RVA=0x1a72e8
+  KERNEL32.dll!GetLocaleInfoW IAT_RVA=0x1a72ec
+  KERNEL32.dll!GlobalFlags IAT_RVA=0x1a72f0
+  KERNEL32.dll!GlobalGetAtomNameW IAT_RVA=0x1a72f4
+  KERNEL32.dll!LocalReAlloc IAT_RVA=0x1a72f8
+  KERNEL32.dll!LocalAlloc IAT_RVA=0x1a72fc
+  KERNEL32.dll!GlobalHandle IAT_RVA=0x1a7300
+  KERNEL32.dll!GlobalReAlloc IAT_RVA=0x1a7304
+  KERNEL32.dll!TlsFree IAT_RVA=0x1a7308
+  KERNEL32.dll!TlsSetValue IAT_RVA=0x1a730c
+  KERNEL32.dll!TlsGetValue IAT_RVA=0x1a7310
+  KERNEL32.dll!TlsAlloc IAT_RVA=0x1a7314
+  KERNEL32.dll!InitializeCriticalSection IAT_RVA=0x1a7318
+  KERNEL32.dll!GetPrivateProfileIntW IAT_RVA=0x1a731c
+  KERNEL32.dll!lstrcmpA IAT_RVA=0x1a7320
+  KERNEL32.dll!GetCurrentThread IAT_RVA=0x1a7324
+  KERNEL32.dll!GetVersionExW IAT_RVA=0x1a7328
+  KERNEL32.dll!GetThreadLocale IAT_RVA=0x1a732c
+  KERNEL32.dll!lstrcmpiW IAT_RVA=0x1a7330
+  KERNEL32.dll!GetCurrentProcess IAT_RVA=0x1a7334
+  KERNEL32.dll!DuplicateHandle IAT_RVA=0x1a7338
+  KERNEL32.dll!WriteFile IAT_RVA=0x1a733c
+  KERNEL32.dll!UnlockFile IAT_RVA=0x1a7340
+  KERNEL32.dll!SetFilePointer IAT_RVA=0x1a7344
+  KERNEL32.dll!SetEndOfFile IAT_RVA=0x1a7348
+  KERNEL32.dll!LockFile IAT_RVA=0x1a734c
+  KERNEL32.dll!GetVolumeInformationW IAT_RVA=0x1a7350
+  KERNEL32.dll!GetFullPathNameW IAT_RVA=0x1a7354
+  KERNEL32.dll!GetFileSize IAT_RVA=0x1a7358
+  KERNEL32.dll!FlushFileBuffers IAT_RVA=0x1a735c
+  KERNEL32.dll!ResumeThread IAT_RVA=0x1a7360
+  KERNEL32.dll!SuspendThread IAT_RVA=0x1a7364
+  KERNEL32.dll!SetThreadPriority IAT_RVA=0x1a7368
+  KERNEL32.dll!SetEvent IAT_RVA=0x1a736c
+  KERNEL32.dll!GetCurrentProcessId IAT_RVA=0x1a7370
+  KERNEL32.dll!CompareStringW IAT_RVA=0x1a7374
+  KERNEL32.dll!GlobalFindAtomW IAT_RVA=0x1a7378
+  KERNEL32.dll!GlobalAddAtomW IAT_RVA=0x1a737c
+  KERNEL32.dll!lstrcmpW IAT_RVA=0x1a7380
+  KERNEL32.dll!GlobalDeleteAtom IAT_RVA=0x1a7384
+  KERNEL32.dll!LoadLibraryW IAT_RVA=0x1a7388
+  KERNEL32.dll!LoadLibraryA IAT_RVA=0x1a738c
+  KERNEL32.dll!LoadLibraryExW IAT_RVA=0x1a7390
+  KERNEL32.dll!GetModuleHandleA IAT_RVA=0x1a7394
+  KERNEL32.dll!FreeResource IAT_RVA=0x1a7398
+  KERNEL32.dll!FreeLibrary IAT_RVA=0x1a739c
+  KERNEL32.dll!GetSystemDirectoryW IAT_RVA=0x1a73a0
+  KERNEL32.dll!GetCurrentThreadId IAT_RVA=0x1a73a4
+  KERNEL32.dll!EncodePointer IAT_RVA=0x1a73a8
+  KERNEL32.dll!OutputDebugStringA IAT_RVA=0x1a73ac
+  KERNEL32.dll!FileTimeToSystemTime IAT_RVA=0x1a73b0
+  KERNEL32.dll!SystemTimeToTzSpecificLocalTime IAT_RVA=0x1a73b4
+  KERNEL32.dll!GetProcAddress IAT_RVA=0x1a73b8
+  KERNEL32.dll!FindNextFileW IAT_RVA=0x1a73bc
+  KERNEL32.dll!FindFirstFileW IAT_RVA=0x1a73c0
+  KERNEL32.dll!FindClose IAT_RVA=0x1a73c4
+  KERNEL32.dll!FileTimeToLocalFileTime IAT_RVA=0x1a73c8
+  KERNEL32.dll!WideCharToMultiByte IAT_RVA=0x1a73cc
+  KERNEL32.dll!FormatMessageW IAT_RVA=0x1a73d0
+  KERNEL32.dll!MulDiv IAT_RVA=0x1a73d4
+  KERNEL32.dll!LocalFree IAT_RVA=0x1a73d8
+  KERNEL32.dll!GlobalFree IAT_RVA=0x1a73dc
+  KERNEL32.dll!GlobalUnlock IAT_RVA=0x1a73e0
+  KERNEL32.dll!GlobalLock IAT_RVA=0x1a73e4
+  KERNEL32.dll!GlobalSize IAT_RVA=0x1a73e8
+  KERNEL32.dll!GlobalAlloc IAT_RVA=0x1a73ec
+  KERNEL32.dll!SetLastError IAT_RVA=0x1a73f0
+  KERNEL32.dll!DeleteCriticalSection IAT_RVA=0x1a73f4
+  KERNEL32.dll!RaiseException IAT_RVA=0x1a73f8
+  KERNEL32.dll!GetProcessHeap IAT_RVA=0x1a73fc
+  KERNEL32.dll!HeapSize IAT_RVA=0x1a7400
+  KERNEL32.dll!HeapFree IAT_RVA=0x1a7404
+  KERNEL32.dll!HeapReAlloc IAT_RVA=0x1a7408
+  KERNEL32.dll!HeapAlloc IAT_RVA=0x1a740c
+  KERNEL32.dll!DecodePointer IAT_RVA=0x1a7410
+  KERNEL32.dll!WaitForSingleObject IAT_RVA=0x1a7414
+  KERNEL32.dll!CreateFileW IAT_RVA=0x1a7418
+  KERNEL32.dll!OutputDebugStringW IAT_RVA=0x1a741c
+  KERNEL32.dll!CreateEventW IAT_RVA=0x1a7420
+  KERNEL32.dll!lstrcpyW IAT_RVA=0x1a7424
+  KERNEL32.dll!WinExec IAT_RVA=0x1a7428
+  KERNEL32.dll!ReadFile IAT_RVA=0x1a742c
+  KERNEL32.dll!Process32NextW IAT_RVA=0x1a7430
+  KERNEL32.dll!Process32FirstW IAT_RVA=0x1a7434
+  KERNEL32.dll!CreateToolhelp32Snapshot IAT_RVA=0x1a7438
+  KERNEL32.dll!GetModuleFileNameW IAT_RVA=0x1a743c
+  KERNEL32.dll!CreateMutexW IAT_RVA=0x1a7440
+  KERNEL32.dll!CloseHandle IAT_RVA=0x1a7444
+  KERNEL32.dll!OpenProcess IAT_RVA=0x1a7448
+  KERNEL32.dll!CopyFileW IAT_RVA=0x1a744c
+  KERNEL32.dll!DeleteFileW IAT_RVA=0x1a7450
+  KERNEL32.dll!RemoveDirectoryW IAT_RVA=0x1a7454
+  KERNEL32.dll!CreateDirectoryW IAT_RVA=0x1a7458
+  KERNEL32.dll!WritePrivateProfileStringW IAT_RVA=0x1a745c
+  KERNEL32.dll!GetSystemTime IAT_RVA=0x1a7460
+  KERNEL32.dll!Sleep IAT_RVA=0x1a7464
+  KERNEL32.dll!MultiByteToWideChar IAT_RVA=0x1a7468
+  KERNEL32.dll!GetPrivateProfileStringW IAT_RVA=0x1a746c
+  KERNEL32.dll!FindResourceW IAT_RVA=0x1a7470
+  KERNEL32.dll!GetModuleHandleW IAT_RVA=0x1a7474
+  KERNEL32.dll!SizeofResource IAT_RVA=0x1a7478
+  KERNEL32.dll!LoadResource IAT_RVA=0x1a747c
+  KERNEL32.dll!InitializeCriticalSectionAndSpinCount IAT_RVA=0x1a7480
+  KERNEL32.dll!LeaveCriticalSection IAT_RVA=0x1a7484
+  KERNEL32.dll!WriteConsoleW IAT_RVA=0x1a7488
+  KERNEL32.dll!EnterCriticalSection IAT_RVA=0x1a748c
+  KERNEL32.dll!GetLastError IAT_RVA=0x1a7490
+  KERNEL32.dll!LockResource IAT_RVA=0x1a7494
+  KERNEL32.dll!InterlockedExchange IAT_RVA=0x1a7498
+  KERNEL32.dll!FreeEnvironmentStringsW IAT_RVA=0x1a749c
+  KERNEL32.dll!SetEnvironmentVariableA IAT_RVA=0x1a74a0
+  KERNEL32.dll!CreateThread IAT_RVA=0x1a74a4
+  USER32.dll!SetRectEmpty IAT_RVA=0x1a7568
+  USER32.dll!SendDlgItemMessageA IAT_RVA=0x1a756c
+  USER32.dll!CopyImage IAT_RVA=0x1a7570
+  USER32.dll!RealChildWindowFromPoint IAT_RVA=0x1a7574
+  USER32.dll!LoadCursorW IAT_RVA=0x1a7578
+  USER32.dll!GetSysColorBrush IAT_RVA=0x1a757c
+  USER32.dll!GetKeyNameTextW IAT_RVA=0x1a7580
+  USER32.dll!MapDialogRect IAT_RVA=0x1a7584
+  USER32.dll!SetWindowContextHelpId IAT_RVA=0x1a7588
+  USER32.dll!SetCursor IAT_RVA=0x1a758c
+  USER32.dll!ShowOwnedPopups IAT_RVA=0x1a7590
+  USER32.dll!PostQuitMessage IAT_RVA=0x1a7594
+  USER32.dll!CharUpperW IAT_RVA=0x1a7598
+  USER32.dll!TranslateMessage IAT_RVA=0x1a759c
+  USER32.dll!GetMessageW IAT_RVA=0x1a75a0
+  USER32.dll!GetMenuItemInfoW IAT_RVA=0x1a75a4
+  USER32.dll!DestroyMenu IAT_RVA=0x1a75a8
+  USER32.dll!IntersectRect IAT_RVA=0x1a75ac
+  USER32.dll!GetDesktopWindow IAT_RVA=0x1a75b0
+  USER32.dll!GetActiveWindow IAT_RVA=0x1a75b4
+  USER32.dll!GetNextDlgTabItem IAT_RVA=0x1a75b8
+  USER32.dll!EndDialog IAT_RVA=0x1a75bc
+  USER32.dll!CreateDialogIndirectParamW IAT_RVA=0x1a75c0
+  USER32.dll!IsDialogMessageW IAT_RVA=0x1a75c4
+  USER32.dll!SetWindowTextW IAT_RVA=0x1a75c8
+  USER32.dll!IsWindowEnabled IAT_RVA=0x1a75cc
+  USER32.dll!CheckDlgButton IAT_RVA=0x1a75d0
+  USER32.dll!MoveWindow IAT_RVA=0x1a75d4
+  USER32.dll!GetMonitorInfoW IAT_RVA=0x1a75d8
+  USER32.dll!MonitorFromWindow IAT_RVA=0x1a75dc
+  USER32.dll!WinHelpW IAT_RVA=0x1a75e0
+  USER32.dll!GetScrollInfo IAT_RVA=0x1a75e4
+  USER32.dll!SetScrollInfo IAT_RVA=0x1a75e8
+  USER32.dll!CallNextHookEx IAT_RVA=0x1a75ec
+  USER32.dll!GetWindow IAT_RVA=0x1a75f0
+  USER32.dll!GetLastActivePopup IAT_RVA=0x1a75f4
+  USER32.dll!GetTopWindow IAT_RVA=0x1a75f8
+  USER32.dll!GetClassNameW IAT_RVA=0x1a75fc
+  USER32.dll!GetClassLongW IAT_RVA=0x1a7600
+  USER32.dll!SetWindowLongW IAT_RVA=0x1a7604
+  USER32.dll!GetWindowLongW IAT_RVA=0x1a7608
+  USER32.dll!EqualRect IAT_RVA=0x1a760c
+  USER32.dll!MapWindowPoints IAT_RVA=0x1a7610
+  USER32.dll!AdjustWindowRectEx IAT_RVA=0x1a7614
+  USER32.dll!RemovePropW IAT_RVA=0x1a7618
+  USER32.dll!GetPropW IAT_RVA=0x1a761c
+  USER32.dll!SetPropW IAT_RVA=0x1a7620
+  USER32.dll!ShowScrollBar IAT_RVA=0x1a7624
+  USER32.dll!GetScrollRange IAT_RVA=0x1a7628
+  USER32.dll!SetScrollRange IAT_RVA=0x1a762c
+  USER32.dll!GetScrollPos IAT_RVA=0x1a7630
+  USER32.dll!SetScrollPos IAT_RVA=0x1a7634
+  USER32.dll!OffsetRect IAT_RVA=0x1a7638
+  USER32.dll!RedrawWindow IAT_RVA=0x1a763c
+  USER32.dll!ValidateRect IAT_RVA=0x1a7640
+  USER32.dll!GetForegroundWindow IAT_RVA=0x1a7644
+  USER32.dll!SetActiveWindow IAT_RVA=0x1a7648
+  USER32.dll!TrackPopupMenu IAT_RVA=0x1a764c
+  USER32.dll!SetMenu IAT_RVA=0x1a7650
+  USER32.dll!GetMenu IAT_RVA=0x1a7654
+  USER32.dll!GetCapture IAT_RVA=0x1a7658
+  USER32.dll!GetKeyState IAT_RVA=0x1a765c
+  USER32.dll!SetFocus IAT_RVA=0x1a7660
+  USER32.dll!GetDlgCtrlID IAT_RVA=0x1a7664
+  USER32.dll!GetDlgItem IAT_RVA=0x1a7668
+  USER32.dll!IsWindowVisible IAT_RVA=0x1a766c
+  USER32.dll!EndDeferWindowPos IAT_RVA=0x1a7670
+  USER32.dll!DeferWindowPos IAT_RVA=0x1a7674
+  USER32.dll!BeginDeferWindowPos IAT_RVA=0x1a7678
+  USER32.dll!SetWindowPlacement IAT_RVA=0x1a767c
+  USER32.dll!GetWindowPlacement IAT_RVA=0x1a7680
+  USER32.dll!DestroyWindow IAT_RVA=0x1a7684
+  USER32.dll!IsChild IAT_RVA=0x1a7688
+  USER32.dll!SetClipboardData IAT_RVA=0x1a768c
+  USER32.dll!SetRect IAT_RVA=0x1a7690
+  USER32.dll!CreateWindowExW IAT_RVA=0x1a7694
+  USER32.dll!GetClassInfoExW IAT_RVA=0x1a7698
+  USER32.dll!RegisterClassW IAT_RVA=0x1a769c
+  USER32.dll!CallWindowProcW IAT_RVA=0x1a76a0
+  USER32.dll!DefWindowProcW IAT_RVA=0x1a76a4
+  USER32.dll!GetMessageTime IAT_RVA=0x1a76a8
+  USER32.dll!GetMessagePos IAT_RVA=0x1a76ac
+  USER32.dll!PeekMessageW IAT_RVA=0x1a76b0
+  USER32.dll!DispatchMessageW IAT_RVA=0x1a76b4
+  USER32.dll!RegisterWindowMessageW IAT_RVA=0x1a76b8
+  USER32.dll!EmptyClipboard IAT_RVA=0x1a76bc
+  USER32.dll!DrawIconEx IAT_RVA=0x1a76c0
+  USER32.dll!RegisterClipboardFormatW IAT_RVA=0x1a76c4
+  USER32.dll!DrawEdge IAT_RVA=0x1a76c8
+  USER32.dll!PostMessageW IAT_RVA=0x1a76cc
+  USER32.dll!EnableWindow IAT_RVA=0x1a76d0
+  USER32.dll!GetDC IAT_RVA=0x1a76d4
+  USER32.dll!ReleaseDC IAT_RVA=0x1a76d8
+  USER32.dll!LoadBitmapW IAT_RVA=0x1a76dc
+  USER32.dll!SetMenuItemInfoW IAT_RVA=0x1a76e0
+  USER32.dll!GetMenuCheckMarkDimensions IAT_RVA=0x1a76e4
+  USER32.dll!SetMenuItemBitmaps IAT_RVA=0x1a76e8
+  USER32.dll!EnableMenuItem IAT_RVA=0x1a76ec
+  USER32.dll!CheckMenuItem IAT_RVA=0x1a76f0
+  USER32.dll!GetFocus IAT_RVA=0x1a76f4
+  USER32.dll!FillRect IAT_RVA=0x1a76f8
+  USER32.dll!GetSysColor IAT_RVA=0x1a76fc
+  USER32.dll!ScreenToClient IAT_RVA=0x1a7700
+  USER32.dll!EndPaint IAT_RVA=0x1a7704
+  USER32.dll!BeginPaint IAT_RVA=0x1a7708
+  USER32.dll!GetWindowDC IAT_RVA=0x1a770c
+  USER32.dll!TabbedTextOutW IAT_RVA=0x1a7710
+  USER32.dll!GrayStringW IAT_RVA=0x1a7714
+  USER32.dll!TrackMouseEvent IAT_RVA=0x1a7718
+  USER32.dll!IsZoomed IAT_RVA=0x1a771c
+  USER32.dll!SetCapture IAT_RVA=0x1a7720
+  USER32.dll!ReleaseCapture IAT_RVA=0x1a7724
+  USER32.dll!SetTimer IAT_RVA=0x1a7728
+  USER32.dll!KillTimer IAT_RVA=0x1a772c
+  USER32.dll!DeleteMenu IAT_RVA=0x1a7730
+  USER32.dll!MessageBeep IAT_RVA=0x1a7734
+  USER32.dll!WindowFromPoint IAT_RVA=0x1a7738
+  USER32.dll!NotifyWinEvent IAT_RVA=0x1a773c
+  USER32.dll!GetMenuDefaultItem IAT_RVA=0x1a7740
+  USER32.dll!SetMenuDefaultItem IAT_RVA=0x1a7744
+  USER32.dll!IsRectEmpty IAT_RVA=0x1a7748
+  USER32.dll!UpdateLayeredWindow IAT_RVA=0x1a774c
+  USER32.dll!DrawTextExW IAT_RVA=0x1a7750
+  USER32.dll!DrawTextW IAT_RVA=0x1a7754
+  USER32.dll!RemoveMenu IAT_RVA=0x1a7758
+  USER32.dll!InsertMenuW IAT_RVA=0x1a775c
+  USER32.dll!GetMenuState IAT_RVA=0x1a7760
+  USER32.dll!EnableScrollBar IAT_RVA=0x1a7764
+  USER32.dll!UnionRect IAT_RVA=0x1a7768
+  USER32.dll!MonitorFromPoint IAT_RVA=0x1a776c
+  USER32.dll!SetLayeredWindowAttributes IAT_RVA=0x1a7770
+  USER32.dll!EnumDisplayMonitors IAT_RVA=0x1a7774
+  USER32.dll!WaitMessage IAT_RVA=0x1a7778
+  USER32.dll!CharNextW IAT_RVA=0x1a777c
+  USER32.dll!ScrollWindow IAT_RVA=0x1a7780
+  USER32.dll!SetWindowRgn IAT_RVA=0x1a7784
+  USER32.dll!InvalidateRect IAT_RVA=0x1a7788
+  USER32.dll!GetWindowRect IAT_RVA=0x1a778c
+  USER32.dll!PtInRect IAT_RVA=0x1a7790
+  USER32.dll!GetParent IAT_RVA=0x1a7794
+  USER32.dll!FindWindowW IAT_RVA=0x1a7798
+  USER32.dll!SetWindowsHookExW IAT_RVA=0x1a779c
+  USER32.dll!UnhookWindowsHookEx IAT_RVA=0x1a77a0
+  USER32.dll!SendMessageW IAT_RVA=0x1a77a4
+  USER32.dll!GetSubMenu IAT_RVA=0x1a77a8
+  USER32.dll!GetMenuItemID IAT_RVA=0x1a77ac
+  USER32.dll!GetMenuItemCount IAT_RVA=0x1a77b0
+  USER32.dll!ModifyMenuW IAT_RVA=0x1a77b4
+  USER32.dll!GetClientRect IAT_RVA=0x1a77b8
+  USER32.dll!CopyRect IAT_RVA=0x1a77bc
+  USER32.dll!InflateRect IAT_RVA=0x1a77c0
+  USER32.dll!UpdateWindow IAT_RVA=0x1a77c4
+  USER32.dll!SetForegroundWindow IAT_RVA=0x1a77c8
+  USER32.dll!InvalidateRgn IAT_RVA=0x1a77cc
+  USER32.dll!GetCursorPos IAT_RVA=0x1a77d0
+  USER32.dll!GetClassInfoW IAT_RVA=0x1a77d4
+  USER32.dll!ShowWindow IAT_RVA=0x1a77d8
+  USER32.dll!SetWindowPos IAT_RVA=0x1a77dc
+  USER32.dll!GetWindowTextW IAT_RVA=0x1a77e0
+  USER32.dll!GetWindowTextLengthW IAT_RVA=0x1a77e4
+  USER32.dll!MessageBoxW IAT_RVA=0x1a77e8
+  USER32.dll!EnumWindows IAT_RVA=0x1a77ec
+  USER32.dll!GetWindowThreadProcessId IAT_RVA=0x1a77f0
+  USER32.dll!RegisterDeviceNotificationW IAT_RVA=0x1a77f4
+  USER32.dll!IsIconic IAT_RVA=0x1a77f8
+  USER32.dll!GetAsyncKeyState IAT_RVA=0x1a77fc
+  USER32.dll!keybd_event IAT_RVA=0x1a7800
+  USER32.dll!mouse_event IAT_RVA=0x1a7804
+  USER32.dll!MapVirtualKeyW IAT_RVA=0x1a7808
+  USER32.dll!GetSystemMetrics IAT_RVA=0x1a780c
+  USER32.dll!LoadMenuW IAT_RVA=0x1a7810
+  USER32.dll!GetSystemMenu IAT_RVA=0x1a7814
+  USER32.dll!CreatePopupMenu IAT_RVA=0x1a7818
+  USER32.dll!AppendMenuW IAT_RVA=0x1a781c
+  USER32.dll!DrawIcon IAT_RVA=0x1a7820
+  USER32.dll!DrawFrameControl IAT_RVA=0x1a7824
+  USER32.dll!DrawFocusRect IAT_RVA=0x1a7828
+  USER32.dll!SetClassLongW IAT_RVA=0x1a782c
+  USER32.dll!SetParent IAT_RVA=0x1a7830
+  USER32.dll!CopyAcceleratorTableW IAT_RVA=0x1a7834
+  USER32.dll!GetNextDlgGroupItem IAT_RVA=0x1a7838
+  USER32.dll!LoadImageW IAT_RVA=0x1a783c
+  USER32.dll!OpenClipboard IAT_RVA=0x1a7840
+  USER32.dll!IsWindow IAT_RVA=0x1a7844
+  USER32.dll!ClientToScreen IAT_RVA=0x1a7848
+  USER32.dll!LoadIconW IAT_RVA=0x1a784c
+  USER32.dll!SystemParametersInfoW IAT_RVA=0x1a7850
+  USER32.dll!LockWorkStation IAT_RVA=0x1a7854
+  USER32.dll!DrawStateW IAT_RVA=0x1a7858
+  USER32.dll!DestroyIcon IAT_RVA=0x1a785c
+  USER32.dll!UnregisterClassW IAT_RVA=0x1a7860
+  USER32.dll!GetMenuStringW IAT_RVA=0x1a7864
+  USER32.dll!CharUpperBuffW IAT_RVA=0x1a7868
+  USER32.dll!LockWindowUpdate IAT_RVA=0x1a786c
+  USER32.dll!ToUnicodeEx IAT_RVA=0x1a7870
+  USER32.dll!GetKeyboardLayout IAT_RVA=0x1a7874
+  USER32.dll!GetKeyboardState IAT_RVA=0x1a7878
+  USER32.dll!LoadAcceleratorsW IAT_RVA=0x1a787c
+  USER32.dll!CreateAcceleratorTableW IAT_RVA=0x1a7880
+  USER32.dll!DestroyAcceleratorTable IAT_RVA=0x1a7884
+  USER32.dll!BringWindowToTop IAT_RVA=0x1a7888
+  USER32.dll!TranslateAcceleratorW IAT_RVA=0x1a788c
+  USER32.dll!InsertMenuItemW IAT_RVA=0x1a7890
+  USER32.dll!CloseClipboard IAT_RVA=0x1a7894
+  USER32.dll!GetWindowRgn IAT_RVA=0x1a7898
+  USER32.dll!SubtractRect IAT_RVA=0x1a789c
+  USER32.dll!CreateMenu IAT_RVA=0x1a78a0
+  USER32.dll!GetUpdateRect IAT_RVA=0x1a78a4
+  USER32.dll!GetComboBoxInfo IAT_RVA=0x1a78a8
+  USER32.dll!MapVirtualKeyExW IAT_RVA=0x1a78ac
+  USER32.dll!IsCharLowerW IAT_RVA=0x1a78b0
+  USER32.dll!TranslateMDISysAccel IAT_RVA=0x1a78b4
+  USER32.dll!DefMDIChildProcW IAT_RVA=0x1a78b8
+  USER32.dll!DefFrameProcW IAT_RVA=0x1a78bc
+  USER32.dll!DrawMenuBar IAT_RVA=0x1a78c0
+  USER32.dll!DestroyCursor IAT_RVA=0x1a78c4
+  USER32.dll!GetDoubleClickTime IAT_RVA=0x1a78c8
+  USER32.dll!IsClipboardFormatAvailable IAT_RVA=0x1a78cc
+  USER32.dll!InvertRect IAT_RVA=0x1a78d0
+  USER32.dll!HideCaret IAT_RVA=0x1a78d4
+  USER32.dll!GetIconInfo IAT_RVA=0x1a78d8
+  USER32.dll!PostThreadMessageW IAT_RVA=0x1a78dc
+  USER32.dll!FrameRect IAT_RVA=0x1a78e0
+  USER32.dll!CopyIcon IAT_RVA=0x1a78e4
+  USER32.dll!SetCursorPos IAT_RVA=0x1a78e8
+  USER32.dll!ReuseDDElParam IAT_RVA=0x1a78ec
+  USER32.dll!UnpackDDElParam IAT_RVA=0x1a78f0
+  USER32.dll!IsMenu IAT_RVA=0x1a78f4
+  GDI32.dll!TextOutW IAT_RVA=0x1a7044
+  GDI32.dll!CopyMetaFileW IAT_RVA=0x1a7048
+  GDI32.dll!CreateBitmap IAT_RVA=0x1a704c
+  GDI32.dll!CreateHatchBrush IAT_RVA=0x1a7050
+  GDI32.dll!CreatePen IAT_RVA=0x1a7054
+  GDI32.dll!CreatePatternBrush IAT_RVA=0x1a7058
+  GDI32.dll!Escape IAT_RVA=0x1a705c
+  GDI32.dll!ExcludeClipRect IAT_RVA=0x1a7060
+  GDI32.dll!GetClipBox IAT_RVA=0x1a7064
+  GDI32.dll!GetObjectType IAT_RVA=0x1a7068
+  GDI32.dll!GetStockObject IAT_RVA=0x1a706c
+  GDI32.dll!GetViewportExtEx IAT_RVA=0x1a7070
+  GDI32.dll!GetWindowExtEx IAT_RVA=0x1a7074
+  GDI32.dll!IntersectClipRect IAT_RVA=0x1a7078
+  GDI32.dll!LineTo IAT_RVA=0x1a707c
+  GDI32.dll!PtVisible IAT_RVA=0x1a7080
+  GDI32.dll!RectVisible IAT_RVA=0x1a7084
+  GDI32.dll!RestoreDC IAT_RVA=0x1a7088
+  GDI32.dll!SaveDC IAT_RVA=0x1a708c
+  GDI32.dll!SelectClipRgn IAT_RVA=0x1a7090
+  GDI32.dll!ExtSelectClipRgn IAT_RVA=0x1a7094
+  GDI32.dll!SelectPalette IAT_RVA=0x1a7098
+  GDI32.dll!SetBkColor IAT_RVA=0x1a709c
+  GDI32.dll!SetBkMode IAT_RVA=0x1a70a0
+  GDI32.dll!SetMapMode IAT_RVA=0x1a70a4
+  GDI32.dll!SetLayout IAT_RVA=0x1a70a8
+  GDI32.dll!GetLayout IAT_RVA=0x1a70ac
+  GDI32.dll!SetPolyFillMode IAT_RVA=0x1a70b0
+  GDI32.dll!SetROP2 IAT_RVA=0x1a70b4
+  GDI32.dll!SetTextColor IAT_RVA=0x1a70b8
+  GDI32.dll!SetTextAlign IAT_RVA=0x1a70bc
+  GDI32.dll!MoveToEx IAT_RVA=0x1a70c0
+  GDI32.dll!ExtTextOutW IAT_RVA=0x1a70c4
+  GDI32.dll!SetViewportExtEx IAT_RVA=0x1a70c8
+  GDI32.dll!SetViewportOrgEx IAT_RVA=0x1a70cc
+  GDI32.dll!SetWindowExtEx IAT_RVA=0x1a70d0
+  GDI32.dll!SetWindowOrgEx IAT_RVA=0x1a70d4
+  GDI32.dll!CreateRectRgnIndirect IAT_RVA=0x1a70d8
+  GDI32.dll!OffsetWindowOrgEx IAT_RVA=0x1a70dc
+  GDI32.dll!ScaleViewportExtEx IAT_RVA=0x1a70e0
+  GDI32.dll!ScaleWindowExtEx IAT_RVA=0x1a70e4
+  GDI32.dll!CreateFontIndirectW IAT_RVA=0x1a70e8
+  GDI32.dll!GetMapMode IAT_RVA=0x1a70ec
+  GDI32.dll!PatBlt IAT_RVA=0x1a70f0
+  GDI32.dll!SetRectRgn IAT_RVA=0x1a70f4
+  GDI32.dll!DPtoLP IAT_RVA=0x1a70f8
+  GDI32.dll!GetTextMetricsW IAT_RVA=0x1a70fc
+  GDI32.dll!CreateRoundRectRgn IAT_RVA=0x1a7100
+  GDI32.dll!CreateCompatibleBitmap IAT_RVA=0x1a7104
+  GDI32.dll!CreateDIBitmap IAT_RVA=0x1a7108
+  GDI32.dll!EnumFontFamiliesW IAT_RVA=0x1a710c
+  GDI32.dll!GetTextCharsetInfo IAT_RVA=0x1a7110
+  GDI32.dll!GetTextColor IAT_RVA=0x1a7114
+  GDI32.dll!GetRgnBox IAT_RVA=0x1a7118
+  GDI32.dll!EnumFontFamiliesExW IAT_RVA=0x1a711c
+  GDI32.dll!RealizePalette IAT_RVA=0x1a7120
+  GDI32.dll!SetPixel IAT_RVA=0x1a7124
+  GDI32.dll!OffsetRgn IAT_RVA=0x1a7128
+  GDI32.dll!CreateEllipticRgn IAT_RVA=0x1a712c
+  GDI32.dll!Ellipse IAT_RVA=0x1a7130
+  GDI32.dll!CreatePolygonRgn IAT_RVA=0x1a7134
+  GDI32.dll!Polygon IAT_RVA=0x1a7138
+  GDI32.dll!Polyline IAT_RVA=0x1a713c
+  GDI32.dll!CreatePalette IAT_RVA=0x1a7140
+  GDI32.dll!GetNearestPaletteIndex IAT_RVA=0x1a7144
+  GDI32.dll!GetPaletteEntries IAT_RVA=0x1a7148
+  GDI32.dll!GetSystemPaletteEntries IAT_RVA=0x1a714c
+  GDI32.dll!LPtoDP IAT_RVA=0x1a7150
+  GDI32.dll!ExtFloodFill IAT_RVA=0x1a7154
+  GDI32.dll!SetPaletteEntries IAT_RVA=0x1a7158
+  GDI32.dll!RoundRect IAT_RVA=0x1a715c
+  GDI32.dll!FillRgn IAT_RVA=0x1a7160
+  GDI32.dll!FrameRgn IAT_RVA=0x1a7164
+  GDI32.dll!GetBoundsRect IAT_RVA=0x1a7168
+  GDI32.dll!PtInRegion IAT_RVA=0x1a716c
+  GDI32.dll!GetViewportOrgEx IAT_RVA=0x1a7170
+  GDI32.dll!GetWindowOrgEx IAT_RVA=0x1a7174
+  GDI32.dll!SetPixelV IAT_RVA=0x1a7178
+  GDI32.dll!GetTextFaceW IAT_RVA=0x1a717c
+  GDI32.dll!GetTextExtentPoint32W IAT_RVA=0x1a7180
+  GDI32.dll!GetBkColor IAT_RVA=0x1a7184
+  GDI32.dll!GetDIBColorTable IAT_RVA=0x1a7188
+  GDI32.dll!GetDeviceCaps IAT_RVA=0x1a718c
+  GDI32.dll!CreateDCW IAT_RVA=0x1a7190
+  GDI32.dll!CreateSolidBrush IAT_RVA=0x1a7194
+  GDI32.dll!Rectangle IAT_RVA=0x1a7198
+  GDI32.dll!GetObjectW IAT_RVA=0x1a719c
+  GDI32.dll!SetDIBColorTable IAT_RVA=0x1a71a0
+  GDI32.dll!StretchBlt IAT_RVA=0x1a71a4
+  GDI32.dll!SelectObject IAT_RVA=0x1a71a8
+  GDI32.dll!GetTextExtentPointW IAT_RVA=0x1a71ac
+  GDI32.dll!GetPixel IAT_RVA=0x1a71b0
+  GDI32.dll!DeleteObject IAT_RVA=0x1a71b4
+  GDI32.dll!DeleteDC IAT_RVA=0x1a71b8
+  GDI32.dll!CreateRectRgn IAT_RVA=0x1a71bc
+  GDI32.dll!CreateCompatibleDC IAT_RVA=0x1a71c0
+  GDI32.dll!CombineRgn IAT_RVA=0x1a71c4
+  GDI32.dll!OffsetViewportOrgEx IAT_RVA=0x1a71c8
+  GDI32.dll!CreateDIBSection IAT_RVA=0x1a71cc
+  GDI32.dll!BitBlt IAT_RVA=0x1a71d0
+  MSIMG32.dll!TransparentBlt IAT_RVA=0x1a74ac
+  MSIMG32.dll!AlphaBlend IAT_RVA=0x1a74b0
+  WINSPOOL.DRV!ClosePrinter IAT_RVA=0x1a7948
+  WINSPOOL.DRV!DocumentPropertiesW IAT_RVA=0x1a794c
+  WINSPOOL.DRV!OpenPrinterW IAT_RVA=0x1a7950
+  ADVAPI32.dll!RegQueryValueW IAT_RVA=0x1a7000
+  ADVAPI32.dll!RegOpenKeyExW IAT_RVA=0x1a7004
+  ADVAPI32.dll!RegQueryValueExW IAT_RVA=0x1a7008
+  ADVAPI32.dll!RegCreateKeyExW IAT_RVA=0x1a700c
+  ADVAPI32.dll!RegEnumKeyExW IAT_RVA=0x1a7010
+  ADVAPI32.dll!RegEnumValueW IAT_RVA=0x1a7014
+  ADVAPI32.dll!RegCloseKey IAT_RVA=0x1a7018
+  ADVAPI32.dll!RegEnumKeyW IAT_RVA=0x1a701c
+  ADVAPI32.dll!RegSetValueExW IAT_RVA=0x1a7020
+  ADVAPI32.dll!RegDeleteValueW IAT_RVA=0x1a7024
+  ADVAPI32.dll!RegDeleteKeyW IAT_RVA=0x1a7028
+  SHELL32.dll!Shell_NotifyIconW IAT_RVA=0x1a7520
+  SHELL32.dll!SHGetFileInfoW IAT_RVA=0x1a7524
+  SHELL32.dll!SHGetPathFromIDListW IAT_RVA=0x1a7528
+  SHELL32.dll!SHGetSpecialFolderLocation IAT_RVA=0x1a752c
+  SHELL32.dll!SHGetDesktopFolder IAT_RVA=0x1a7530
+  SHELL32.dll!SHAppBarMessage IAT_RVA=0x1a7534
+  SHELL32.dll!SHBrowseForFolderW IAT_RVA=0x1a7538
+  SHELL32.dll!DragFinish IAT_RVA=0x1a753c
+  SHELL32.dll!DragQueryFileW IAT_RVA=0x1a7540
+  SHELL32.dll!ShellExecuteW IAT_RVA=0x1a7544
+  COMCTL32.dll!ImageList_ReplaceIcon IAT_RVA=0x1a7030
+  COMCTL32.dll!ImageList_GetIcon IAT_RVA=0x1a7034
+  COMCTL32.dll!ImageList_GetIconSize IAT_RVA=0x1a7038
+  COMCTL32.dll!InitCommonControlsEx IAT_RVA=0x1a703c
+  SHLWAPI.dll!PathFindExtensionW IAT_RVA=0x1a754c
+  SHLWAPI.dll!PathIsUNCW IAT_RVA=0x1a7550
+  SHLWAPI.dll!PathRemoveFileSpecW IAT_RVA=0x1a7554
+  SHLWAPI.dll!StrFormatKBSizeW IAT_RVA=0x1a7558
+  SHLWAPI.dll!PathFindFileNameW IAT_RVA=0x1a755c
+  SHLWAPI.dll!PathStripToRootW IAT_RVA=0x1a7560
+  UxTheme.dll!GetThemePartSize IAT_RVA=0x1a78fc
+  UxTheme.dll!IsAppThemed IAT_RVA=0x1a7900
+  UxTheme.dll!DrawThemeText IAT_RVA=0x1a7904
+  UxTheme.dll!DrawThemeParentBackground IAT_RVA=0x1a7908
+  UxTheme.dll!CloseThemeData IAT_RVA=0x1a790c
+  UxTheme.dll!DrawThemeBackground IAT_RVA=0x1a7910
+  UxTheme.dll!GetThemeColor IAT_RVA=0x1a7914
+  UxTheme.dll!GetCurrentThemeName IAT_RVA=0x1a7918
+  UxTheme.dll!IsThemeBackgroundPartiallyTransparent IAT_RVA=0x1a791c
+  UxTheme.dll!GetWindowTheme IAT_RVA=0x1a7920
+  UxTheme.dll!GetThemeSysColor IAT_RVA=0x1a7924
+  UxTheme.dll!OpenThemeData IAT_RVA=0x1a7928
+  ole32.dll!OleCreateMenuDescriptor IAT_RVA=0x1a79b8
+  ole32.dll!OleDestroyMenuDescriptor IAT_RVA=0x1a79bc
+  ole32.dll!OleTranslateAccelerator IAT_RVA=0x1a79c0
+  ole32.dll!IsAccelerator IAT_RVA=0x1a79c4
+  ole32.dll!OleLockRunning IAT_RVA=0x1a79c8
+  ole32.dll!RevokeDragDrop IAT_RVA=0x1a79cc
+  ole32.dll!RegisterDragDrop IAT_RVA=0x1a79d0
+  ole32.dll!CoLockObjectExternal IAT_RVA=0x1a79d4
+  ole32.dll!OleGetClipboard IAT_RVA=0x1a79d8
+  ole32.dll!CoRegisterMessageFilter IAT_RVA=0x1a79dc
+  ole32.dll!OleInitialize IAT_RVA=0x1a79e0
+  ole32.dll!CoFreeUnusedLibraries IAT_RVA=0x1a79e4
+  ole32.dll!CreateStreamOnHGlobal IAT_RVA=0x1a79e8
+  ole32.dll!DoDragDrop IAT_RVA=0x1a79ec
+  ole32.dll!OleIsCurrentClipboard IAT_RVA=0x1a79f0
+  ole32.dll!OleFlushClipboard IAT_RVA=0x1a79f4
+  ole32.dll!CreateILockBytesOnHGlobal IAT_RVA=0x1a79f8
+  ole32.dll!StgOpenStorageOnILockBytes IAT_RVA=0x1a79fc
+  ole32.dll!StgCreateDocfileOnILockBytes IAT_RVA=0x1a7a00
+  ole32.dll!CoGetClassObject IAT_RVA=0x1a7a04
+  ole32.dll!CoDisconnectObject IAT_RVA=0x1a7a08
+  ole32.dll!CLSIDFromProgID IAT_RVA=0x1a7a0c
+  ole32.dll!CLSIDFromString IAT_RVA=0x1a7a10
+  ole32.dll!CoInitialize IAT_RVA=0x1a7a14
+  ole32.dll!CoCreateGuid IAT_RVA=0x1a7a18
+  ole32.dll!CoCreateInstance IAT_RVA=0x1a7a1c
+  ole32.dll!CoInitializeEx IAT_RVA=0x1a7a20
+  ole32.dll!CoUninitialize IAT_RVA=0x1a7a24
+  ole32.dll!ReleaseStgMedium IAT_RVA=0x1a7a28
+  ole32.dll!OleDuplicateData IAT_RVA=0x1a7a2c
+  ole32.dll!CoTaskMemFree IAT_RVA=0x1a7a30
+  ole32.dll!CoTaskMemAlloc IAT_RVA=0x1a7a34
+  ole32.dll!CoRevokeClassObject IAT_RVA=0x1a7a38
+  ole32.dll!OleUninitialize IAT_RVA=0x1a7a3c
+  OLEAUT32.dll!ordinal_6 IAT_RVA=0x1a74c8
+  OLEAUT32.dll!ordinal_7 IAT_RVA=0x1a74cc
+  OLEAUT32.dll!ordinal_184 IAT_RVA=0x1a74d0
+  OLEAUT32.dll!ordinal_185 IAT_RVA=0x1a74d4
+  OLEAUT32.dll!ordinal_16 IAT_RVA=0x1a74d8
+  OLEAUT32.dll!ordinal_12 IAT_RVA=0x1a74dc
+  OLEAUT32.dll!ordinal_10 IAT_RVA=0x1a74e0
+  OLEAUT32.dll!ordinal_114 IAT_RVA=0x1a74e4
+  OLEAUT32.dll!ordinal_420 IAT_RVA=0x1a74e8
+  OLEAUT32.dll!ordinal_2 IAT_RVA=0x1a74ec
+  OLEAUT32.dll!ordinal_4 IAT_RVA=0x1a74f0
+  OLEAUT32.dll!ordinal_8 IAT_RVA=0x1a74f4
+  OLEAUT32.dll!ordinal_9 IAT_RVA=0x1a74f8
+  OLEAUT32.dll!ordinal_161 IAT_RVA=0x1a74fc
+  oledlg.dll!OleUIBusyW IAT_RVA=0x1a7a44
+  gdiplus.dll!GdipDrawImageRectI IAT_RVA=0x1a7958
+  gdiplus.dll!GdipSetInterpolationMode IAT_RVA=0x1a795c
+  gdiplus.dll!GdipCreateFromHDC IAT_RVA=0x1a7960
+  gdiplus.dll!GdipCreateBitmapFromHBITMAP IAT_RVA=0x1a7964
+  gdiplus.dll!GdipCreateBitmapFromStream IAT_RVA=0x1a7968
+  gdiplus.dll!GdipDrawImageI IAT_RVA=0x1a796c
+  gdiplus.dll!GdipDeleteGraphics IAT_RVA=0x1a7970
+  gdiplus.dll!GdipBitmapUnlockBits IAT_RVA=0x1a7974
+  gdiplus.dll!GdipBitmapLockBits IAT_RVA=0x1a7978
+  gdiplus.dll!GdipAlloc IAT_RVA=0x1a797c
+  gdiplus.dll!GdipFree IAT_RVA=0x1a7980
+  gdiplus.dll!GdiplusStartup IAT_RVA=0x1a7984
+  gdiplus.dll!GdiplusShutdown IAT_RVA=0x1a7988
+  gdiplus.dll!GdipCloneImage IAT_RVA=0x1a798c
+  gdiplus.dll!GdipDisposeImage IAT_RVA=0x1a7990
+  gdiplus.dll!GdipGetImageGraphicsContext IAT_RVA=0x1a7994
+  gdiplus.dll!GdipGetImageWidth IAT_RVA=0x1a7998
+  gdiplus.dll!GdipGetImageHeight IAT_RVA=0x1a799c
+  gdiplus.dll!GdipGetImagePixelFormat IAT_RVA=0x1a79a0
+  gdiplus.dll!GdipGetImagePalette IAT_RVA=0x1a79a4
+  gdiplus.dll!GdipGetImagePaletteSize IAT_RVA=0x1a79a8
+  gdiplus.dll!GdipCreateBitmapFromFile IAT_RVA=0x1a79ac
+  gdiplus.dll!GdipCreateBitmapFromScan0 IAT_RVA=0x1a79b0
+  HID.DLL!HidD_GetAttributes IAT_RVA=0x1a71d8
+  HID.DLL!HidD_GetHidGuid IAT_RVA=0x1a71dc
+  HID.DLL!HidD_GetPreparsedData IAT_RVA=0x1a71e0
+  HID.DLL!HidD_FreePreparsedData IAT_RVA=0x1a71e4
+  HID.DLL!HidD_GetFeature IAT_RVA=0x1a71e8
+  HID.DLL!HidD_SetFeature IAT_RVA=0x1a71ec
+  HID.DLL!HidP_GetCaps IAT_RVA=0x1a71f0
+  SETUPAPI.dll!SetupDiEnumDeviceInterfaces IAT_RVA=0x1a750c
+  SETUPAPI.dll!SetupDiGetDeviceInterfaceDetailW IAT_RVA=0x1a7510
+  SETUPAPI.dll!SetupDiGetClassDevsW IAT_RVA=0x1a7514
+  SETUPAPI.dll!SetupDiDestroyDeviceInfoList IAT_RVA=0x1a7518
+  OLEACC.dll!AccessibleObjectFromWindow IAT_RVA=0x1a74b8
+  OLEACC.dll!LresultFromObject IAT_RVA=0x1a74bc
+  OLEACC.dll!CreateStdAccessibleObject IAT_RVA=0x1a74c0
+  WINMM.dll!PlaySoundW IAT_RVA=0x1a7940
+  IMM32.dll!ImmReleaseContext IAT_RVA=0x1a71f8
+  IMM32.dll!ImmGetOpenStatus IAT_RVA=0x1a71fc
+  IMM32.dll!ImmGetContext IAT_RVA=0x1a7200
+X86_IMPORT_CALLSITES direct FF15 and E8 calls to FF25 import thunks
+  CALL[IAT] KERNEL32.dll!GetPrivateProfileStringW file_offset=0x2f5b RVA=0x3b5b bytes[0x2f47:0x2f65]=00 00 8b 75 f0 53 68 04 01 00 00 56 6a 00 ff 75 e8 ff 75 0c ff 15 6c 74 5a 00 ff 76 f8 56
+  CALL[IAT] USER32.dll!UnhookWindowsHookEx file_offset=0x39cd RVA=0x45cd bytes[0x39b9:0x39d7]=ff cc cc cc cc cc cc a1 b0 7c 60 00 56 8b f1 85 c0 74 11 50 ff 15 a0 77 5a 00 c7 05 b0 7c
+  CALL[IAT] USER32.dll!SetWindowsHookExW file_offset=0x401c RVA=0x4c1c bytes[0x4008:0x4026]=75 1d 6a 00 6a 00 ff 15 74 74 5a 00 50 68 60 40 40 00 6a 0d ff 15 9c 77 5a 00 a3 b0 7c 60
+  CALL[IAT] USER32.dll!UnhookWindowsHookEx file_offset=0x413e RVA=0x4d3e bytes[0x412a:0x4148]=a1 b0 7c 60 00 c7 05 ac 7c 60 00 00 00 00 00 85 c0 74 11 50 ff 15 a0 77 5a 00 c7 05 b0 7c
+  CALL[IAT] KERNEL32.dll!GetPrivateProfileStringW file_offset=0x73df RVA=0x7fdf bytes[0x73cb:0x73e9]=ff 8b 75 9c 57 6a 03 56 6a 00 68 58 95 5a 00 68 6c 95 5a 00 ff 15 6c 74 5a 00 ff 76 f8 56
+  CALL[IAT] KERNEL32.dll!GetPrivateProfileStringW file_offset=0x74e9 RVA=0x80e9 bytes[0x74d5:0x74f3]=b0 ff 75 c0 68 78 0c 00 00 57 6a 00 ff 75 a0 68 6c 95 5a 00 ff 15 6c 74 5a 00 ff 77 f8 57
+  CALL[IAT] USER32.dll!SetWindowsHookExW file_offset=0x9c02 RVA=0xa802 bytes[0x9bee:0x9c0c]=75 1d 6a 00 6a 00 ff 15 74 74 5a 00 50 68 60 9d 40 00 6a 0d ff 15 9c 77 5a 00 a3 fc 7c 60
+  CALL[IAT] USER32.dll!UnhookWindowsHookEx file_offset=0x9e5e RVA=0xaa5e bytes[0x9e4a:0x9e68]=84 91 60 00 88 81 ab 92 60 00 a1 fc 7c 60 00 85 c0 74 11 50 ff 15 a0 77 5a 00 c7 05 fc 7c
+  CALL[IAT] USER32.dll!UnhookWindowsHookEx file_offset=0xaee5 RVA=0xbae5 bytes[0xaed1:0xaeef]=ec 74 21 a1 fc 7c 60 00 c6 05 12 90 60 00 00 85 c0 74 11 50 ff 15 a0 77 5a 00 c7 05 fc 7c
+  CALL[IAT] KERNEL32.dll!Sleep file_offset=0xbce4 RVA=0xc8e4 bytes[0xbcd0:0xbcee]=96 9b 02 00 85 c0 74 2d 6a 00 ff 75 f0 e8 87 8e 03 00 6a 0a ff 15 64 74 5a 00 6a 00 ff 75
+  CALL[IAT] KERNEL32.dll!Sleep file_offset=0xd0f5 RVA=0xdcf5 bytes[0xd0e1:0xd0ff]=c0 10 89 06 8b cf c7 45 fc ff ff ff ff e8 ad 98 ff ff 6a 64 ff 15 64 74 5a 00 8b cf e8 be
+  CALL[IAT] KERNEL32.dll!GetPrivateProfileStringW file_offset=0xd9ec RVA=0xe5ec bytes[0xd9d8:0xd9f6]=ff 8b 75 d8 57 6a 03 56 6a 00 68 58 95 5a 00 68 6c 95 5a 00 ff 15 6c 74 5a 00 ff 76 f8 56
+  CALL[IAT] KERNEL32.dll!GetPrivateProfileStringW file_offset=0xdafa RVA=0xe6fa bytes[0xdae6:0xdb04]=8b 75 d4 53 68 78 0c 00 00 56 6a 00 ff 75 dc 68 6c 95 5a 00 ff 15 6c 74 5a 00 ff 76 f8 56
+  CALL[IAT] KERNEL32.dll!WritePrivateProfileStringW file_offset=0xdea9 RVA=0xeaa9 bytes[0xde95:0xdeb3]=ff 83 c4 0c ff 75 08 ff 75 e8 68 58 95 5a 00 68 6c 95 5a 00 ff 15 5c 74 5a 00 e8 e5 75 02
+  CALL[IAT] KERNEL32.dll!WritePrivateProfileStringW file_offset=0xe449 RVA=0xf049 bytes[0xe435:0xe453]=0c 0f 85 55 fd ff ff ff 75 08 8b 7d e0 56 57 68 6c 95 5a 00 ff 15 5c 74 5a 00 8b 55 c8 8b
+  CALL[IAT] KERNEL32.dll!WritePrivateProfileStringW file_offset=0xe599 RVA=0xf199 bytes[0xe585:0xe5a3]=ff 83 c4 0c ff 75 08 ff 75 e4 68 58 95 5a 00 68 6c 95 5a 00 ff 15 5c 74 5a 00 33 f6 33 c0
+  CALL[IAT] KERNEL32.dll!WritePrivateProfileStringW file_offset=0xec79 RVA=0xf879 bytes[0xec65:0xec83]=e8 0f 85 55 fd ff ff ff 75 08 8b 7d dc 56 57 68 6c 95 5a 00 ff 15 5c 74 5a 00 8b 55 ac 8b
+  CALL[IAT] KERNEL32.dll!GetPrivateProfileStringW file_offset=0x101f6 RVA=0x10df6 bytes[0x101e2:0x10200]=ff 8b 7d e4 56 6a 03 57 6a 00 68 90 97 5a 00 68 a4 97 5a 00 ff 15 6c 74 5a 00 ff 77 f8 57
+  CALL[IAT] KERNEL32.dll!GetPrivateProfileStringW file_offset=0x10301 RVA=0x10f01 bytes[0x102ed:0x1030b]=ff 8b 75 e8 ff 75 f0 6a 28 56 6a 00 ff 75 e0 68 c4 97 5a 00 ff 15 6c 74 5a 00 ff 76 f8 56
+  CALL[IAT] KERNEL32.dll!WritePrivateProfileStringW file_offset=0x10640 RVA=0x11240 bytes[0x1062c:0x1064a]=8b 7d e8 83 c4 0c 57 ff 75 ec 68 90 97 5a 00 68 a4 97 5a 00 ff 15 5c 74 5a 00 e8 4e 4e 02
+  CALL[IAT] KERNEL32.dll!WritePrivateProfileStringW file_offset=0x10697 RVA=0x11297 bytes[0x10683:0x106a1]=8b 75 f0 83 c4 0c 57 ff 34 9d 10 dd 64 00 56 68 c4 97 5a 00 ff 15 5c 74 5a 00 8a 0d 53 91
+  CALL[IAT] KERNEL32.dll!WritePrivateProfileStringW file_offset=0x106d4 RVA=0x112d4 bytes[0x106c0:0x106de]=ff ff 8b 75 f0 83 c4 0c 57 68 30 7e 5a 00 56 68 c4 97 5a 00 ff 15 5c 74 5a 00 43 83 fb 0c
+  CALL[IAT] KERNEL32.dll!GetPrivateProfileStringW file_offset=0x1108c RVA=0x11c8c bytes[0x11078:0x11096]=83 c4 10 ff 30 6a 64 56 6a 00 68 a4 9a 5a 00 68 b4 9a 5a 00 ff 15 6c 74 5a 00 8b 95 5c ff
+  CALL[IAT] KERNEL32.dll!WritePrivateProfileStringW file_offset=0x12824 RVA=0x13424 bytes[0x12810:0x1282e]=8b 7d e4 83 c4 0c ff 35 74 d5 64 00 57 56 ff 35 e0 dc 64 00 ff 15 5c 74 5a 00 43 89 5d e0
+  CALL[IAT] KERNEL32.dll!WritePrivateProfileStringW file_offset=0x12850 RVA=0x13450 bytes[0x1283c:0x1285a]=74 d5 64 00 ff 35 e4 dc 64 00 68 a0 a6 5a 00 68 b4 9a 5a 00 ff 15 5c 74 5a 00 83 cb ff c6
+  CALL[IAT] KERNEL32.dll!GetPrivateProfileStringW file_offset=0x144ce RVA=0x150ce bytes[0x144ba:0x144d8]=ff 8b 7d e0 56 6a 0f 57 6a 00 68 90 a7 5a 00 68 a0 a7 5a 00 ff 15 6c 74 5a 00 ff 77 f8 57
+  CALL[IAT] KERNEL32.dll!GetPrivateProfileStringW file_offset=0x145fb RVA=0x151fb bytes[0x145e7:0x14605]=02 ff ff 8b 75 dc ff 75 d0 6a 05 56 6a 00 ff 75 e8 ff 75 e4 ff 15 6c 74 5a 00 ff 76 f8 56
+  CALL[IAT] SETUPAPI.dll!SetupDiGetClassDevsW file_offset=0x14cb6 RVA=0x158b6 bytes[0x14ca2:0x14cc0]=00 00 00 00 e8 3f 3a 16 00 6a 12 6a 00 6a 00 68 8c 89 60 00 ff 15 14 75 5a 00 33 f6 a3 88
+  CALL[IAT] SETUPAPI.dll!SetupDiEnumDeviceInterfaces file_offset=0x14ce1 RVA=0x158e1 bytes[0x14ccd:0x14ceb]=75 a0 90 8d 4d c8 47 51 56 68 8c 89 60 00 6a 00 50 89 7d 9c ff 15 0c 75 5a 00 85 c0 0f 84
+  CALL[IAT] SETUPAPI.dll!SetupDiGetDeviceInterfaceDetailW file_offset=0x14d04 RVA=0x15904 bytes[0x14cf0:0x14d0e]=00 68 b0 8a 60 00 6a 00 6a 00 8d 45 c8 50 ff 35 88 89 60 00 ff 15 10 75 5a 00 ff 35 b0 8a
+  CALL[IAT] SETUPAPI.dll!SetupDiGetDeviceInterfaceDetailW file_offset=0x14d40 RVA=0x15940 bytes[0x14d2c:0x14d4a]=00 ff 35 b0 8a 60 00 ff 35 7c 88 60 00 50 ff 35 88 89 60 00 ff 15 10 75 5a 00 a1 7c 88 60
+  CALL[IAT] KERNEL32.dll!CreateFileW file_offset=0x14d5b RVA=0x1595b bytes[0x14d47:0x14d65]=7c 88 60 00 6a 00 6a 00 6a 03 6a 00 6a 03 6a 00 83 c0 04 50 ff 15 18 74 5a 00 8d 4d e4 a3
+  CALL[IAT] SETUPAPI.dll!SetupDiDestroyDeviceInfoList file_offset=0x15001 RVA=0x15c01 bytes[0x14fed:0x1500b]=ff 64 7d 0a a1 88 89 60 00 e9 d5 fc ff ff ff 35 88 89 60 00 ff 15 18 75 5a 00 a0 df 7d 60
+  CALL[IAT] KERNEL32.dll!GetPrivateProfileStringW file_offset=0x151a6 RVA=0x15da6 bytes[0x15192:0x151b0]=ea f6 fe ff 8b 75 f0 57 8b 7d ec 6a 64 56 6a 00 57 ff 75 0c ff 15 6c 74 5a 00 ff 76 f8 56
+  CALL[IAT] KERNEL32.dll!GetPrivateProfileStringW file_offset=0x1581e RVA=0x1641e bytes[0x1580a:0x15828]=f0 fe ff 8b 75 ec 57 6a 0f 56 6a 00 ff 75 f0 68 c0 a7 5a 00 ff 15 6c 74 5a 00 ff 76 f8 56
+  CALL[IAT] KERNEL32.dll!GetPrivateProfileStringW file_offset=0x15908 RVA=0x16508 bytes[0x158f4:0x15912]=fe ff 8b 75 ec 57 8b 7d e8 6a 0f 56 6a 00 57 68 e4 a7 5a 00 ff 15 6c 74 5a 00 ff 76 f8 56
+  CALL[IAT] KERNEL32.dll!GetPrivateProfileStringW file_offset=0x15d05 RVA=0x16905 bytes[0x15cf1:0x15d0f]=d8 8b 7d d4 57 6a 03 56 6a 00 68 90 97 5a 00 68 a4 97 5a 00 ff 15 6c 74 5a 00 ff 76 f8 56
+  CALL[IAT] KERNEL32.dll!GetPrivateProfileStringW file_offset=0x15db7 RVA=0x169b7 bytes[0x15da3:0x15dc1]=ea fe ff 8b 75 f0 57 6a 28 56 6a 00 ff 75 dc 68 c4 97 5a 00 ff 15 6c 74 5a 00 ff 76 f8 56
+  CALL[IAT] KERNEL32.dll!GetPrivateProfileStringW file_offset=0x165c2 RVA=0x171c2 bytes[0x165ae:0x165cc]=d8 8b 7d d4 57 6a 03 56 6a 00 68 90 97 5a 00 68 a4 97 5a 00 ff 15 6c 74 5a 00 ff 76 f8 56
+  CALL[IAT] KERNEL32.dll!GetPrivateProfileStringW file_offset=0x16674 RVA=0x17274 bytes[0x16660:0x1667e]=e2 fe ff 8b 75 f0 57 6a 28 56 6a 00 ff 75 dc 68 c4 97 5a 00 ff 15 6c 74 5a 00 ff 76 f8 56
+  CALL[IAT] KERNEL32.dll!Sleep file_offset=0x17f7c RVA=0x18b7c bytes[0x17f68:0x17f86]=c1 46 0c 48 85 c0 7f 08 8b 0e 56 8b 01 ff 50 04 0f b7 c3 50 ff 15 64 74 5a 00 8b 4d dc 8b
+  CALL[IAT] KERNEL32.dll!Sleep file_offset=0x18291 RVA=0x18e91 bytes[0x1827d:0x1829b]=c7 05 d0 91 60 00 00 00 00 00 c7 05 c4 df 64 00 00 00 00 00 ff 15 64 74 5a 00 e9 34 ff ff
+  CALL[IAT] USER32.dll!keybd_event file_offset=0x186d0 RVA=0x192d0 bytes[0x186bc:0x186da]=6a 00 6a 00 6a 20 ff d7 eb 16 6a 00 57 ff b5 e0 c9 ff ff 51 ff 15 00 78 5a 00 8b 3d 04 78
+  CALL[IAT] KERNEL32.dll!Sleep file_offset=0x18805 RVA=0x19405 bytes[0x187f1:0x1880f]=ff f0 0f c1 46 0c 48 85 c0 7f 08 8b 0e 56 8b 01 ff 50 04 53 ff 15 64 74 5a 00 a1 c4 df 64
+  CALL[IAT] USER32.dll!keybd_event file_offset=0x18a5d RVA=0x1965d bytes[0x18a49:0x18a67]=a4 8f 60 00 83 f8 1c 75 15 6a 00 6a 00 6a 00 68 ad 00 00 00 ff 15 00 78 5a 00 5d c2 04 00
+  CALL[IAT] KERNEL32.dll!Sleep file_offset=0x18ac1 RVA=0x196c1 bytes[0x18aad:0x18acb]=78 5a 00 6a 00 6a 00 6a 00 6a 43 ff d6 50 6a 43 ff d7 6a 14 ff 15 64 74 5a 00 6a 00 6a 02
+  CALL[IAT] KERNEL32.dll!Sleep file_offset=0x18b12 RVA=0x19712 bytes[0x18afe:0x18b1c]=78 5a 00 6a 00 6a 00 6a 00 6a 56 ff d6 50 6a 56 ff d7 6a 14 ff 15 64 74 5a 00 6a 00 6a 02
+  CALL[IAT] KERNEL32.dll!Sleep file_offset=0x18b63 RVA=0x19763 bytes[0x18b4f:0x18b6d]=78 5a 00 6a 00 6a 00 6a 00 6a 41 ff d6 50 6a 41 ff d7 6a 14 ff 15 64 74 5a 00 6a 00 6a 02
+  CALL[IAT] KERNEL32.dll!Sleep file_offset=0x18bb4 RVA=0x197b4 bytes[0x18ba0:0x18bbe]=78 5a 00 6a 00 6a 00 6a 00 6a 5a ff d6 50 6a 5a ff d7 6a 14 ff 15 64 74 5a 00 6a 00 6a 02
+  CALL[IAT] KERNEL32.dll!Sleep file_offset=0x18c05 RVA=0x19805 bytes[0x18bf1:0x18c0f]=78 5a 00 6a 00 6a 00 6a 00 6a 46 ff d6 50 6a 46 ff d7 6a 14 ff 15 64 74 5a 00 6a 00 6a 02
+  CALL[IAT] KERNEL32.dll!WritePrivateProfileStringW file_offset=0x19229 RVA=0x19e29 bytes[0x19215:0x19233]=83 c4 0c ff 35 74 d5 64 00 56 68 a0 a6 5a 00 68 b4 9a 5a 00 ff 15 5c 74 5a 00 a1 74 d5 64
+  CALL[IAT] USER32.dll!SystemParametersInfoW file_offset=0x193b1 RVA=0x19fb1 bytes[0x1939d:0x193bb]=85 40 fc ff ff c7 85 40 fc ff ff 14 00 00 00 50 6a 00 6a 70 ff 15 50 78 5a 00 85 c0 74 18
+  CALL[IAT] USER32.dll!SystemParametersInfoW file_offset=0x193cd RVA=0x19fcd bytes[0x193b9:0x193d7]=74 18 6a 03 6a 0a 6a 00 6a 71 c7 85 40 fc ff ff 0a 00 00 00 ff 15 50 78 5a 00 6a 00 8b cf
+  CALL[IAT] KERNEL32.dll!GetPrivateProfileStringW file_offset=0x1b624 RVA=0x1c224 bytes[0x1b610:0x1b62e]=00 fb ff ff 57 6a 32 56 6a 00 68 38 a7 5a 00 68 58 a7 5a 00 ff 15 6c 74 5a 00 ff 76 f8 56
+  CALL[IAT] KERNEL32.dll!GetPrivateProfileStringW file_offset=0x1bab0 RVA=0x1c6b0 bytes[0x1ba9c:0x1baba]=e4 dc 64 00 56 6a 05 50 6a 00 68 a0 a6 5a 00 68 b4 9a 5a 00 ff 15 6c 74 5a 00 a1 e4 dc 64
+  CALL[IAT] KERNEL32.dll!GetPrivateProfileStringW file_offset=0x1bbb2 RVA=0x1c7b2 bytes[0x1bb9e:0x1bbbc]=75 cc ff 75 d0 6a 05 56 6a 00 68 a4 9a 5a 00 68 b4 9a 5a 00 ff 15 6c 74 5a 00 ff 76 f8 56
+  CALL[IAT] KERNEL32.dll!Sleep file_offset=0x1c152 RVA=0x1cd52 bytes[0x1c13e:0x1c15c]=e8 bd 00 00 00 6a 01 6a 00 ff 73 20 ff 15 88 77 5a 00 6a 05 ff 15 64 74 5a 00 8b cb e8 41
+  CALL[IAT] USER32.dll!SetWindowsHookExW file_offset=0x1d147 RVA=0x1dd47 bytes[0x1d133:0x1d151]=75 1d 6a 00 6a 00 ff 15 74 74 5a 00 50 68 90 7a 41 00 6a 0d ff 15 9c 77 5a 00 a3 e0 91 60
+  CALL[IAT] USER32.dll!UnhookWindowsHookEx file_offset=0x1d31e RVA=0x1df1e bytes[0x1d30a:0x1d328]=84 91 60 00 88 81 ab 92 60 00 a1 e0 91 60 00 85 c0 74 11 50 ff 15 a0 77 5a 00 c7 05 e0 91
+  CALL[IAT] KERNEL32.dll!Sleep file_offset=0x1dc17 RVA=0x1e817 bytes[0x1dc03:0x1dc21]=ff e9 22 01 00 00 83 f9 10 75 1b 8b cf e8 2b 4a ff ff 6a 02 ff 15 64 74 5a 00 8b cf e8 9c
+  CALL[IAT] USER32.dll!UnhookWindowsHookEx file_offset=0x1eaa5 RVA=0x1f6a5 bytes[0x1ea91:0x1eaaf]=ec 74 21 a1 e0 91 60 00 c6 05 12 90 60 00 00 85 c0 74 11 50 ff 15 a0 77 5a 00 c7 05 e0 91
+  CALL[IAT] KERNEL32.dll!Sleep file_offset=0x1f764 RVA=0x20364 bytes[0x1f750:0x1f76e]=16 61 01 00 85 c0 74 2d 6a 00 ff 75 f0 e8 07 54 02 00 6a 0a ff 15 64 74 5a 00 6a 00 ff 75
+  CALL[IAT] KERNEL32.dll!Sleep file_offset=0x20ac5 RVA=0x216c5 bytes[0x20ab1:0x20acf]=c0 10 89 06 8b cf c7 45 fc ff ff ff ff e8 dd 5e fe ff 6a 64 ff 15 64 74 5a 00 8b cf e8 be
+  CALL[IAT] KERNEL32.dll!GetPrivateProfileStringW file_offset=0x21d9f RVA=0x2299f bytes[0x21d8b:0x21da9]=fe ff 8b 75 ec ff 75 c4 6a 05 56 6a 00 57 ff 35 e0 dc 64 00 ff 15 6c 74 5a 00 ff 76 f8 56
+  CALL[IAT] KERNEL32.dll!GetPrivateProfileStringW file_offset=0x21e21 RVA=0x22a21 bytes[0x21e0d:0x21e2b]=8b 75 ec 57 6a 05 56 6a 00 68 48 ac 5a 00 ff 35 e0 dc 64 00 ff 15 6c 74 5a 00 ff 76 f8 56
+  CALL[IAT] KERNEL32.dll!GetPrivateProfileStringW file_offset=0x21e93 RVA=0x22a93 bytes[0x21e7f:0x21e9d]=8b 75 ec 57 6a 05 56 6a 00 68 64 ac 5a 00 ff 35 e0 dc 64 00 ff 15 6c 74 5a 00 ff 76 f8 56
+  CALL[IAT] KERNEL32.dll!GetPrivateProfileStringW file_offset=0x21f00 RVA=0x22b00 bytes[0x21eec:0x21f0a]=8b 75 ec 57 6a 05 56 6a 00 68 7c ac 5a 00 ff 35 e0 dc 64 00 ff 15 6c 74 5a 00 ff 76 f8 56
+  CALL[IAT] KERNEL32.dll!GetPrivateProfileStringW file_offset=0x2225c RVA=0x22e5c bytes[0x22248:0x22266]=fe ff 8b 75 ec ff 75 c0 6a 0a 56 6a 00 57 ff 35 e0 dc 64 00 ff 15 6c 74 5a 00 ff 76 f8 56
+  CALL[IAT] KERNEL32.dll!GetPrivateProfileStringW file_offset=0x2242a RVA=0x2302a bytes[0x22416:0x22434]=fe ff 8b 75 ec ff 75 c0 6a 0a 56 6a 00 57 ff 35 e0 dc 64 00 ff 15 6c 74 5a 00 ff 76 f8 56
+  CALL[IAT] KERNEL32.dll!GetPrivateProfileStringW file_offset=0x227b0 RVA=0x233b0 bytes[0x2279c:0x227ba]=fe ff 8b 75 ec ff 75 c0 6a 0a 56 6a 00 57 ff 35 e0 dc 64 00 ff 15 6c 74 5a 00 ff 76 f8 56
+  CALL[IAT] KERNEL32.dll!GetPrivateProfileStringW file_offset=0x22915 RVA=0x23515 bytes[0x22901:0x2291f]=fe ff 8b 75 ec ff 75 c0 6a 0a 56 6a 00 57 ff 35 e0 dc 64 00 ff 15 6c 74 5a 00 ff 76 f8 56
+  CALL[IAT] KERNEL32.dll!GetPrivateProfileStringW file_offset=0x229aa RVA=0x235aa bytes[0x22996:0x229b4]=8b 75 ec 53 6a 05 56 6a 00 68 14 ad 5a 00 ff 35 e0 dc 64 00 ff 15 6c 74 5a 00 ff 76 f8 56
+  CALL[IAT] KERNEL32.dll!GetPrivateProfileStringW file_offset=0x22a17 RVA=0x23617 bytes[0x22a03:0x22a21]=8b 75 ec 53 6a 05 56 6a 00 68 2c ad 5a 00 ff 35 e0 dc 64 00 ff 15 6c 74 5a 00 ff 76 f8 56
+  CALL[IAT] KERNEL32.dll!GetPrivateProfileStringW file_offset=0x22a84 RVA=0x23684 bytes[0x22a70:0x22a8e]=8b 75 ec 53 6a 05 56 6a 00 68 40 ad 5a 00 ff 35 e0 dc 64 00 ff 15 6c 74 5a 00 ff 76 f8 56
+  CALL[IAT] KERNEL32.dll!GetPrivateProfileStringW file_offset=0x22af1 RVA=0x236f1 bytes[0x22add:0x22afb]=8b 75 ec 53 6a 05 56 6a 00 68 58 ad 5a 00 ff 35 e0 dc 64 00 ff 15 6c 74 5a 00 ff 76 f8 56
+  CALL[IAT] KERNEL32.dll!GetPrivateProfileStringW file_offset=0x22b5e RVA=0x2375e bytes[0x22b4a:0x22b68]=8b 75 ec 53 6a 05 56 6a 00 68 6c ad 5a 00 ff 35 e0 dc 64 00 ff 15 6c 74 5a 00 ff 76 f8 56
+  CALL[IAT] KERNEL32.dll!GetPrivateProfileStringW file_offset=0x22cdc RVA=0x238dc bytes[0x22cc8:0x22ce6]=ff 8b 75 d8 57 6a 03 56 6a 00 68 58 95 5a 00 68 6c 95 5a 00 ff 15 6c 74 5a 00 ff 76 f8 56
+  CALL[IAT] KERNEL32.dll!GetPrivateProfileStringW file_offset=0x22ddc RVA=0x239dc bytes[0x22dc8:0x22de6]=8b 75 d4 53 68 78 0c 00 00 56 6a 00 ff 75 dc 68 6c 95 5a 00 ff 15 6c 74 5a 00 ff 76 f8 56
+  CALL[IAT] KERNEL32.dll!GetPrivateProfileStringW file_offset=0x233aa RVA=0x23faa bytes[0x23396:0x233b4]=8b 75 d0 53 68 78 0c 00 00 56 6a 00 ff 75 dc 68 6c 95 5a 00 ff 15 6c 74 5a 00 ff 76 f8 56
+  CALL[IAT] KERNEL32.dll!WritePrivateProfileStringW file_offset=0x23ba9 RVA=0x247a9 bytes[0x23b95:0x23bb3]=ff 83 c4 0c ff 75 08 ff 75 e8 68 58 95 5a 00 68 6c 95 5a 00 ff 15 5c 74 5a 00 e8 e5 18 01
+  CALL[IAT] KERNEL32.dll!WritePrivateProfileStringW file_offset=0x24160 RVA=0x24d60 bytes[0x2414c:0x2416a]=0c 0f 85 4f fd ff ff ff 75 08 8b 7d dc 56 57 68 6c 95 5a 00 ff 15 5c 74 5a 00 8b 55 c0 8b
+  CALL[IAT] KERNEL32.dll!WritePrivateProfileStringW file_offset=0x249de RVA=0x255de bytes[0x249ca:0x249e8]=e8 0f 85 4f fd ff ff ff 75 08 8b 7d d8 56 57 68 6c 95 5a 00 ff 15 5c 74 5a 00 8b 55 a4 8b
+  CALL[IAT] KERNEL32.dll!WritePrivateProfileStringW file_offset=0x24bd8 RVA=0x257d8 bytes[0x24bc4:0x24be2]=74 d5 64 00 ff 35 e8 dc 64 00 68 a4 9a 5a 00 68 b4 9a 5a 00 ff 15 5c 74 5a 00 8b cf e8 6b
+  CALL[IAT] KERNEL32.dll!WritePrivateProfileStringW file_offset=0x25938 RVA=0x26538 bytes[0x25924:0x25942]=74 d5 64 00 ff 35 e8 dc 64 00 68 a4 9a 5a 00 68 b4 9a 5a 00 ff 15 5c 74 5a 00 e8 56 fb 00
+  CALL[IAT] KERNEL32.dll!WritePrivateProfileStringW file_offset=0x26a75 RVA=0x27675 bytes[0x26a61:0x26a7f]=c3 fd ff 8b 7d ec 83 c4 0c ff 75 08 57 56 ff 35 e0 dc 64 00 ff 15 5c 74 5a 00 8b 45 e4 40
+  CALL[IAT] KERNEL32.dll!WritePrivateProfileStringW file_offset=0x27666 RVA=0x28266 bytes[0x27652:0x27670]=5a b7 fd ff 83 c4 0c ff 75 08 ff 75 ec 57 ff 35 e0 dc 64 00 ff 15 5c 74 5a 00 46 89 75 0c
+  CALL[IAT] KERNEL32.dll!WritePrivateProfileStringW file_offset=0x278ce RVA=0x284ce bytes[0x278ba:0x278d8]=75 f0 83 c4 0c ff 75 08 56 68 7c ac 5a 00 ff 35 e0 dc 64 00 ff 15 5c 74 5a 00 c6 45 fc 01
+  CALL[IAT] KERNEL32.dll!WritePrivateProfileStringW file_offset=0x27a40 RVA=0x28640 bytes[0x27a2c:0x27a4a]=75 f0 83 c4 0c ff 75 08 56 68 14 ad 5a 00 ff 35 e0 dc 64 00 ff 15 5c 74 5a 00 c6 45 fc 01
+  CALL[IAT] KERNEL32.dll!WritePrivateProfileStringW file_offset=0x27d00 RVA=0x28900 bytes[0x27cec:0x27d0a]=75 f0 83 c4 0c ff 75 08 56 68 58 ad 5a 00 ff 35 e0 dc 64 00 ff 15 5c 74 5a 00 c6 45 fc 01
+  CALL[IAT] KERNEL32.dll!GetPrivateProfileStringW file_offset=0x290fe RVA=0x29cfe bytes[0x290ea:0x29108]=ff 8b 7d e4 56 6a 03 57 6a 00 68 90 97 5a 00 68 a4 97 5a 00 ff 15 6c 74 5a 00 ff 77 f8 57
+  CALL[IAT] KERNEL32.dll!GetPrivateProfileStringW file_offset=0x29205 RVA=0x29e05 bytes[0x291f1:0x2920f]=ff 8b 75 e8 ff 75 f0 6a 28 56 6a 00 ff 75 e0 68 c4 97 5a 00 ff 15 6c 74 5a 00 ff 76 f8 56
+  CALL[IAT] KERNEL32.dll!WritePrivateProfileStringW file_offset=0x29588 RVA=0x2a188 bytes[0x29574:0x29592]=8b 7d e8 83 c4 0c 57 ff 75 ec 68 90 97 5a 00 68 a4 97 5a 00 ff 15 5c 74 5a 00 e8 06 bf 00
+  CALL[IAT] KERNEL32.dll!WritePrivateProfileStringW file_offset=0x295e3 RVA=0x2a1e3 bytes[0x295cf:0x295ed]=8b 75 f0 83 c4 0c 57 ff 34 9d 10 dd 64 00 56 68 c4 97 5a 00 ff 15 5c 74 5a 00 8a 0d 53 91
+  CALL[IAT] KERNEL32.dll!WritePrivateProfileStringW file_offset=0x29621 RVA=0x2a221 bytes[0x2960d:0x2962b]=fd ff 8b 75 f0 83 c4 0c 57 68 30 7e 5a 00 56 68 c4 97 5a 00 ff 15 5c 74 5a 00 43 83 fb 0c
+  CALL[IAT] KERNEL32.dll!Sleep file_offset=0x2b2ad RVA=0x2bead bytes[0x2b299:0x2b2b7]=c7 05 94 8f 60 00 ff 00 00 00 c7 05 30 20 60 00 ff 00 00 00 ff 15 64 74 5a 00 8b 07 8b cf
+  CALL[IAT] KERNEL32.dll!GetPrivateProfileStringW file_offset=0x2d9ef RVA=0x2e5ef bytes[0x2d9db:0x2d9f9]=ff 8b 75 9c 57 6a 03 56 6a 00 68 58 95 5a 00 68 6c 95 5a 00 ff 15 6c 74 5a 00 ff 76 f8 56
+  CALL[IAT] KERNEL32.dll!GetPrivateProfileStringW file_offset=0x2daf9 RVA=0x2e6f9 bytes[0x2dae5:0x2db03]=8c ff 75 c0 68 78 0c 00 00 57 6a 00 ff 75 a0 68 6c 95 5a 00 ff 15 6c 74 5a 00 ff 77 f8 57
+  CALL[IAT] KERNEL32.dll!Sleep file_offset=0x33164 RVA=0x33d64 bytes[0x33150:0x3316e]=c7 05 94 8f 60 00 ff 00 00 00 c7 05 30 20 60 00 ff 00 00 00 ff 15 64 74 5a 00 8b 07 8b cf
+  CALL[IAT] KERNEL32.dll!GetProcAddress file_offset=0x359d9 RVA=0x365d9 bytes[0x359c5:0x359e3]=0c eb 5a 00 ff 15 74 74 5a 00 85 c0 74 3b 68 28 eb 5a 00 50 ff 15 b8 73 5a 00 8b d8 85 db
+  CALL[IAT] USER32.dll!SetWindowsHookExW file_offset=0x3885d RVA=0x3945d bytes[0x38849:0x38867]=28 00 75 1d ff 15 a4 73 5a 00 50 6a 00 68 a6 df 43 00 6a 05 ff 15 9c 77 5a 00 89 46 28 85
+  CALL[IAT] KERNEL32.dll!GetProcAddress file_offset=0x388c0 RVA=0x394c0 bytes[0x388ac:0x388ca]=00 00 89 46 04 59 85 c0 75 04 33 c0 eb 42 68 10 fa 5a 00 50 ff 15 b8 73 5a 00 89 46 08 85
+  CALL[IAT] USER32.dll!UnhookWindowsHookEx file_offset=0x38bb7 RVA=0x397b7 bytes[0x38ba3:0x38bc1]=e8 c3 e4 00 00 80 78 14 00 74 13 83 7e 28 00 74 0d ff 76 28 ff 15 a0 77 5a 00 83 66 28 00
+  CALL[IAT] KERNEL32.dll!GetProcAddress file_offset=0x394cb RVA=0x3a0cb bytes[0x394b7:0x394d5]=0c eb 5a 00 ff 15 74 74 5a 00 85 c0 74 38 68 20 f3 5a 00 50 ff 15 b8 73 5a 00 8b f0 56 ff
+  CALL[IAT] KERNEL32.dll!GetProcAddress file_offset=0x3af53 RVA=0x3bb53 bytes[0x3af3f:0x3af5d]=00 00 a8 02 75 24 68 d0 f9 5a 00 83 c8 02 51 a3 c0 fc 64 00 ff 15 b8 73 5a 00 8b 0d bc fc
+  CALL[IAT] KERNEL32.dll!GetProcAddress file_offset=0x3af7b RVA=0x3bb7b bytes[0x3af67:0x3af85]=64 00 a8 04 75 1b 68 e0 f9 5a 00 83 c8 04 51 a3 c0 fc 64 00 ff 15 b8 73 5a 00 a3 c8 fc 64
+  CALL[IAT] KERNEL32.dll!GetProcAddress file_offset=0x3b83a RVA=0x3c43a bytes[0x3b826:0x3b844]=00 00 a8 02 75 24 68 a4 f9 5a 00 83 c8 02 51 a3 b0 fc 64 00 ff 15 b8 73 5a 00 8b 0d ac fc
+  CALL[IAT] KERNEL32.dll!GetProcAddress file_offset=0x3b862 RVA=0x3c462 bytes[0x3b84e:0x3b86c]=64 00 a8 04 75 1b 68 b8 f9 5a 00 83 c8 04 51 a3 b0 fc 64 00 ff 15 b8 73 5a 00 a3 b8 fc 64
+  CALL[IAT] KERNEL32.dll!GetProcAddress file_offset=0x3c66a RVA=0x3d26a bytes[0x3c656:0x3c674]=38 00 ff 15 74 74 5a 00 8b f0 85 f6 74 56 68 78 f9 5a 00 56 ff 15 b8 73 5a 00 68 8c f9 5a
+  CALL[IAT] KERNEL32.dll!GetProcAddress file_offset=0x3c678 RVA=0x3d278 bytes[0x3c664:0x3c682]=68 78 f9 5a 00 56 ff 15 b8 73 5a 00 68 8c f9 5a 00 56 8b d8 ff 15 b8 73 5a 00 8b f0 85 db
+  CALL[IAT] USER32.dll!UnhookWindowsHookEx file_offset=0x3d5c2 RVA=0x3e1c2 bytes[0x3d5ae:0x3d5cc]=ff 15 ec 75 5a 00 80 bd ee fd ff ff 00 8b f0 74 0d ff 73 28 ff 15 a0 77 5a 00 83 63 28 00
+  CALL[IAT] KERNEL32.dll!GetProcAddress file_offset=0x3eef5 RVA=0x3faf5 bytes[0x3eee1:0x3eeff]=04 ff 15 4c 7a 5a 00 ff d6 5e 85 c0 74 0e 89 03 ff 75 10 50 ff 15 b8 73 5a 00 8b f8 8b c7
+  CALL[IAT] USER32.dll!SetWindowsHookExW file_offset=0x4170d RVA=0x4230d bytes[0x416f9:0x41717]=00 00 75 35 ff 15 a4 73 5a 00 50 6a 00 68 b1 1c 44 00 6a 07 ff 15 9c 77 5a 00 a3 cc fc 64
+  CALL[IAT] USER32.dll!UnhookWindowsHookEx file_offset=0x41726 RVA=0x42326 bytes[0x41712:0x41730]=00 a3 cc fc 64 00 eb 18 a1 cc fc 64 00 33 f6 85 c0 74 0d 50 ff 15 a0 77 5a 00 89 35 cc fc
+  CALL[IAT] USER32.dll!SystemParametersInfoW file_offset=0x429d3 RVA=0x435d3 bytes[0x429bf:0x429dd]=f8 fd ff ff 8d 85 f8 fd ff ff 6a 00 50 68 f8 01 00 00 6a 29 ff 15 50 78 5a 00 8d 85 d8 fe
+  CALL[IAT] USER32.dll!SetWindowsHookExW file_offset=0x43519 RVA=0x44119 bytes[0x43505:0x43523]=00 00 8b f0 ff 15 a4 73 5a 00 50 6a 00 68 b4 49 44 00 6a ff ff 15 9c 77 5a 00 89 46 2c 5e
+  CALL[IAT] KERNEL32.dll!GetProcAddress file_offset=0x446ea RVA=0x452ea bytes[0x446d6:0x446f4]=0c eb 5a 00 ff 15 74 74 5a 00 85 c0 74 57 68 c8 0b 5b 00 50 ff 15 b8 73 5a 00 8b f8 85 ff
+  CALL[IAT] KERNEL32.dll!CreateFileW file_offset=0x44733 RVA=0x45333 bytes[0x4471f:0x4473d]=1b 53 ff 75 1c ff 75 18 ff 75 14 ff 75 10 ff 75 0c ff 75 08 ff 15 18 74 5a 00 eb 03 83 c8
+  CALL[IAT] KERNEL32.dll!GetProcAddress file_offset=0x44766 RVA=0x45366 bytes[0x44752:0x44770]=0c eb 5a 00 ff 15 74 74 5a 00 85 c0 74 32 68 e0 0b 5b 00 50 ff 15 b8 73 5a 00 8b f8 85 ff
+  CALL[IAT] KERNEL32.dll!CreateFileW file_offset=0x44ae2 RVA=0x456e2 bytes[0x44ace:0x44aec]=52 ff b5 f0 fd ff ff 57 74 0a 8b 4e 10 e8 e7 fb ff ff eb 06 ff 15 18 74 5a 00 83 f8 ff 75
+  CALL[IAT] KERNEL32.dll!ReadFile file_offset=0x44b48 RVA=0x45748 bytes[0x44b34:0x44b52]=04 33 c0 eb 2b 6a 00 8d 45 fc 50 ff 75 0c ff 75 08 ff 76 04 ff 15 2c 74 5a 00 85 c0 75 0f
+  CALL[IAT] KERNEL32.dll!WriteFile file_offset=0x44d1a RVA=0x4591a bytes[0x44d06:0x44d24]=f6 74 2f 57 6a 00 8d 45 fc 50 56 ff 75 08 8d 79 0c ff 71 04 ff 15 3c 73 5a 00 85 c0 75 0e
+  CALL[IAT] USER32.dll!UnhookWindowsHookEx file_offset=0x46faf RVA=0x47baf bytes[0x46f9b:0x46fb9]=c9 c3 56 8b f1 83 7e 2c 00 c7 06 cc 11 5b 00 74 09 ff 76 2c ff 15 a0 77 5a 00 83 7e 28 00
+  CALL[IAT] USER32.dll!UnhookWindowsHookEx file_offset=0x46fbe RVA=0x47bbe bytes[0x46faa:0x46fc8]=74 09 ff 76 2c ff 15 a0 77 5a 00 83 7e 28 00 74 09 ff 76 28 ff 15 a0 77 5a 00 83 7e 0c 00
+  CALL[IAT] KERNEL32.dll!GetPrivateProfileIntW file_offset=0x48675 RVA=0x49275 bytes[0x48661:0x4867f]=f8 eb 17 8b 45 10 eb 12 ff 71 6c ff 75 10 ff 75 0c ff 75 08 ff 15 1c 73 5a 00 5f 5e c9 c2
+  CALL[IAT] KERNEL32.dll!GetPrivateProfileStringW file_offset=0x487cd RVA=0x493cd bytes[0x487b9:0x487d7]=5a 00 ff 71 6c 8d 8d f0 df ff ff 68 00 10 00 00 51 56 50 52 ff 15 6c 74 5a 00 8d 85 f0 df
+  CALL[IAT] KERNEL32.dll!GetProcAddress file_offset=0x48888 RVA=0x49488 bytes[0x48874:0x48892]=68 17 5b 00 ff 15 74 74 5a 00 85 c0 74 4c 68 9c 17 5b 00 50 ff 15 b8 73 5a 00 8b f8 85 ff
+  CALL[IAT] KERNEL32.dll!GetProcAddress file_offset=0x488f8 RVA=0x494f8 bytes[0x488e4:0x48902]=68 17 5b 00 ff 15 74 74 5a 00 85 c0 74 40 68 84 17 5b 00 50 ff 15 b8 73 5a 00 8b f8 85 ff
+  CALL[IAT] KERNEL32.dll!WritePrivateProfileStringW file_offset=0x48aed RVA=0x496ed bytes[0x48ad9:0x48af7]=6a 10 50 e8 12 c6 ff ff 83 c4 10 8d 45 dc ff 76 6c 50 53 57 ff 15 5c 74 5a 00 8b 4d fc 5f
+  CALL[IAT] KERNEL32.dll!WritePrivateProfileStringW file_offset=0x48b93 RVA=0x49793 bytes[0x48b7f:0x48b9d]=c0 85 ff 0f 94 c0 eb 12 ff 71 6c ff 75 10 ff 75 0c ff 75 08 ff 15 5c 74 5a 00 5f 5e 5d c2
+  CALL[IAT] KERNEL32.dll!GetProcAddress file_offset=0x48dd2 RVA=0x499d2 bytes[0x48dbe:0x48ddc]=68 17 5b 00 ff 15 74 74 5a 00 85 c0 74 38 68 d8 17 5b 00 50 ff 15 b8 73 5a 00 8b f8 85 ff
+  CALL[IAT] KERNEL32.dll!GetProcAddress file_offset=0x4ca62 RVA=0x4d662 bytes[0x4ca4e:0x4ca6c]=a5 50 66 a5 ff 15 74 74 5a 00 85 c0 74 1e 68 d4 22 5b 00 50 ff 15 b8 73 5a 00 8b f0 85 f6
+  CALL[IAT] KERNEL32.dll!GetProcAddress file_offset=0x4db3e RVA=0x4e73e bytes[0x4db2a:0x4db48]=8b f0 85 f6 75 07 e8 3d 6b ff ff eb 5c 57 68 84 24 5b 00 56 ff 15 b8 73 5a 00 8b f8 85 ff
+  CALL[IAT] KERNEL32.dll!GetProcAddress file_offset=0x4e595 RVA=0x4f195 bytes[0x4e581:0x4e59f]=04 59 85 c0 75 07 33 c0 e9 a1 00 00 00 57 68 58 25 5b 00 50 ff 15 b8 73 5a 00 8b f8 85 ff
+  CALL[IAT] KERNEL32.dll!GetProcAddress file_offset=0x4e5cf RVA=0x4f1cf bytes[0x4e5bb:0x4e5d9]=79 07 83 23 00 33 c0 eb 6a 33 db 43 68 6c 25 5b 00 ff 76 04 ff 15 b8 73 5a 00 68 84 25 5b
+  CALL[IAT] KERNEL32.dll!GetProcAddress file_offset=0x4e5f0 RVA=0x4f1f0 bytes[0x4e5dc:0x4e5fa]=18 e8 b3 ae fe ff 89 46 08 59 85 c0 74 28 68 9c 25 5b 00 50 ff 15 b8 73 5a 00 8b f8 85 ff
+  CALL[IAT] KERNEL32.dll!GetProcAddress file_offset=0x4f7b0 RVA=0x503b0 bytes[0x4f79c:0x4f7ba]=0c eb 5a 00 ff 15 74 74 5a 00 85 c0 74 36 68 44 27 5b 00 50 ff 15 b8 73 5a 00 8b f0 56 ff
+  CALL[IAT] KERNEL32.dll!GetProcAddress file_offset=0x4f805 RVA=0x50405 bytes[0x4f7f1:0x4f80f]=0c eb 5a 00 ff 15 74 74 5a 00 85 c0 74 38 68 24 27 5b 00 50 ff 15 b8 73 5a 00 8b f0 56 ff
+  CALL[IAT] KERNEL32.dll!GetProcAddress file_offset=0x4f861 RVA=0x50461 bytes[0x4f84d:0x4f86b]=e4 27 5b 00 ff 15 74 74 5a 00 85 c0 74 44 68 34 28 5b 00 50 ff 15 b8 73 5a 00 8b f0 56 ff
+  CALL[IAT] KERNEL32.dll!GetProcAddress file_offset=0x4f8c3 RVA=0x504c3 bytes[0x4f8af:0x4f8cd]=e4 27 5b 00 ff 15 74 74 5a 00 85 c0 74 35 68 0c 28 5b 00 50 ff 15 b8 73 5a 00 8b f0 56 ff
+  CALL[IAT] KERNEL32.dll!GetProcAddress file_offset=0x4f918 RVA=0x50518 bytes[0x4f904:0x4f922]=e4 27 5b 00 ff 15 74 74 5a 00 85 c0 74 35 68 20 28 5b 00 50 ff 15 b8 73 5a 00 8b f0 56 ff
+  CALL[IAT] KERNEL32.dll!GetProcAddress file_offset=0x4f970 RVA=0x50570 bytes[0x4f95c:0x4f97a]=60 f9 5a 00 ff 15 74 74 5a 00 85 c0 74 3b 68 60 27 5b 00 50 ff 15 b8 73 5a 00 8b f0 56 ff
+  CALL[IAT] KERNEL32.dll!GetProcAddress file_offset=0x4f9cc RVA=0x505cc bytes[0x4f9b8:0x4f9d6]=e4 27 5b 00 ff 15 74 74 5a 00 85 c0 74 50 68 fc 27 5b 00 50 ff 15 b8 73 5a 00 8b f0 56 ff
+  CALL[IAT] KERNEL32.dll!GetProcAddress file_offset=0x4fa5b RVA=0x5065b bytes[0x4fa47:0x4fa65]=5c 28 5b 00 e8 45 9a fe ff 59 85 c0 74 44 68 74 28 5b 00 50 ff 15 b8 73 5a 00 8b f0 56 ff
+  CALL[IAT] KERNEL32.dll!GetProcAddress file_offset=0x4fac0 RVA=0x506c0 bytes[0x4faac:0x4faca]=5c 28 5b 00 e8 e0 99 fe ff 59 85 c0 74 38 68 d0 28 5b 00 50 ff 15 b8 73 5a 00 8b f0 56 ff
+  CALL[IAT] KERNEL32.dll!GetProcAddress file_offset=0x4fb1c RVA=0x5071c bytes[0x4fb08:0x4fb26]=5c 28 5b 00 e8 84 99 fe ff 59 85 c0 74 38 68 88 28 5b 00 50 ff 15 b8 73 5a 00 8b f0 56 ff
+  CALL[IAT] KERNEL32.dll!GetProcAddress file_offset=0x4fb7b RVA=0x5077b bytes[0x4fb67:0x4fb85]=5c 28 5b 00 e8 25 99 fe ff 59 85 c0 74 41 68 ec 28 5b 00 50 ff 15 b8 73 5a 00 8b f0 56 ff
+  CALL[IAT] KERNEL32.dll!GetProcAddress file_offset=0x4fbe0 RVA=0x507e0 bytes[0x4fbcc:0x4fbea]=5c 28 5b 00 e8 c0 98 fe ff 59 85 c0 74 3e 68 b8 28 5b 00 50 ff 15 b8 73 5a 00 8b f0 56 ff
+  CALL[IAT] KERNEL32.dll!GetProcAddress file_offset=0x4fc42 RVA=0x50842 bytes[0x4fc2e:0x4fc4c]=5c 28 5b 00 e8 5e 98 fe ff 59 85 c0 74 41 68 a0 28 5b 00 50 ff 15 b8 73 5a 00 8b f0 56 ff
+  CALL[IAT] KERNEL32.dll!GetProcAddress file_offset=0x4fca7 RVA=0x508a7 bytes[0x4fc93:0x4fcb1]=e4 27 5b 00 ff 15 74 74 5a 00 85 c0 74 3b 68 48 28 5b 00 50 ff 15 b8 73 5a 00 8b f0 56 ff
+  CALL[IAT] KERNEL32.dll!GetProcAddress file_offset=0x4fd06 RVA=0x50906 bytes[0x4fcf2:0x4fd10]=0c eb 5a 00 ff 15 74 74 5a 00 85 c0 74 41 68 b4 26 5b 00 50 ff 15 b8 73 5a 00 8b f0 56 ff
+  CALL[IAT] KERNEL32.dll!GetProcAddress file_offset=0x4fda0 RVA=0x509a0 bytes[0x4fd8c:0x4fdaa]=0c eb 5a 00 ff 15 74 74 5a 00 85 c0 74 41 68 c4 26 5b 00 50 ff 15 b8 73 5a 00 8b f0 56 ff
+  CALL[IAT] KERNEL32.dll!GetProcAddress file_offset=0x4ff32 RVA=0x50b32 bytes[0x4ff1e:0x4ff3c]=7c 27 5b 00 ff 15 74 74 5a 00 85 c0 74 35 68 c8 27 5b 00 50 ff 15 b8 73 5a 00 8b f0 56 ff
+  CALL[IAT] KERNEL32.dll!GetProcAddress file_offset=0x4ff84 RVA=0x50b84 bytes[0x4ff70:0x4ff8e]=68 24 5b 00 ff 15 74 74 5a 00 85 c0 74 2e 68 a0 26 5b 00 50 ff 15 b8 73 5a 00 8b f0 56 ff
+  CALL[IAT] KERNEL32.dll!GetProcAddress file_offset=0x4ffd2 RVA=0x50bd2 bytes[0x4ffbe:0x4ffdc]=0c eb 5a 00 ff 15 74 74 5a 00 85 c0 74 41 68 00 27 5b 00 50 ff 15 b8 73 5a 00 8b f0 56 ff
+  CALL[IAT] KERNEL32.dll!GetProcAddress file_offset=0x50037 RVA=0x50c37 bytes[0x50023:0x50041]=0c eb 5a 00 ff 15 74 74 5a 00 85 c0 74 3b 68 e4 26 5b 00 50 ff 15 b8 73 5a 00 8b f0 56 ff
+  CALL[IAT] KERNEL32.dll!GetProcAddress file_offset=0x50096 RVA=0x50c96 bytes[0x50082:0x500a0]=7c 27 5b 00 ff 15 74 74 5a 00 85 c0 74 41 68 94 27 5b 00 50 ff 15 b8 73 5a 00 8b f0 56 ff
+  CALL[IAT] KERNEL32.dll!GetProcAddress file_offset=0x500fb RVA=0x50cfb bytes[0x500e7:0x50105]=7c 27 5b 00 ff 15 74 74 5a 00 85 c0 74 41 68 b0 27 5b 00 50 ff 15 b8 73 5a 00 8b f0 56 ff
+  CALL[IAT] KERNEL32.dll!GetProcAddress file_offset=0x50160 RVA=0x50d60 bytes[0x5014c:0x5016a]=68 24 5b 00 ff 15 74 74 5a 00 85 c0 74 41 68 a0 26 5b 00 50 ff 15 b8 73 5a 00 8b f0 56 ff
+  CALL[IAT] USER32.dll!GetAsyncKeyState file_offset=0x51b20 RVA=0x52720 bytes[0x51b0c:0x51b2a]=04 00 53 ff 15 e0 73 5a 00 81 7e 04 00 01 00 00 75 34 6a 11 ff 15 fc 77 5a 00 66 85 c0 79
+  CALL[IAT] USER32.dll!GetAsyncKeyState file_offset=0x595ad RVA=0x5a1ad bytes[0x59599:0x595b7]=00 8b cb ff d6 85 c0 74 38 83 3d 54 00 65 00 00 75 45 6a 12 ff 15 fc 77 5a 00 b9 00 80 00
+  CALL[IAT] USER32.dll!SetWindowsHookExW file_offset=0x5d29a RVA=0x5de9a bytes[0x5d286:0x5d2a4]=00 00 75 69 ff 15 a4 73 5a 00 50 6a 00 68 70 f2 45 00 6a 07 ff 15 9c 77 5a 00 a3 4c 00 65
+  CALL[IAT] USER32.dll!UnhookWindowsHookEx file_offset=0x5d2b2 RVA=0x5deb2 bytes[0x5d29e:0x5d2bc]=5a 00 a3 4c 00 65 00 eb 4c a1 4c 00 65 00 85 c0 74 43 56 50 ff 15 a0 77 5a 00 83 25 4c 00
+  CALL[IAT] USER32.dll!GetAsyncKeyState file_offset=0x613ba RVA=0x61fba bytes[0x613a6:0x613c4]=84 fc 00 00 00 83 3d 54 00 65 00 00 0f 85 14 05 00 00 6a 11 ff 15 fc 77 5a 00 b9 00 80 00
+  CALL[IAT] USER32.dll!GetAsyncKeyState file_offset=0x65747 RVA=0x66347 bytes[0x65733:0x65751]=18 02 00 00 6a 00 8b cf e8 71 d8 ff ff e9 0a 02 00 00 6a 11 ff 15 fc 77 5a 00 b9 00 80 00
+  CALL[IAT] USER32.dll!SystemParametersInfoW file_offset=0x6679e RVA=0x6739e bytes[0x6678a:0x667a8]=8d 45 dc 50 ff 15 bc 77 5a 00 eb 0e 56 8d 45 dc 50 56 6a 30 ff 15 50 78 5a 00 8b 03 8b b0
+  CALL[IAT] USER32.dll!SystemParametersInfoW file_offset=0x69986 RVA=0x6a586 bytes[0x69972:0x69990]=08 75 09 b9 f4 01 00 00 89 08 eb 02 8b 08 6a 00 50 51 6a 29 ff 15 50 78 5a 00 5d c2 04 00
+  CALL[IAT] USER32.dll!SystemParametersInfoW file_offset=0x69b46 RVA=0x6a746 bytes[0x69b32:0x69b50]=00 33 db 53 53 ff 15 74 77 5a 00 85 c0 75 0b 53 56 53 6a 30 ff 15 50 78 5a 00 33 c0 8d b7
+  CALL[IAT] USER32.dll!SystemParametersInfoW file_offset=0x69b73 RVA=0x6a773 bytes[0x69b5f:0x69b7d]=89 06 89 03 39 87 80 01 00 00 75 24 50 56 50 68 02 10 00 00 ff 15 50 78 5a 00 33 c0 39 06
+  CALL[IAT] USER32.dll!SystemParametersInfoW file_offset=0x69b87 RVA=0x6a787 bytes[0x69b73:0x69b91]=ff 15 50 78 5a 00 33 c0 39 06 74 10 50 53 50 68 12 10 00 00 ff 15 50 78 5a 00 33 c0 50 8d
+  CALL[IAT] USER32.dll!SystemParametersInfoW file_offset=0x69bad RVA=0x6a7ad bytes[0x69b99:0x69bb7]=01 00 00 56 50 68 0a 10 00 00 c7 87 a8 01 00 00 01 00 00 00 ff 15 50 78 5a 00 8b 06 33 db
+  CALL[IAT] KERNEL32.dll!GetProcAddress file_offset=0x6a909 RVA=0x6b509 bytes[0x6a8f5:0x6a913]=0c eb 5a 00 ff 15 74 74 5a 00 85 c0 74 38 68 80 48 5b 00 50 ff 15 b8 73 5a 00 8b d8 85 db
+  CALL[IAT] USER32.dll!UnhookWindowsHookEx file_offset=0x6b3a0 RVA=0x6bfa0 bytes[0x6b38c:0x6b3aa]=bc fd ff 5f 5b 80 78 14 00 75 26 83 7e 2c 00 74 0d ff 76 2c ff 15 a0 77 5a 00 83 66 2c 00
+  CALL[IAT] USER32.dll!UnhookWindowsHookEx file_offset=0x6b3b3 RVA=0x6bfb3 bytes[0x6b39f:0x6b3bd]=2c ff 15 a0 77 5a 00 83 66 2c 00 83 7e 28 00 74 0d ff 76 28 ff 15 a0 77 5a 00 83 66 28 00
+  CALL[IAT] KERNEL32.dll!GetProcAddress file_offset=0x6bfed RVA=0x6cbed bytes[0x6bfd9:0x6bff7]=68 17 5b 00 ff 15 74 74 5a 00 85 c0 74 16 68 34 4a 5b 00 50 ff 15 b8 73 5a 00 8b f0 89 35
+  CALL[IAT] KERNEL32.dll!CreateFileW file_offset=0x81556 RVA=0x82156 bytes[0x81542:0x81560]=ff 83 7d 0c 00 76 44 57 57 6a 03 57 6a 01 68 00 00 00 80 56 ff 15 18 74 5a 00 8b f8 83 ff
+  CALL[IAT] USER32.dll!SystemParametersInfoW file_offset=0x980c0 RVA=0x98cc0 bytes[0x980ac:0x980ca]=4d d8 89 45 f4 89 4d f8 eb 10 6a 00 8d 45 ec 50 6a 00 6a 30 ff 15 50 78 5a 00 83 bd 64 ff
+  CALL[IAT] USER32.dll!GetAsyncKeyState file_offset=0x99018 RVA=0x99c18 bytes[0x99004:0x99022]=8b 7d f8 eb 06 33 ff 47 89 7d f8 8b 4d ec 85 ff 74 84 6a 11 ff 15 fc 77 5a 00 66 c1 e8 0c
+  CALL[IAT] USER32.dll!GetAsyncKeyState file_offset=0x9902c RVA=0x99c2c bytes[0x99018:0x99036]=ff 15 fc 77 5a 00 66 c1 e8 0c 66 25 08 ff 6a 12 66 89 45 fe ff 15 fc 77 5a 00 be 00 80 00
+  CALL[IAT] USER32.dll!GetAsyncKeyState file_offset=0x99048 RVA=0x99c48 bytes[0x99034:0x99052]=80 00 00 66 85 c6 74 0a 66 8b 45 fe 0c 10 66 89 45 fe 6a 10 ff 15 fc 77 5a 00 66 85 c6 66
+  CALL[IAT] USER32.dll!GetAsyncKeyState file_offset=0x991c4 RVA=0x99dc4 bytes[0x991b0:0x991ce]=02 00 00 0f 85 8e 00 00 00 83 3d 54 00 65 00 00 75 12 6a 12 ff 15 fc 77 5a 00 b9 00 80 00
+  CALL[IAT] USER32.dll!SystemParametersInfoW file_offset=0x99b61 RVA=0x9a761 bytes[0x99b4d:0x99b6b]=8d 45 dc 50 ff 15 bc 77 5a 00 eb 0e 53 8d 45 dc 50 53 6a 30 ff 15 50 78 5a 00 83 7d a0 03
+  CALL[IAT] USER32.dll!SystemParametersInfoW file_offset=0x9a0e6 RVA=0x9ace6 bytes[0x9a0d2:0x9a0f0]=03 74 07 c7 45 c8 01 00 00 00 6a 00 8d 45 ec 50 6a 00 6a 30 ff 15 50 78 5a 00 ff 75 f0 8d
+  CALL[IAT] USER32.dll!GetAsyncKeyState file_offset=0x9a7a6 RVA=0x9b3a6 bytes[0x9a792:0x9a7b0]=56 8b 75 08 57 bf 00 80 00 00 8d 46 a0 83 f8 09 77 0d 6a 12 ff 15 fc 77 5a 00 66 85 c7 74
+  CALL[IAT] USER32.dll!GetAsyncKeyState file_offset=0x9a7c4 RVA=0x9b3c4 bytes[0x9a7b0:0x9a7ce]=2b 83 3d 34 00 65 00 00 75 22 8d 46 bf 83 f8 19 76 16 6a 12 ff 15 fc 77 5a 00 66 85 c7 75
+  CALL[IAT] KERNEL32.dll!Sleep file_offset=0x9eb7d RVA=0x9f77d bytes[0x9eb69:0x9eb87]=eb e7 46 81 fe d0 07 00 00 75 07 83 0d 40 28 60 00 ff 6a 05 ff 15 64 74 5a 00 a1 40 28 60
+  CALL[IAT] USER32.dll!GetAsyncKeyState file_offset=0xb3969 RVA=0xb4569 bytes[0xb3955:0xb3973]=85 89 01 00 00 83 bf c0 00 00 00 ff 0f 84 3e 01 00 00 6a 11 ff 15 fc 77 5a 00 b9 00 80 00
+  CALL[IAT] USER32.dll!GetAsyncKeyState file_offset=0xb57f5 RVA=0xb63f5 bytes[0xb57e1:0xb57ff]=02 00 00 6a 17 ff 15 0c 78 5a 00 33 c9 85 c0 0f 95 c1 41 51 ff 15 fc 77 5a 00 b9 00 80 00
+  CALL[IAT] USER32.dll!SystemParametersInfoW file_offset=0xb628a RVA=0xb6e8a bytes[0xb6276:0xb6294]=00 33 c9 8d 45 e8 51 50 51 6a 26 89 8b 6c 01 00 00 89 4d e8 ff 15 50 78 5a 00 83 7d e8 00
+  CALL[IAT] USER32.dll!SystemParametersInfoW file_offset=0xbd78f RVA=0xbe38f bytes[0xbd77b:0xbd799]=8d 45 ec 50 ff 15 bc 77 5a 00 eb 0e 56 8d 45 ec 50 56 6a 30 ff 15 50 78 5a 00 8b 93 7c 0e
+  CALL[IAT] USER32.dll!SystemParametersInfoW file_offset=0xc231c RVA=0xc2f1c bytes[0xc2308:0xc2326]=7a 5a 00 8b cb ff d6 33 f6 8d 45 a8 56 50 56 6a 26 89 75 a8 ff 15 50 78 5a 00 39 75 a8 75
+  CALL[IAT] KERNEL32.dll!CreateFileW file_offset=0xc41b5 RVA=0xc4db5 bytes[0xc41a1:0xc41bf]=ff 57 68 00 01 00 04 6a 02 57 57 8b 7d ec 68 00 00 00 c0 57 ff 15 18 74 5a 00 89 45 e4 83
+  CALL[IAT] USER32.dll!GetAsyncKeyState file_offset=0xf640f RVA=0xf700f bytes[0xf63fb:0xf6419]=83 ee 01 0f 84 89 01 00 00 83 ee 01 0f 85 07 03 00 00 6a 11 ff 15 fc 77 5a 00 b9 00 80 00
+  CALL[IAT] USER32.dll!GetAsyncKeyState file_offset=0xf677b RVA=0xf737b bytes[0xf6767:0xf6785]=60 0f 85 5c 01 00 00 39 79 58 0f 85 53 01 00 00 eb 34 6a 11 ff 15 fc 77 5a 00 b9 00 80 00
+  CALL[IAT] USER32.dll!GetAsyncKeyState file_offset=0xf67c2 RVA=0xf73c2 bytes[0xf67ae:0xf67cc]=01 e9 b8 fc ff ff 39 bb d8 03 00 00 0f 84 12 fe ff ff 6a 12 ff 15 fc 77 5a 00 b9 00 80 00
+  CALL[IAT] USER32.dll!GetAsyncKeyState file_offset=0xf806e RVA=0xf8c6e bytes[0xf805a:0xf8078]=c0 0f 84 8f 00 00 00 83 78 20 00 0f 84 85 00 00 00 53 6a 11 ff 15 fc 77 5a 00 6a 10 8b f8
+  CALL[IAT] USER32.dll!GetAsyncKeyState file_offset=0xf807d RVA=0xf8c7d bytes[0xf8069:0xf8087]=00 00 53 6a 11 ff 15 fc 77 5a 00 6a 10 8b f8 bb 00 80 00 00 ff 15 fc 77 5a 00 8b 4d 08 23
+  CALL[IAT] USER32.dll!GetAsyncKeyState file_offset=0xfbb99 RVA=0xfc799 bytes[0xfbb85:0xfbba3]=56 33 f6 57 8b f9 89 30 39 75 08 0f 84 8e 00 00 00 53 6a 11 ff 15 fc 77 5a 00 66 8b d8 66
+  CALL[IAT] USER32.dll!GetAsyncKeyState file_offset=0xfbbae RVA=0xfc7ae bytes[0xfbb9a:0xfbbb8]=15 fc 77 5a 00 66 8b d8 66 c1 eb 0c 80 e3 08 6a 12 88 5d fc ff 15 fc 77 5a 00 b9 00 80 00
+  CALL[IAT] USER32.dll!GetAsyncKeyState file_offset=0xfbbc6 RVA=0xfc7c6 bytes[0xfbbb2:0xfbbd0]=5a 00 b9 00 80 00 00 66 85 c1 74 06 80 cb 10 88 5d fc 6a 10 ff 15 fc 77 5a 00 b9 00 80 00
+  CALL[IAT] USER32.dll!SystemParametersInfoW file_offset=0x100937 RVA=0x101537 bytes[0x100923:0x100941]=c7 05 60 fa 64 00 01 00 00 00 c7 05 d4 17 65 00 03 00 00 00 ff 15 50 78 5a 00 a1 d4 17 65
+  CALL[IAT] USER32.dll!GetAsyncKeyState file_offset=0x100f03 RVA=0x101b03 bytes[0x100eef:0x100f0d]=8b 45 08 53 56 57 8b f9 85 c0 74 7b 8b 58 10 6a 10 89 5d f8 ff 15 fc 77 5a 00 8b 0f 25 00
+  CALL[IAT] USER32.dll!SystemParametersInfoW file_offset=0x104b4f RVA=0x10574f bytes[0x104b3b:0x104b59]=8d 45 ec 50 ff 15 bc 77 5a 00 eb 0e 53 8d 45 ec 50 53 6a 30 ff 15 50 78 5a 00 85 f6 74 04
+  CALL[IAT] USER32.dll!SystemParametersInfoW file_offset=0x10de77 RVA=0x10ea77 bytes[0x10de63:0x10de81]=d4 33 c9 51 50 51 6a 30 89 4d dc 89 4d e0 89 4d e4 89 4d e8 ff 15 50 78 5a 00 8d bb e0 02
+  CALL[IAT] USER32.dll!GetAsyncKeyState file_offset=0x118f3c RVA=0x119b3c bytes[0x118f28:0x118f46]=01 00 00 6a 17 ff 15 0c 78 5a 00 33 c9 85 c0 0f 95 c1 41 51 ff 15 fc 77 5a 00 b9 00 80 00
+  CALL[IAT] USER32.dll!GetAsyncKeyState file_offset=0x119393 RVA=0x119f93 bytes[0x11937f:0x11939d]=f2 ff e8 17 e5 05 00 c2 04 00 55 8b ec 53 56 57 6a 11 8b f1 ff 15 fc 77 5a 00 6a 10 8b f8
+  CALL[IAT] USER32.dll!GetAsyncKeyState file_offset=0x1193a2 RVA=0x119fa2 bytes[0x11938e:0x1193ac]=57 6a 11 8b f1 ff 15 fc 77 5a 00 6a 10 8b f8 bb 00 80 00 00 ff 15 fc 77 5a 00 8b 4d 08 23
+  CALL[IAT] USER32.dll!SystemParametersInfoW file_offset=0x129c98 RVA=0x12a898 bytes[0x129c84:0x129ca2]=89 5d e4 89 5d e8 ff 15 68 75 5a 00 53 8d 45 dc 50 53 6a 30 ff 15 50 78 5a 00 8b 45 f4 8b
+  CALL[IAT] USER32.dll!GetAsyncKeyState file_offset=0x12afab RVA=0x12bbab bytes[0x12af97:0x12afb5]=db 89 45 c8 83 7d 08 09 0f 85 79 01 00 00 83 4d d0 ff 6a 10 ff 15 fc 77 5a 00 b9 00 80 00
+  CALL[IAT] USER32.dll!SystemParametersInfoW file_offset=0x132995 RVA=0x133595 bytes[0x132981:0x13299f]=c0 50 ff 15 bc 77 5a 00 eb 10 6a 00 8d 45 c0 50 6a 00 6a 30 ff 15 50 78 5a 00 8b 85 74 ff
+  CALL[IAT] USER32.dll!GetAsyncKeyState file_offset=0x134a00 RVA=0x135600 bytes[0x1349ec:0x134a0a]=f4 e8 ce 59 f1 ff 8b d8 59 59 3b df 0f 84 ad 00 00 00 6a 11 ff 15 fc 77 5a 00 66 85 c0 0f
+  CALL[IAT] USER32.dll!GetAsyncKeyState file_offset=0x136136 RVA=0x136d36 bytes[0x136122:0x136140]=00 8b ce ff 15 4c 7a 5a 00 8b cb ff d6 e9 47 ff ff ff 6a 11 ff 15 fc 77 5a 00 66 85 c0 0f
+  CALL[IAT] USER32.dll!GetAsyncKeyState file_offset=0x1364b1 RVA=0x1370b1 bytes[0x13649d:0x1364bb]=c7 75 21 6a 17 ff 15 0c 78 5a 00 33 c9 85 c0 0f 95 c1 41 51 ff 15 fc 77 5a 00 b9 00 80 00
+  CALL[IAT] USER32.dll!GetAsyncKeyState file_offset=0x136e61 RVA=0x137a61 bytes[0x136e4d:0x136e6b]=0c 83 e8 01 75 6d bf 8e 42 00 00 eb 3a 6a 11 bf a1 3e 00 00 ff 15 fc 77 5a 00 b9 00 80 00
+  CALL[IAT] KERNEL32.dll!Sleep file_offset=0x13e48b RVA=0x13f08b bytes[0x13e477:0x13e495]=8b b0 ac 02 00 00 8b ce ff 15 4c 7a 5a 00 8b cf ff d6 6a 14 ff 15 64 74 5a 00 8b cf e8 18
+  CALL[IAT] USER32.dll!GetAsyncKeyState file_offset=0x143e44 RVA=0x144a44 bytes[0x143e30:0x143e4e]=01 00 00 6a 17 ff 15 0c 78 5a 00 33 c9 85 c0 0f 95 c1 41 51 ff 15 fc 77 5a 00 b9 00 80 00
+  CALL[IAT] USER32.dll!SystemParametersInfoW file_offset=0x1456c0 RVA=0x1462c0 bytes[0x1456ac:0x1456ca]=8d 45 d0 50 ff 15 bc 77 5a 00 eb 0e 56 8d 45 d0 50 56 6a 30 ff 15 50 78 5a 00 8b 45 d8 39
+  CALL[IAT] KERNEL32.dll!Sleep file_offset=0x1565c7 RVA=0x1571c7 bytes[0x1565b3:0x1565d1]=15 f8 76 5a 00 57 6a 00 8d 45 d0 50 ff 15 38 76 5a 00 6a 0a ff 15 64 74 5a 00 8b 4d a8 41
+  CALL[IAT] USER32.dll!SystemParametersInfoW file_offset=0x16127f RVA=0x161e7f bytes[0x16126b:0x161289]=e0 50 ff 15 bc 77 5a 00 eb 10 6a 00 8d 45 e0 50 6a 00 6a 30 ff 15 50 78 5a 00 8b 75 10 8b
+  CALL[IAT] USER32.dll!GetAsyncKeyState file_offset=0x166fff RVA=0x167bff bytes[0x166feb:0x167009]=5d 08 81 7b 04 00 01 00 00 0f 85 c8 00 00 00 8b 7b 08 6a 11 ff 15 fc 77 5a 00 b9 00 80 00
+  CALL[IAT] KERNEL32.dll!GetProcAddress file_offset=0x177370 RVA=0x177f70 bytes[0x17735c:0x17737a]=74 74 5a 00 8b f0 85 f6 0f 84 8c 00 00 00 68 24 9b 5d 00 56 ff 15 b8 73 5a 00 68 40 9b 5d
+  CALL[IAT] KERNEL32.dll!GetProcAddress file_offset=0x17737e RVA=0x177f7e bytes[0x17736a:0x177388]=68 24 9b 5d 00 56 ff 15 b8 73 5a 00 68 40 9b 5d 00 56 8b d8 ff 15 b8 73 5a 00 68 5c 9b 5d
+  CALL[IAT] KERNEL32.dll!GetProcAddress file_offset=0x17738c RVA=0x177f8c bytes[0x177378:0x177396]=9b 5d 00 56 8b d8 ff 15 b8 73 5a 00 68 5c 9b 5d 00 56 8b f8 ff 15 b8 73 5a 00 8b f0 85 db
+  CALL[IAT] KERNEL32.dll!WriteFile file_offset=0x18e579 RVA=0x18f179 bytes[0x18e565:0x18e583]=0f 84 91 00 00 00 6a 00 8d 4d e0 51 50 8d 45 ec 50 ff 75 d8 ff 15 3c 73 5a 00 85 c0 74 71
+  CALL[IAT] KERNEL32.dll!WriteFile file_offset=0x18e5b2 RVA=0x18f1b2 bytes[0x18e59e:0x18e5bc]=58 6a 00 66 89 45 e4 8d 45 e0 50 6a 01 8d 45 e4 50 ff 75 d8 ff 15 3c 73 5a 00 85 c0 74 38
+  CALL[IAT] KERNEL32.dll!WriteFile file_offset=0x18e78d RVA=0x18f38d bytes[0x18e779:0x18e797]=2b f8 8d 85 f4 eb ff ff 6a 00 50 57 8d 85 fc eb ff ff 50 51 ff 15 3c 73 5a 00 85 c0 74 1f
+  CALL[IAT] KERNEL32.dll!WriteFile file_offset=0x18e87b RVA=0x18f47b bytes[0x18e867:0x18e885]=85 f4 eb ff ff 6a 00 50 83 e7 fe 8d 85 fc eb ff ff 57 50 51 ff 15 3c 73 5a 00 85 c0 74 1f
+  CALL[IAT] KERNEL32.dll!WriteFile file_offset=0x18e9a0 RVA=0x18f5a0 bytes[0x18e98c:0x18e9aa]=ff 2b c3 51 50 8d 85 f8 eb ff ff 03 c3 50 ff b5 ec eb ff ff ff 15 3c 73 5a 00 85 c0 74 27
+  CALL[IAT] KERNEL32.dll!WriteFile file_offset=0x18ec49 RVA=0x18f849 bytes[0x18ec35:0x18ec53]=c9 51 89 4d ec 89 4d f0 89 4d f4 8d 4d f0 51 ff 75 f8 57 50 ff 15 3c 73 5a 00 85 c0 75 09
+  CALL[IAT] KERNEL32.dll!CreateFileW file_offset=0x193967 RVA=0x194567 bytes[0x193953:0x193971]=c3 33 c0 50 50 6a 03 50 6a 03 68 00 00 00 40 68 28 0a 5e 00 ff 15 18 74 5a 00 a3 00 39 60
+  CALL[thunk] HID.DLL!HidD_GetHidGuid file_offset=0x14ca6 RVA=0x158a6 bytes[0x14c92:0x14cb0]=c7 05 7c 88 60 00 00 00 00 00 c7 05 80 88 60 00 00 00 00 00 e8 3f 3a 16 00 6a 12 6a 00 6a
+  CALL[thunk] HID.DLL!HidD_GetAttributes file_offset=0x14d72 RVA=0x15972 bytes[0x14d5e:0x14d7c]=74 5a 00 8d 4d e4 a3 80 88 60 00 51 50 c7 45 e4 0c 00 00 00 e8 6d 39 16 00 0f b7 4d e8 c6
+  CALL[thunk] HID.DLL!HidD_GetPreparsedData file_offset=0x14eb4 RVA=0x15ab4 bytes[0x14ea0:0x14ebe]=b4 ff 70 20 ff 15 f4 77 5a 00 8d 45 98 50 ff 35 80 88 60 00 e8 37 38 16 00 68 b8 87 60 00
+  CALL[thunk] HID.DLL!HidP_GetCaps file_offset=0x14ec1 RVA=0x15ac1 bytes[0x14ead:0x14ecb]=50 ff 35 80 88 60 00 e8 37 38 16 00 68 b8 87 60 00 ff 75 98 e8 18 38 16 00 ff 75 98 e8 28
+  CALL[thunk] HID.DLL!HidD_FreePreparsedData file_offset=0x14ec9 RVA=0x15ac9 bytes[0x14eb5:0x14ed3]=37 38 16 00 68 b8 87 60 00 ff 75 98 e8 18 38 16 00 ff 75 98 e8 28 38 16 00 66 a1 ba 87 60
+  CALL[thunk] HID.DLL!HidD_SetFeature file_offset=0x17168 RVA=0x17d68 bytes[0x17154:0x17172]=00 83 f9 ff 74 13 0f b7 05 40 88 60 00 50 68 88 88 60 00 51 e8 95 15 16 00 8b 95 d0 fb ff
+  CALL[thunk] HID.DLL!HidD_SetFeature file_offset=0x172a0 RVA=0x17ea0 bytes[0x1728c:0x172aa]=00 83 f9 ff 74 13 0f b7 05 40 88 60 00 50 68 88 88 60 00 51 e8 5d 14 16 00 8b 95 d0 fb ff
+  CALL[thunk] HID.DLL!HidD_SetFeature file_offset=0x17e85 RVA=0x18a85 bytes[0x17e71:0x17e8f]=00 0f b7 05 40 88 60 00 50 68 88 88 60 00 ff 35 c8 8b 60 00 e8 78 08 16 00 66 83 fb 0f b8
+  CALL[thunk] HID.DLL!HidD_SetFeature file_offset=0x17ff0 RVA=0x18bf0 bytes[0x17fdc:0x17ffa]=00 0f b7 05 40 88 60 00 50 68 88 88 60 00 ff 35 c8 8b 60 00 e8 0d 07 16 00 6a 0a ff d3 33
+  CALL[thunk] HID.DLL!HidD_SetFeature file_offset=0x18075 RVA=0x18c75 bytes[0x18061:0x1807f]=68 88 88 60 00 ff 35 c8 8b 60 00 66 c7 05 88 88 60 00 07 15 e8 88 06 16 00 8b 75 e4 e9 ae
+  CALL[thunk] HID.DLL!HidD_SetFeature file_offset=0x18111 RVA=0x18d11 bytes[0x180fd:0x1811b]=00 ff 35 c8 8b 60 00 c6 05 89 88 60 00 17 88 0d 8b 88 60 00 e8 ec 05 16 00 eb 12 83 f9 28
+  CALL[thunk] HID.DLL!HidD_SetFeature file_offset=0x183b8 RVA=0x18fb8 bytes[0x183a4:0x183c2]=60 00 50 68 88 88 60 00 ff 35 c8 8b 60 00 88 0d 8a 88 60 00 e8 45 03 16 00 6a 01 6a 00 ff
+  CALL[thunk] HID.DLL!HidD_SetFeature file_offset=0x19395 RVA=0x19f95 bytes[0x19381:0x1939f]=00 83 f9 ff 74 13 0f b7 05 40 88 60 00 50 68 88 88 60 00 51 e8 68 f3 15 00 6a 00 8d 85 40
+  CALL[thunk] HID.DLL!HidD_GetFeature file_offset=0x1bc75 RVA=0x1c875 bytes[0x1bc61:0x1bc7f]=60 00 ff 35 c8 8b 60 00 a2 df 7d 60 00 c6 05 88 88 60 00 07 e8 82 ca 15 00 8b 0d 2c 20 60
+  CALL[thunk] HID.DLL!HidD_SetFeature file_offset=0x26b9d RVA=0x2779d bytes[0x26b89:0x26ba7]=00 0f b7 05 40 88 60 00 50 68 88 88 60 00 ff 35 c8 8b 60 00 e8 60 1b 15 00 83 3d e4 7d 60
+  CALL[thunk] HID.DLL!HidD_SetFeature file_offset=0x26bd3 RVA=0x277d3 bytes[0x26bbf:0x26bdd]=c8 8b 60 00 66 c7 05 89 88 60 00 11 00 c6 05 8b 88 60 00 00 e8 2a 1b 15 00 8b 35 50 78 5a
+  CALL[thunk] HID.DLL!HidD_SetFeature file_offset=0x26dab RVA=0x279ab bytes[0x26d97:0x26db5]=60 00 ff 35 c8 8b 60 00 88 0d 8b 88 60 00 88 1d 8c 88 60 00 e8 52 19 15 00 a0 98 90 60 00
+  CALL[thunk] HID.DLL!HidD_SetFeature file_offset=0x26de6 RVA=0x279e6 bytes[0x26dd2:0x26df0]=60 00 50 68 88 88 60 00 ff 35 c8 8b 60 00 88 1d 8c 88 60 00 e8 17 19 15 00 8b 55 fc 42 89
+  CALL[thunk] HID.DLL!HidD_SetFeature file_offset=0x27b38 RVA=0x28738 bytes[0x27b24:0x27b42]=00 50 68 88 88 60 00 ff 35 c8 8b 60 00 c6 05 8a 88 60 00 7f e8 c5 0b 15 00 a0 93 8f 60 00
+  CALL[thunk] HID.DLL!HidD_SetFeature file_offset=0x27bf9 RVA=0x287f9 bytes[0x27be5:0x27c03]=35 c8 8b 60 00 66 c7 05 88 88 60 00 07 09 88 15 8a 88 60 00 e8 04 0b 15 00 8b e5 5d c3 e8
+  CALL[thunk] HID.DLL!HidD_SetFeature file_offset=0x313b8 RVA=0x31fb8 bytes[0x313a4:0x313c2]=00 50 68 88 88 60 00 ff 35 c8 8b 60 00 c6 05 8a 88 60 00 7f e8 45 73 14 00 6a 01 6a 00 ff
+  CALL[thunk] HID.DLL!HidD_SetFeature file_offset=0x3144b RVA=0x3204b bytes[0x31437:0x31455]=35 c8 8b 60 00 66 c7 05 88 88 60 00 07 09 88 1d 8a 88 60 00 e8 b2 72 14 00 6a 01 6a 00 ff
+CALL_COUNTS
+  HID.DLL!HidD_FreePreparsedData 1
+  HID.DLL!HidD_GetAttributes 1
+  HID.DLL!HidD_GetFeature 1
+  HID.DLL!HidD_GetHidGuid 1
+  HID.DLL!HidD_GetPreparsedData 1
+  HID.DLL!HidD_SetFeature 16
+  HID.DLL!HidP_GetCaps 1
+  KERNEL32.dll!CreateFileW 6
+  KERNEL32.dll!GetPrivateProfileIntW 1
+  KERNEL32.dll!GetPrivateProfileStringW 41
+  KERNEL32.dll!GetProcAddress 91
+  KERNEL32.dll!ReadFile 1
+  KERNEL32.dll!Sleep 19
+  KERNEL32.dll!WriteFile 7
+  KERNEL32.dll!WritePrivateProfileStringW 25
+  SETUPAPI.dll!SetupDiDestroyDeviceInfoList 1
+  SETUPAPI.dll!SetupDiEnumDeviceInterfaces 1
+  SETUPAPI.dll!SetupDiGetClassDevsW 1
+  SETUPAPI.dll!SetupDiGetDeviceInterfaceDetailW 2
+  USER32.dll!GetAsyncKeyState 31
+  USER32.dll!SetWindowsHookExW 7
+  USER32.dll!SystemParametersInfoW 22
+  USER32.dll!UnhookWindowsHookEx 14
+  USER32.dll!keybd_event 2
+RELEVANT_STRINGS file_offset encoding text
+  0x001a6cae utf16le iBUTTONPOS
+  0x001a73fc ascii IST_DevDockMacro
+  0x001a7dec utf16le DIVIDE
+  0x001a7ecc utf16le SCROLL
+  0x001a7f58 utf16le macroNum
+  0x001a7f6c utf16le Macros
+  0x001a8154 ascii macroGrp.ini
+  0x001a81a4 utf16le MACRO_GROUP_NUM
+  0x001a81c4 utf16le MACRO_GROUP_NAME
+  0x001a83aa utf16le ZCIST_GMouseApp
+  0x001a83cc utf16le IST_GMouse
+  0x001a83e4 utf16le Gaming Mouse
+  0x001a8438 utf16le \StringFileInfo\%04x%04x\FileDescription
+  0x001a8800 utf16le MacroSendEnd
+  0x001a90cc ascii \INI_CN\macro\
+  0x001a90dc ascii \INI_CN\macroReset\
+  0x001a90ee utf16le \\constMacro.dat
+  0x001a9308 utf16le MACRODISPLAY
+  0x001a9618 utf16le CfgReset_EN5
+  0x001a9634 utf16le CfgReset
+  0x001a9648 utf16le WHEEL_STATUS
+  0x001a9664 utf16le MACRO_MODE2
+  0x001a967c utf16le DPI_LEVEL
+  0x001a9690 utf16le DPI_C2_SET
+  0x001a96a8 utf16le DPI_E2_SET
+  0x001a96c0 utf16le DPI_F_SET
+  0x001a96d4 utf16le DPI_E_SET
+  0x001a96e8 utf16le DPI_C_SET
+  0x001a96fc utf16le DPI_SET_EN
+  0x001a9714 utf16le LED_STATUS
+  0x001a972c utf16le DPI_SPEED
+  0x001a9740 utf16le WHEEL_SPEED
+  0x001a9758 utf16le USB_SPEED
+  0x001aa0e0 utf16le Scroll
+  0x001aa9e8 ascii MouseAdvPage
+  0x001aacb8 ascii MouseLedPage
+  0x001adc70 ascii IsolationAware function called after IsolationAwareCleanup
+  0x001ae194 utf16le accKeyboardShortcut
+  0x001ae3a4 ascii GetTouchInputInfo
+  0x001ae3b8 ascii CloseTouchInputHandle
+  0x001aed8e utf16le [Button
+  0x001af430 utf16le BUTTON
+  0x001af464 utf16le SCROLLBAR
+  0x001af480 ascii CButton
+  0x001af4a8 ascii CScrollBar
+  0x001af784 ascii GetSaveFileNameW
+  0x001afbac ascii CFileDialog
+  0x001afe80 utf16le NoBackButton
+  0x001b0c60 ascii CSpinButtonCtrl
+  0x001b1288 ascii DwmIsCompositionEnabled
+  0x001b1890 utf16le MFCButton
+  0x001b18a4 utf16le MFCColorButton
+  0x001b192c utf16le MFCMenuButton
+  0x001b1ef4 utf16le TOOLBAR_RESETTOOLBAR
+  0x001b1f20 utf16le TOOLBAR_RESETMENU
+  0x001b1f74 utf16le TOOLBAR_RESETCONTEXTMENU
+  0x001b1fa8 utf16le TOOLBAR_RESETKEYBAORD
+  0x001b1fd4 utf16le TOOLBAR_RESETRPROMPT
+  0x001b24a8 utf16le Buttons
+  0x001b251c utf16le OrigResetItems
+  0x001b50a0 ascii CMFCToolBarButton
+  0x001b50b4 utf16le ToolbarButton%p
+  0x001b69d8 ascii CMFCToolBarMenuButton
+  0x001b6a00 utf16le CMFCToolBarMenuButton
+  0x001b6b4c ascii CMFCCustomizeButton
+  0x001b8000 ascii CHelpComboBoxButton
+  0x001b8b9a utf16le KAFX_WM_ON_HSCROLL
+  0x001b8c1c utf16le AFX_WM_ON_TABGROUPMOUSEMOVE
+  0x001ba2b8 ascii CMFCToolBarSystemMenuButton
+  0x001baeb0 ascii CMFCDropDownToolbarButton
+  0x001bb604 ascii CMFCToolBarMenuButtonsButton
+  0x001bbe58 ascii CMFCShowAllButton
+  0x001bbf8c ascii CMFCCustomizeMenuButton
+  0x001bc1e4 ascii COleDocIPFrameWndEx
+  0x001bd0c0 utf16le PressedButtonBorder
+  0x001bd2bc utf16le BUTTONS
+  0x001bd768 utf16le IDB_OFFICE2007_MENU_BTN_DISABLED
+  0x001bd7ac utf16le HighlightedDisabled
+  0x001bd828 utf16le ButtonBorder
+  0x001bd848 utf16le IDB_OFFICE2007_MENU_BTN_SCROLL_T
+  0x001bd88c utf16le ScrollBtn_T
+  0x001bd8a8 utf16le IDB_OFFICE2007_MENU_BTN_SCROLL_B
+  0x001bd8ec utf16le ScrollBtn_B
+  0x001bd93c utf16le TextDisabled
+  0x001bda7c utf16le CustomizeButtonGradientLight
+  0x001bdab8 utf16le CustomizeButtonGradientDark
+  0x001bde34 utf16le STATUSBAR
+  0x001bde48 utf16le IDB_OFFICE2007_STATUSBAR_BACK
+  0x001bde88 utf16le IDB_OFFICE2007_STATUSBAR_BACK_EXT
+  0x001bdee0 utf16le IDB_OFFICE2007_STATUSBAR_PANEBORDER
+  0x001bdf40 utf16le IDB_OFFICE2007_STATUSBAR_SIZEBOX
+  0x001bdf94 utf16le TextExtendedDisabled
+  0x001be018 utf16le BorderDisabled
+  0x001be194 utf16le GradientStartDisabled
+  0x001be1c0 utf16le GradientFinishDisabled
+  0x001be274 utf16le BtnBorderDisabled
+  0x001be368 utf16le IDB_OFFICE2007_TASKPANE_SCROLL_BTN
+  0x001be3b0 utf16le SCROLL_BUTTON
+  0x001be794 utf16le BUTTON_PAGE_L
+  0x001be7f4 utf16le BUTTON_PAGE_R
+  0x001bea6c utf16le BUTTON_GROUP_F
+  0x001bead4 utf16le BUTTON_GROUP_M
+  0x001beb3c utf16le BUTTON_GROUP_L
+  0x001beba4 utf16le BUTTON_GROUP_S
+  0x001bec18 utf16le BUTTON_GROUPMENU_F_C
+  0x001bec98 utf16le BUTTON_GROUPMENU_F_M
+  0x001bed18 utf16le BUTTON_GROUPMENU_M_C
+  0x001bed98 utf16le BUTTON_GROUPMENU_M_M
+  0x001bee18 utf16le BUTTON_GROUPMENU_L_C
+  0x001bee98 utf16le BUTTON_GROUPMENU_L_M
+  0x001bef10 utf16le BUTTON_NORMAL_S
+  0x001bef78 utf16le BUTTON_NORMAL_B
+  0x001befdc utf16le BUTTON_DEFAULT
+  0x001bf050 utf16le BUTTON_DEFAULT_ICON
+  0x001bf0c8 utf16le BUTTON_DEFAULT_IMAGE
+  0x001bf144 utf16le BUTTON_DEFAULT_QAT
+  0x001bf1c8 utf16le BUTTON_DEFAULT_QAT_ICON
+  0x001bf240 utf16le BUTTON_MENU_H_C
+  0x001bf2a8 utf16le BUTTON_MENU_H_M
+  0x001bf310 utf16le BUTTON_MENU_V_C
+  0x001bf378 utf16le BUTTON_MENU_V_M
+  0x001bf3d8 utf16le BUTTON_CHECK
+  0x001bf440 utf16le BUTTON_PNL_T
+  0x001bf4a8 utf16le BUTTON_PNL_M
+  0x001bf510 utf16le BUTTON_PNL_B
+  0x001bf53c utf16le Disabled
+  0x001bf918 utf16le MAIN_BUTTON
+  0x001bfb2c utf16le PANE_BUTTON
+  0x001bff14 utf16le StatusbarInactive
+  0x001bff38 utf16le StatusbarActive
+  0x001bff68 utf16le PAGEBUTTON
+  0x001c0194 utf16le DockingPaneAndPaneDividers
+  0x001c03dc ascii COleDispatchException
+  0x001c07b4 ascii CMFCButton
+  0x001c09be utf16le \MFCButton_Style
+  0x001c09e0 utf16le MFCButton_Autosize
+  0x001c0a08 utf16le MFCButton_Tooltip
+  0x001c0a2c utf16le MFCButton_FullTextTool
+  0x001c0a5c utf16le MFCButton_CursorType
+  0x001c0a88 utf16le MFCButton_ImageType
+  0x001c0ab0 utf16le MFCButton_ImageID
+  0x001c0ad4 utf16le MFCButton_ImageOnTop
+  0x001c0b00 utf16le MFCButton_ImageOnRight
+  0x001c0f28 ascii CMFCColorButton
+  0x001c0fe6 utf16le \MFCColorButton_EnableOtherButton
+  0x001c1038 utf16le MFCColorButton_EnableAutomaticButton
+  0x001c1098 utf16le MFCColorButton_ColumnsCount
+  0x001c16c8 utf16le MFCComboBox_ShowDeviceTypeFonts
+  0x001c1cf0 utf16le MFCMaskedEdit_InputTemplate
+  0x001c1f4c ascii CMFCMenuButton
+  0x001c2026 utf16le \MFCMenuButton_OSMenu
+  0x001c2054 utf16le MFCMenuButton_RightArrow
+  0x001c2088 utf16le MFCMenuButton_StayPressed
+  0x001c20bc utf16le MFCMenuButton_DefaultClick
+  0x001c20f4 utf16le MFCMenuButton_Autosize
+  0x001c34ce utf16le \MFCVSListbox_BrowseButton
+  0x001c3504 utf16le MFCVSListbox_NewButton
+  0x001c3534 utf16le MFCVSListbox_RemoveButton
+  0x001c3568 utf16le MFCVSListbox_UpButton
+  0x001c3594 utf16le MFCVSListbox_DownButton
+  0x001c4690 ascii CScrollView
+  0x001c5004 utf16le DragScrollDelay
+  0x001c5024 utf16le DragScrollInset
+  0x001c5044 utf16le DragScrollInterval
+  0x001c5070 utf16le d:\agent\_work\2\s\src\vctools\vc7libs\ship\atlmfc\src\mfc\oledrop2.cpp
+  0x001c5870 ascii CMFCRibbonButton
+  0x001c5f30 ascii CMFCRibbonLaunchButton
+  0x001c5f48 ascii CMFCRibbonDefaultPanelButton
+  0x001c66c4 ascii CMFCOutlookBarPaneButton
+  0x001c6c74 ascii CMFCAutoHideButton
+  0x001c8e40 ascii CMFCToolBarColorButton
+  0x001ca4ac ascii CMFCMousePropertyPage
+  0x001ca71c ascii CMFCToolBarsKeyboardPropertyPage
+  0x001cb028 ascii CMouseManager
+  0x001cb4c0 ascii CMFCRibbonCaptionButton
+  0x001cc55c ascii CMFCToolBarComboBoxButton
+  0x001cccac utf16le AFX_WM_ON_PRESS_CLOSE_BUTTON
+  0x001cd370 ascii COleDocument
+  0x001cd380 ascii CPaneDivider
+  0x001cd994 ascii CMFCRibbonStatusBar
+  0x001ce248 ascii CMFCRibbonButtonsGroup
+  0x001ce78c ascii CMFCRibbonQuickAccessCustomizeButton
+  0x001cf4b8 ascii COleDocIPFrameWnd
+  0x001d04f4 ascii CMFCStatusBar
+  0x001d0f2c ascii COutlookCustomizeButton
+  0x001d1a70 ascii CMFCAutoHideBar
+  0x001d1f70 ascii CAutoHideDockSite
+  0x001d36fc ascii CMFCRibbonUndoButton
+  0x001d3cac ascii CSmartDockingStandaloneGuide
+  0x001d3ccc ascii CSmartDockingGroupGuidesManager
+  0x001d4b34 ascii CMFCRibbonColorMenuButton
+  0x001d4b50 ascii CMFCRibbonColorButton
+  0x001d4cb8 ascii CMFCColorMenuButton
+  0x001d5820 utf16le ID_HDPI
+  0x001d5910 utf16le SPIN_BUTTONS
+  0x001d59e4 utf16le BUTTON_MODE
+  0x001d5acc utf16le ZOOM_BUTTONS
+  0x001d5d18 utf16le BUTTON_MAIN
+  0x001d5d68 utf16le BUTTON_LAUNCH
+  0x001d5dd0 utf16le Button_Check
+  0x001d5dec utf16le Button_Color
+  0x001d5e08 utf16le Button_Undo
+  0x001d5e20 utf16le Button_Gallery
+  0x001d5e40 utf16le Button_LinkCtrl
+  0x001d5e60 utf16le Button_Main
+  0x001d5e78 utf16le Button_Main_Panel
+  0x001d5e9c utf16le Button_Launch
+  0x001d6638 ascii CMFCToolBarEditBoxButton
+  0x001d7000 ascii CTasksPaneNavigateButton
+  0x001d711c ascii CTasksPaneHistoryButton
+  0x001d7234 ascii CTasksPaneMenuButton
+  0x001d77f0 ascii COleDialog
+  0x001d8540 ascii SleepConditionVariableCS
+  0x001d9418 ascii SleepConditionVariableSRW
+  0x001ea2b6 ascii VK\Release\GamingMouse.pdb
+  0x001fd156 ascii GetPrivateProfileStringW
+  0x001fd188 ascii Sleep
+  0x001fd1a0 ascii WritePrivateProfileStringW
+  0x001fd2b4 ascii OutputDebugStringW
+  0x001fd496 ascii OutputDebugStringA
+  0x001fd702 ascii GetPrivateProfileIntW
+  0x001fd910 ascii GetProfileIntW
+  0x001fd946 ascii ResetEvent
+  0x001fd96c ascii UnhandledExceptionFilter
+  0x001fd988 ascii SetUnhandledExceptionFilter
+  0x001fd9ba ascii IsProcessorFeaturePresent
+  0x001fdae0 ascii SetWindowsHookExW
+  0x001fdaf4 ascii UnhookWindowsHookEx
+  0x001fdc5a ascii RegisterDeviceNotificationW
+  0x001fdc98 ascii keybd_event
+  0x001fdca6 ascii mouse_event
+  0x001fdd40 ascii SystemParametersInfoW
+  0x001fe102 ascii ScrollWindow
+  0x001fe112 ascii SetScrollPos
+  0x001fe122 ascii GetScrollPos
+  0x001fe132 ascii SetScrollRange
+  0x001fe144 ascii GetScrollRange
+  0x001fe156 ascii ShowScrollBar
+  0x001fe236 ascii CallNextHookEx
+  0x001fe248 ascii SetScrollInfo
+  0x001fe258 ascii GetScrollInfo
+  0x001fe2a8 ascii CheckDlgButton
+  0x001fe2ba ascii IsWindowEnabled
+  0x001fe3e8 ascii SetWindowContextHelpId
+  0x001fe4a2 ascii TrackMouseEvent
+  0x001fe588 ascii EnableScrollBar
+  0x001fe740 ascii GetKeyboardLayout
+  0x001fe754 ascii GetKeyboardState
+  0x001fe85e ascii HideCaret
+  0x001fe99e ascii CreateCompatibleDC
+  0x001fea82 ascii GetDeviceCaps
+  0x001febfc ascii SaveDC
+  0x001ff40a ascii OleDuplicateData
+  0x001ff46a ascii CoCreateGuid
+  0x001ff63a ascii OleDestroyMenuDescriptor
+  0x001ff6d4 ascii oledlg.dll
+  0x001ff8f2 ascii HidP_GetCaps
+  0x001ff902 ascii HidD_GetAttributes
+  0x001ff918 ascii HidD_GetHidGuid
+  0x001ff92a ascii HidD_GetPreparsedData
+  0x001ff942 ascii HidD_FreePreparsedData
+  0x001ff95c ascii HidD_GetFeature
+  0x001ff96e ascii HidD_SetFeature
+  0x001ff97e ascii HID.DLL
+  0x001ff988 ascii SetupDiDestroyDeviceInfoList
+  0x001ff9a8 ascii SetupDiEnumDeviceInterfaces
+  0x001ff9c6 ascii SetupDiGetDeviceInterfaceDetailW
+  0x001ff9ea ascii SetupDiGetClassDevsW
+  0x002017f4 ascii .?AVGdiplusBase@Gdiplus@@
+  0x00201968 ascii .?AVIST_DevDockMacro@@
+  0x00201988 ascii .?AVCIST_GMouseApp@@
+  0x00201a50 ascii .?AVCIST_GMouseDlg@@
+  0x00201af8 ascii .?AVMouseAdvPage@@
+  0x00201b14 ascii .?AVMouseLedPage@@
+  0x002020ac ascii .?AVCButton@@
+  0x002020dc ascii .?AVCScrollBar@@
+  0x0020216c ascii .?AUIFileDialogEvents@@
+  0x0020218c ascii .?AUIFileDialogControlEvents@@
+  0x002021b4 ascii .?AVCFileDialog@@
+  0x002021d0 ascii .?AVXFileDialogEvents@CFileDialog@@
+  0x002021fc ascii .?AVXFileDialogControlEvents@CFileDialog@@
+  0x002023d4 ascii .?AVCSpinButtonCtrl@@
+  0x00202768 ascii .?AV?$CMap@IAAIPAVCMFCToolBarButton@@AAPAV1@@@
+  0x00202ffc ascii .?AVCScrollView@@
+  0x00203158 ascii .?AVCOleDataSource@@
+  0x00203178 ascii .?AVXDataObject@COleDataSource@@
+  0x002031e0 ascii .?AVCOleDropSource@@
+  0x00203200 ascii .?AVXDropSource@COleDropSource@@
+  0x0020326c ascii .?AVCOleDropTarget@@
+  0x00203370 ascii .?AVCMFCToolBarButton@@
+  0x00203460 ascii .?AVCMFCToolBarButtonCustomizeDialog@@
+  0x002035a4 ascii .?AVCMFCToolBarMenuButton@@
+  0x002035c8 ascii .?AVCMFCCustomizeButton@@
+  0x002036c8 ascii .?AVCHelpComboBoxButton@@
+  0x002036ec ascii .?AVCMFCToolBarComboBoxButton@@
+  0x002037e4 ascii .?AVCMFCTabButton@@
+  0x00203800 ascii .?AVCMFCButton@@
+  0x002038fc ascii .?AVCMFCToolBarSystemMenuButton@@
+  0x00203988 ascii .?AVCMFCDropDownToolbarButton@@
+  0x00203a18 ascii .?AVCMFCToolBarMenuButtonsButton@@
+  0x00203b50 ascii .?AVCMFCShowAllButton@@
+  0x00203b70 ascii .?AVCMFCCustomizeMenuButton@@
+  0x00203b98 ascii .?AVCOleDocIPFrameWndEx@@
+  0x00203bbc ascii .?AVCOleDocIPFrameWnd@@
+  0x00203ef8 ascii .?AV?$CList@UAFX_AUTOHIDE_DOCKSITE_SAVE_INFO@@AAU1@@@
+  0x00203fa8 ascii .?AV?$CArray@U_CTaskDialogButton@CTaskDialog@@ABU12@@@
+  0x00204034 ascii .PAVCOleDispatchException@@
+  0x00204058 ascii .?AVCOleDispatchImpl@@
+  0x00204078 ascii .?AVCOleDispatchException@@
+  0x0020410c ascii .?AVCMFCColorButton@@
+  0x00204208 ascii .?AVCMFCMenuButton@@
+  0x002042f4 ascii .?AV?$CList@PAVCMFCButton@@PAV1@@@
+  0x002043d8 ascii .?AV_AFX_MOUSEANCHORWND@@
+  0x002044b0 ascii .?AVXDropTarget@COleDropTarget@@
+  0x00204514 ascii .?AVCMFCRibbonButton@@
+  0x00204554 ascii .?AVCMFCRibbonLaunchButton@@
+  0x0020457c ascii .?AVCMFCRibbonDefaultPanelButton@@
+  0x00204604 ascii .?AVCRibbonCategoryScroll@@
+  0x00204678 ascii .?AVCMFCOutlookBarPaneButton@@
+  0x002046c0 ascii .?AVCMFCAutoHideButton@@
+  0x0020470c ascii .?AVCMFCRibbonSpinButtonCtrl@@
+  0x00204734 ascii .?AVCMFCSpinButtonCtrl@@
+  0x002048b8 ascii .?AVCMFCToolBarButtonsListButton@@
+  0x00204900 ascii .?AVCMFCToolBarColorButton@@
+  0x00204abc ascii .?AVCMFCMousePropertyPage@@
+  0x00204ae0 ascii .?AVCMFCToolBarsKeyboardPropertyPage@@
+  0x00204b78 ascii .?AVCMouseManager@@
+  0x00204c14 ascii .?AVCMFCCaptionButton@@
+  0x00204c34 ascii .?AVCMFCCaptionButtonEx@@
+  0x00204cac ascii .?AVCMFCRibbonCaptionButton@@
+  0x00204e28 ascii .?AV?$CTypedPtrArray@VCObArray@@PAVCMFCCaptionButton@@@@
+  0x00204f0c ascii .?AVCPaneDivider@@
+  0x00204f48 ascii .?AVCMFCCaptionMenuButton@@
+  0x00204f6c ascii .?AVCMFCRibbonButtonsGroup@@
+  0x00204fc0 ascii .?AVCMFCRibbonQuickAccessCustomizeButton@@
+  0x002050e4 ascii .?AVCMFCOutlookBarScrollButton@@
+  0x00205158 ascii .?AVCOutlookCustomizeButton@@
+  0x002051cc ascii .?AVCMFCAutoHideBar@@
+  0x00205230 ascii .?AVCAutoHideDockSite@@
+  0x002053c4 ascii .?AVCMFCRibbonUndoButton@@
+  0x0020544c ascii .?AVCSmartDockingStandaloneGuideWnd@@
+  0x0020547c ascii .?AVCSmartDockingStandaloneGuide@@
+  0x002054a8 ascii .?AVCSmartDockingGroupGuidesManager@@
+  0x002054d8 ascii .?AVCSmartDockingGroupGuidesWnd@@
+  0x00205504 ascii .?AVCSmartDockingGroupGuide@@
+  0x002055d0 ascii .?AVCMFCRibbonColorButton@@
+  0x002055f4 ascii .?AVCMFCRibbonColorMenuButton@@
+  0x00205638 ascii .?AVCMFCColorMenuButton@@
+  0x00205778 ascii .?AV?$CMap@IIPAVCMFCRibbonStatusBarPane@@PAV1@@@
+  0x002057b4 ascii .?AVCMFCToolBarEditBoxButton@@
+  0x00205868 ascii .?AVCTasksPaneNavigateButton@@
+  0x00205890 ascii .?AVCTasksPaneHistoryButton@@
+  0x002058b8 ascii .?AVCTasksPaneMenuButton@@
+  0x00205904 ascii .?AVCOleDialog@@
+  0x0020756e utf16le About IST_GMouse
+  0x002075f0 utf16le IST_GMouse Version 1.0
+  0x002076a4 utf16le IST_GMouse
+  0x0020798e utf16le FileDescription
+  0x002079b0 utf16le Gaming Mouse
+  0x00207a1c utf16le Gaming Mouse.exe
+  0x00207a64 utf16le Gaming Mouse. All rights reserved.
+  0x00207ad4 utf16le Gaming Mouse.exe
+  0x00207b18 utf16le Gaming Mouse.exe
+  0x0021122c ascii LUSb
+  0x00225dfc utf16le Left Button    
+  0x00225e3e utf16le Right Button
+  0x00225e7a utf16le Mid Button
+  0x00225ece utf16le Left Button   
+  0x00225f0a utf16le Right Button   
+  0x00225f4a utf16le Mid Button   
+  0x002260b4 utf16le New macro group
+  0x002260d8 utf16le New macro
+  0x002260f0 utf16le Delete macro group
+  0x0022611a utf16le Reset all macro groups   
+  0x00226164 utf16le Import macro group
+  0x0022618e utf16le Export macro group
+  0x002279d4 utf16le &About IST_GMouse...
+  0x00227a1c utf16le Save As
+  0x00227a4c utf16le Untitled
+  0x00227a9c utf16le &Hide
+  0x00227c7a utf16le Failed to open document.
+  0x00227cac utf16le Failed to save document.
+  0x00227cde utf16le Save changes to %1? Failed to create empty document.
+  0x00227dbc utf16le Failed to launch help.
+  0x00227e22 utf16le Command failed.)Insufficient memory to perform operation.PSystem registry entries have been removed and the INI file (if any) was deleted.BNot all of the system registry entries (or INI file) were removed.GThis program requires the file %Ts, which was not found on this system.wThis program is linked to the missing export %Ts in the file %Ts. This machine may have an incompatible version of %Ts.
+  0x002285e6 utf16le Select a button.#Enter an integer between 0 and 255.
+  0x002286dc utf16le Enter a GUID.
+  0x002289fc utf16le Seek failed on %14Encountered a hardware I/O error while accessing %1.3Encountered a sharing violation while accessing %1.3Encountered a locking violation while accessing %1.
+  0x00228e52 utf16le Mail system DLL is invalid.!Send Mail failed to send message.
+  0x00228fc8 utf16le Mixed,One or more auto-saved documents were found.
+  0x0022902e utf16le These are more recently saved than the currently open documents and contain changes that were made before the application closed.2Do you want to recover these auto-saved documents?
+  0x00229198 utf16le Note that if you choose to recover the auto-saved documents, you must explicitly save them to overwrite the original documents.  If you choose to not recover the auto-saved versions, they will be deleted.fRecover the auto-saved documents
+  0x00229374 utf16le Open the auto-saved versions instead of the explicitly saved versions^Don't recover the auto-saved documents
+  0x0022944e utf16le Use the last explicitly saved versions of the documents
+  0x00229524 ascii <assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0"><dependency><dependentAssembly><assemblyIdentity type="win32" name="Microsoft.Windows.Common-Controls" version="6.0.0.0" processorArchitecture="x86" publicKeyToken="6595b64144ccf1df" language="*"></assemblyIdentity></dependentAssembly></dependency><trustInfo xmlns="urn:schemas-microsoft-com:asm.v3"><security><requestedPrivileges><requestedExecutionLevel level="asInvoker" uiAccess="false"></requestedExecutionLevel></requestedPrivileges></security></trustInfo><application xmlns="urn:schemas-microsoft-com:asm.v3"><windowsSettings><dpiAware xmlns="http://schemas.microsoft.com/SMI/2005/WindowsSettings">true</dpiAware></windowsSettings></application></assembly>
+  0x00251a7b ascii 'Wuxi Instant Microelectronics Co., Ltd.100.
+  0x00251aad ascii 'Wuxi Instant Microelectronics Co., Ltd.0
+STRING_MATCH_COUNT 397
